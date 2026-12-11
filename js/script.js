@@ -54,17 +54,33 @@ const featuredGif = $('.char-gif-col img[data-gif-src]');
     })
     : Promise.resolve();
 
-        // Include only posters for videos already in the first viewport; never wait for video files.
-        const visibleVideoPosters = $$('video[data-poster]').filter(video => {
-            if (video.closest('.work-lightbox-overlay:not(.active)')) return false;
-            const rect = video.getBoundingClientRect();
-            return rect.bottom > -80 && rect.top < window.innerHeight + 80;
-        });
-        visibleVideoPosters.forEach(video => {
-            const posterImage = new Image();
-            posterImage.src = new URL(video.dataset.poster, document.baseURI).href;
-            imageTasks.push(waitForImage(posterImage));
-        });
+    // 等待所有主畫面影片的預覽圖載入完成
+    // 排除燈箱影片，頁尾 GIF 也不納入等待
+    const mainPageVideos = $$('video').filter(video => {
+        return !video.closest('.work-lightbox-overlay');
+    });
+
+    const videoPosterTasks = mainPageVideos.map(video => {
+
+        const posterUrl = video.dataset.poster || video.getAttribute('poster');
+
+        if (!posterUrl) return Promise.resolve();
+
+        // 先設定 poster，讓影片在 MP4 載入前就有畫面
+        if (!video.getAttribute('poster')) {
+            video.setAttribute('poster', posterUrl);
+        }
+
+        // 預先載入影片預覽圖
+        const posterImage = new Image();
+        posterImage.decoding = 'async';
+        posterImage.src = new URL(posterUrl, document.baseURI).href;
+
+        return waitForImage(posterImage);
+    });
+
+    // 將所有主畫面影片預覽圖加入載入等待
+    imageTasks.push(...videoPosterTasks);
 
         // Also wait briefly for the page's hero background, without waiting for off-screen media.
         const hero = $('[class*="hero-bg-"]');
@@ -82,13 +98,17 @@ const featuredGif = $('.char-gif-col img[data-gif-src]');
             imageTasks.push(waitForImage(backgroundImage));
         }
 
-        const boundedWait = Promise.all([
-            Promise.race([
-                Promise.allSettled(imageTasks),
-                new Promise(resolve => window.setTimeout(resolve, 1200))
-            ]),
-            featuredGifTask
-        ]);
+        // 必須等待所有必要圖片、主畫面影片預覽圖載入完成
+        const boundedWait = Promise.allSettled(imageTasks);
+
+        // 1.2 秒強制關閉限制
+        // const boundedWait = Promise.all([
+        //     Promise.race([
+        //         Promise.allSettled(imageTasks),
+        //         new Promise(resolve => window.setTimeout(resolve, 1200))
+        //     ]),
+        //     featuredGifTask
+        // ]);
 
         return boundedWait.then(() => new Promise(resolve => {
             const minimumVisibleTime = 320;
@@ -464,5 +484,44 @@ const featuredGif = $('.char-gif-col img[data-gif-src]');
         document.addEventListener('DOMContentLoaded', init, { once: true });
     } else {
         init();
+    }
+
+    /* ================= 導覽列滾動背景 ================= */
+function initNavbarScrollBackground() {
+    const navbar = document.querySelector('.navbar');
+
+    if (!navbar) return;
+
+    let isScrolled = null;
+
+    function updateNavbar() {
+        const shouldHaveBackground = window.scrollY > 30;
+
+        // 狀態沒有改變就不重複操作
+        if (isScrolled === shouldHaveBackground) return;
+
+        isScrolled = shouldHaveBackground;
+
+        navbar.classList.toggle(
+            'is-scrolled',
+            shouldHaveBackground
+        );
+    }
+
+    updateNavbar();
+
+    window.addEventListener('scroll', updateNavbar, {
+        passive: true
+    });
+    }
+
+    if (document.readyState === 'loading') {
+        document.addEventListener(
+            'DOMContentLoaded',
+            initNavbarScrollBackground,
+            { once: true }
+        );
+    } else {
+        initNavbarScrollBackground();
     }
 })();

@@ -66,11 +66,6 @@
             <div class="ebook-info-col">
                 <div class="ebook-header">
                     <h2 class="en-title">E-book</h2>
-                    <div class="header-tapered-line ebook-line">
-                        <svg viewBox="0 0 600 6" preserveAspectRatio="none">
-                            <path d="M 0,3 Q 300,0 600,3 Q 300,6 0,3 Z" fill="url(#line-grad)" />
-                        </svg>
-                    </div>
                 </div>
                 <h3 class="zh-title ebook-zh">電子書排版</h3>
                 <div class="ebook-meta">
@@ -147,11 +142,6 @@
             <div class="webdesign-info-col">
                 <div class="webdesign-header">
                     <h2 class="en-title">Web Design</h2>
-                    <div class="header-tapered-line webdesign-line">
-                        <svg viewBox="0 0 600 6" preserveAspectRatio="none">
-                            <path d="M 0,3 Q 300,0 600,3 Q 300,6 0,3 Z" fill="url(#line-grad)" />
-                        </svg>
-                    </div>
                 </div>
                 <h3 class="zh-title webdesign-zh">網頁設計</h3>
                 <div class="webdesign-meta">
@@ -169,18 +159,13 @@
         </div>
     </section>
     <section id="matte-painting" class="matte-section">
-        <div class="matte-visual-area">
+        <div class="matte-visual-area clickable-media" data-modal-target="modal-matte-painting">
             <img src="assets/BG_3.jpg" alt="MATTE PAINTING 場景繪景" class="matte-bg-img">
         </div>
-        <div class="section-container matte-wrapper">
+        <div class="section-container-MP matte-wrapper">
             <div class="matte-info-col">
                 <div class="matte-header">
                     <h2 class="en-title">MATTE PAINTING</h2>
-                    <div class="header-tapered-line matte-line">
-                        <svg viewBox="0 0 600 6" preserveAspectRatio="none">
-                            <path d="M 0,3 Q 300,0 600,3 Q 300,6 0,3 Z" fill="url(#line-grad)" />
-                        </svg>
-                    </div>
                 </div>
                 <h3 class="zh-title matte-zh">場景繪景</h3>
                 <div class="matte-meta">
@@ -191,7 +176,7 @@
                     大一時老師教到了繪景，是我第一次認識這個技術。也讓我對PS的運用更上了一層樓，看著自己想像中的場景就這麼一點點的做出來，真的很有成就感也覺得很有趣。以前也總是很好奇電影裡那些奇幻的場景到底是怎麼來的，因為這堂課讓我了解到這些奇幻的場景也是可以自己製作出來的。
                 </p>
                 <div class="matte-btn-wrap">
-                    <a href="#matte-detail" class="capsule-more-btn">
+                    <a href="#modal-matte-painting" class="capsule-more-btn" data-modal-target="modal-matte-painting">
                         <span>查看更多</span>
                         <span class="btn-arrow">→</span>
                     </a>
@@ -216,23 +201,23 @@
                     這是朋友的去外拍時所拍攝的照片，並非我所拍攝，我只負責修圖。但這也是我第一次精修照片，期間也學會了很多以前沒使用過的PS功能。
                 </p>
                 <div class="portrait-btn-wrap">
-                    <a href="#portrait-detail" class="capsule-more-btn">
+                    <a href="#portrait-detail" class="capsule-more-btn" data-modal-target="modal-portrait-retouching">
                         <span>查看更多</span>
                         <span class="btn-arrow">→</span>
                     </a>
                 </div>
             </div>
             <div class="portrait-gallery-col">
-                <div class="portrait-slice">
+                <div class="portrait-slice clickable-media" data-modal-target="modal-portrait-retouching">
                     <img src="assets/portfolio/GD/Portrait Retouch_1.jpg" alt="人像修圖作品 1" style="object-position: 55% center;">
                 </div>
-                <div class="portrait-slice">
+                <div class="portrait-slice clickable-media" data-modal-target="modal-portrait-retouching">
                     <img src="assets/portfolio/GD/Portrait Retouch_2.jpg" alt="人像修圖作品 2" style="object-position: 52% 25%;">
                 </div>
-                <div class="portrait-slice">
+                <div class="portrait-slice clickable-media" data-modal-target="modal-portrait-retouching">
                     <img src="assets/portfolio/GD/Portrait Retouch_3.jpg" alt="人像修圖作品 3" style="object-position: 45% 25%;">
                 </div>
-                <div class="portrait-slice">
+                <div class="portrait-slice clickable-media" data-modal-target="modal-portrait-retouching">
                     <img src="assets/portfolio/GD/Portrait Retouch_4.jpg" alt="人像修圖作品 4" style="object-position: 48% 30%;">
                 </div>
             </div>
@@ -243,6 +228,107 @@
             </svg>
         </div>
     </section>
+    <div id="modal-matte-painting" class="work-lightbox-overlay" aria-hidden="true">
+        <div class="work-lightbox-panel lb-env-panel">
+            <button type="button" class="lightbox-close-btn"
+                    aria-label="關閉燈箱">&times;
+            </button>
+            <div class="lb-env-header">
+                <div class="lb-env-title-row">
+                    <h3 class="shrine-main-title">場景繪景</h3>
+                    <div class="header-tapered-line lb-env-top-line">
+                        <svg viewBox="0 0 600 6" preserveAspectRatio="none">
+                            <path d="M 0,3 Q 300,0 600,3 Q 300,6 0,3 Z" fill="url(#line-grad)" />
+                        </svg>
+                    </div>
+                </div>
+                <h4 class="en-title shrine-sub-en">MATTE PAINTING</h4>
+                <div class="lb-env-tags">
+                    <span class="env-tag-pill">Matte Painting</span>
+                    <span class="env-tag-pill">Photoshop</span>
+                    <span class="env-tag-pill">Environment</span>
+                </div>
+            </div>
+            <div class="lb-witch-grid">
+                <div class="lb-env-box lb-media-box">
+                    <img src="assets/portfolio/GD/Matte Painting_1.jpg"
+                        alt="場景繪景作品 1">
+                </div>
+                <div class="lb-env-box lb-media-box">
+                    <video data-src="assets/portfolio/GD/MP_1.mp4" loop muted playsinline preload="none" data-autoplay="true">
+                    </video>
+                </div>
+                <div class="lb-env-box lb-media-box">
+                    <img src="assets/portfolio/GD/Matte Painting_2.jpg"
+                        alt="場景繪景作品 2">
+                </div>
+                <div class="lb-env-box lb-media-box">
+                    <video data-src="assets/portfolio/GD/MP_2.mp4" loop muted playsinline preload="none" data-autoplay="true">
+                    </video>
+                </div>
+            </div>
+            <div class="header-tapered-line lb-env-footer-line">
+                <svg viewBox="0 0 1000 6" preserveAspectRatio="none">
+                    <path d="M 0,3 Q 500,0 1000,3 Q 500,6 0,3 Z" fill="url(#line-grad)" />
+                </svg>
+            </div>
+        </div>
+    </div>
+    <div id="modal-portrait-retouching" class="work-lightbox-overlay" aria-hidden="true">
+        <div class="work-lightbox-panel lb-env-panel">
+            <button type="button" class="lightbox-close-btn" aria-label="關閉燈箱">&times;</button>
+            <div class="lb-env-header">
+                <div class="lb-env-title-row">
+                    <h3 class="shrine-main-title">人像修圖</h3>
+                    <div class="header-tapered-line lb-env-top-line">
+                        <svg viewBox="0 0 600 6" preserveAspectRatio="none">
+                            <path d="M 0,3 Q 300,0 600,3 Q 300,6 0,3 Z" fill="url(#line-grad)" />
+                        </svg>
+                    </div>
+                </div>
+                <h4 class="en-title shrine-sub-en">PORTRAIT RETOUCHING</h4>
+                <div class="lb-env-tags">
+                    <span class="env-tag-pill">Portrait Retouching</span>
+                    <span class="env-tag-pill">Photoshop</span>
+                    <span class="env-tag-pill">Photo Editing</span>
+                </div>
+            </div>
+            <div class="lb-witch-grid-ps">
+                <div class="lb-env-box lb-media-box">
+                    <img src="assets/portfolio/GD/Portrait Retouch_1_AB.jpg" alt="人像修圖作品 1 對照">
+                </div>
+                <div class="lb-env-box lb-media-box">
+                    <img src="assets/portfolio/GD/Portrait Retouch_2_AB.jpg" alt="人像修圖作品 2 對照">
+                </div>
+                <div class="lb-env-box lb-media-box">
+                    <img src="assets/portfolio/GD/Portrait Retouch_3_AB.jpg" alt="人像修圖作品 3 對照">
+                </div>
+                <div class="lb-env-box lb-media-box">
+                    <img src="assets/portfolio/GD/Portrait Retouch_4_AB.jpg" alt="人像修圖作品 4 對照">
+                </div>
+            </div>
+            <div class="header-tapered-line lb-env-footer-line">
+                <svg viewBox="0 0 1000 6" preserveAspectRatio="none">
+                    <path d="M 0,3 Q 500,0 1000,3 Q 500,6 0,3 Z" fill="url(#line-grad)"/>
+                </svg>
+            </div>
+        </div>
+    </div>
+    <!-- 全螢幕媒體檢視器 -->
+    <div id="fullscreen-media-viewer"
+        class="fs-viewer-overlay"
+        aria-hidden="true">
+
+        <button type="button"
+                class="fs-close-btn"
+                aria-label="關閉全螢幕">
+            &times;
+        </button>
+
+        <div id="fs-media-container"
+            class="fs-media-container">
+        </div>
+    </div>
     <footer class="site-footer">
         <img src="assets/tt.png" alt="" class="footer-bg-img">
         <div class="section-container footer-container">
