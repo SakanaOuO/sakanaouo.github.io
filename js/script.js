@@ -29,6 +29,31 @@
         });
         const imageTasks = visibleImages.map(waitForImage);
 
+        // 動畫分頁的主要角色 GIF 屬於作品展示，必須完整載入
+const featuredGif = $('.char-gif-col img[data-gif-src]');
+
+    const featuredGifTask = featuredGif
+    ? new Promise(resolve => {
+        const gifUrl = featuredGif.dataset.gifSrc;
+        const gifPreloader = new Image();
+
+        gifPreloader.onload = () => {
+            featuredGif.src = gifUrl;
+            featuredGif.removeAttribute('data-gif-src');
+            featuredGif.classList.add('is-animated-gif');
+            resolve();
+        };
+
+        gifPreloader.onerror = () => {
+            // GIF 載入失敗時保留 PNG，避免載入畫面無限等待
+            featuredGif.removeAttribute('data-gif-src');
+            resolve();
+        };
+
+        gifPreloader.src = gifUrl;
+    })
+    : Promise.resolve();
+
         // Include only posters for videos already in the first viewport; never wait for video files.
         const visibleVideoPosters = $$('video[data-poster]').filter(video => {
             if (video.closest('.work-lightbox-overlay:not(.active)')) return false;
@@ -57,9 +82,12 @@
             imageTasks.push(waitForImage(backgroundImage));
         }
 
-        const boundedWait = Promise.race([
-            Promise.allSettled(imageTasks),
-            new Promise(resolve => window.setTimeout(resolve, 1200))
+        const boundedWait = Promise.all([
+            Promise.race([
+                Promise.allSettled(imageTasks),
+                new Promise(resolve => window.setTimeout(resolve, 1200))
+            ]),
+            featuredGifTask
         ]);
 
         return boundedWait.then(() => new Promise(resolve => {
@@ -76,21 +104,25 @@
     }
 
     function initDeferredGifs(loaderPromise) {
-        const placeholders = $$('img[data-gif-src]');
-        if (!placeholders.length) return;
-
         let started = false;
+
         const beginGifLoad = () => {
             if (started) return;
+
+            // 重新取得尚未載入的 GIF
+            const placeholders = $$('img[data-gif-src]');
+
+            if (!placeholders.length) return;
+
             started = true;
+
             const gifUrl = placeholders[0].dataset.gifSrc;
             if (!gifUrl) return;
 
-            // Download the large GIF away from the initial critical rendering path.
-            // Keep the small PNG visible until the whole GIF image has loaded.
             const gifPreloader = new Image();
             gifPreloader.decoding = 'async';
             gifPreloader.fetchPriority = 'low';
+
             gifPreloader.onload = () => {
                 placeholders.forEach(image => {
                     image.src = image.dataset.gifSrc || gifUrl;
@@ -98,13 +130,20 @@
                     image.classList.add('is-animated-gif');
                 });
             };
+
             gifPreloader.onerror = () => {
-                // Keep the still PNG if the animated asset cannot be reached.
+                // 保留原本的 PNG 靜態圖片
             };
+
             gifPreloader.src = gifUrl;
         };
 
         loaderPromise.then(() => {
+            // 載入畫面結束後，重新確認尚未載入的 GIF
+            const placeholders = $$('img[data-gif-src]');
+
+            if (!placeholders.length) return;
+
             if ('IntersectionObserver' in window) {
                 const observer = new IntersectionObserver(entries => {
                     if (entries.some(entry => entry.isIntersecting)) {
@@ -112,6 +151,7 @@
                         beginGifLoad();
                     }
                 }, { rootMargin: '900px 0px' });
+
                 placeholders.forEach(image => observer.observe(image));
             } else {
                 window.setTimeout(beginGifLoad, 1800);
