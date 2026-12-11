@@ -1,257 +1,284 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="zh-TW">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Nai Yu_Portfolio</title>
-        <link href="assets/fish_icon_1.png" rel="icon">
+    <link href="assets/fish_icon_1.png" rel="icon">
+    <title>Nai Yu_Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Sans+TC:wght@400;500&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet">
+    <script>document.documentElement.classList.add("is-loading");</script>
     <link rel="stylesheet" href="css/style.css">
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-4LPD5GLNXB"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'G-4LPD5GLNXB');
-    </script>
+    <noscript><style>#site-loader{display:none!important}</style></noscript>
 </head>
 <body>
-    <div id="loading-screen">
-        <div class="loader"></div>
-        <p class="loading-text">Loading...</p>
+    <div id="site-loader" class="site-loader" role="status" aria-live="polite" aria-label="頁面載入中">
+        <div class="site-loader__content">
+            <span class="site-loader__spinner" aria-hidden="true"></span>
+            <span class="site-loader__caption">LOADING</span>
+        </div>
     </div>
-    <header class="portfolio-GD">
-        <div class="vertical-line"></div>
-        <nav class="top-nav">
-            <input type="checkbox" id="menu-toggle" class="menu-toggle">
-            <label for="menu-toggle" class="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
-            </label>
+
+    <header class="navbar">
+        <nav>
             <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="index.html#about-and-skills">關於我</a></li>
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#about">關於我</a></li>
+                <li><a href="index.html#skills">技能</a></li>
                 <li><a href="index.html#experience">經歷</a></li>
-                <li><a href="index.html#certifications">證照</a></li>
                 <li class="dropdown">
-                    <a href="index.html#portfolio" class="dropbtn">作品 ▼</a>
-                    <div class="dropdown-content">
-                        <a href="Graphic_Designer.html">影像/平面設計</a>
-                        <a href="Editor.html">剪輯</a>
-                        <a href="animation.html">2D動畫</a>
-                        <a href="3D-modeling.html">3D作品</a>
-                        <a href="Game.html">遊戲特效/製作</a>
-                    </div>
+                    <a href="index.html#portfolio" class="dropdown-toggle">作品 <span class="arrow">▼</span></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="Graphic_Designer.html">平面設計</a></li>
+                        <li><a href="Editor.html">剪輯</a></li>
+                        <li><a href="animation.html">2D動畫</a></li>
+                        <li><a href="3D-modeling.html">3D作品</a></li>
+                        <li><a href="Game.html">遊戲特效/製作</a></li>
+                    </ul>
                 </li>
             </ul>
         </nav>
-        <div class="main-content">
-            <div class="avatar-group">
-            </div>
-        </div>
-        <div class="Connection"></div>
     </header>
-    <div class="portfolio-title">
-        <div class="Connection_top"></div>
-        <div class="portfolio-title-line"></div>
-        <div class="book-container">
-            <div id="book">
-                <div class="st_page intro-page">
-                    <div class="intro-content">
-                        <h2>電子書排版</h2>
-                        <p>完成時間：2024年4月</p>
-                        <p class="software-info">
-                            使用軟體：<img src="assets/software/indesign.png" title="InDesign" class="software-icon"> InDesign
-                        </p>
-                        <div class="book_Contents">
-                            <p class="beginning_title">
-                            我大學製作畢業專題時，負責的其中一樣工作是編排企劃書，雖然以前高中時就有編排電子書的經驗，不過那時候並沒有這麼多頁，內容也沒有這麼完整。這次也是我第一次將自己排版的書本印製出來，拿到實體的時候也讓我非常的有成就感。
-                            </p>
-                        </div>
+    <main id="home" class="hero-section">
+        <div class="hero-bg-GD"></div>
+        <div class="hero-gradient-overlay"></div>
+        <div class="hero-content">
+            <h1 class="name-zh">Graphic<br>Designer</h1>
+            <p class="subtitle">平面設計</p>
+            <!-- <p class="sub-code">000</p> -->
+        </div>
+        <div class="tapered-divider">
+            <svg viewBox="0 0 1000 6" preserveAspectRatio="none">
+                <path d="M 0,3 Q 500,0 1000,3 Q 500,6 0,3 Z" fill="url(#line-grad)" />
+                <defs>
+                    <linearGradient id="line-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="#8cb8de" stop-opacity="0.15" />
+                        <stop offset="50%" stop-color="#95d1e5" stop-opacity="0.9" />
+                        <stop offset="100%" stop-color="#8cb8de" stop-opacity="0.15" />
+                    </linearGradient>
+                </defs>
+            </svg>
+        </div>
+    </main>
+    <section id="ebook" class="ebook-section">
+        <div class="section-container ebook-wrapper">
+            <div class="ebook-info-col">
+                <div class="ebook-header">
+                    <h2 class="en-title">E-book</h2>
+                    <div class="header-tapered-line ebook-line">
+                        <svg viewBox="0 0 600 6" preserveAspectRatio="none">
+                            <path d="M 0,3 Q 300,0 600,3 Q 300,6 0,3 Z" fill="url(#line-grad)" />
+                        </svg>
                     </div>
                 </div>
-                <div class="page st_page"><img src="assets/book_pages/page1.jpg" alt="封面" class="page-img"></div>
-                <div class="page st_page"><img src="assets/book_pages/page2.jpg" alt="第2頁" class="page-img"></div>
-                <div class="page st_page"><img src="assets/book_pages/page3.jpg" alt="第3頁" class="page-img"></div>
-                <div class="page st_page"><img src="assets/book_pages/page4.jpg" alt="第4頁" class="page-img"></div>
-                <div class="page st_page"><img src="assets/book_pages/page5.jpg" alt="第5頁" class="page-img"></div>
-                <div class="page st_page"><img src="assets/book_pages/page6.jpg" alt="第6頁" class="page-img"></div>
-                <div class="page st_page"><img src="assets/book_pages/page7.jpg" alt="第7頁" class="page-img"></div>
-                <div class="page st_page"><img src="assets/book_pages/page8.jpg" alt="第8頁" class="page-img"></div>
-                <div class="page st_page"><img src="assets/book_pages/page9.jpg" alt="第9頁" class="page-img"></div>
-                <div class="page st_page"><img src="assets/book_pages/page10.jpg" alt="第10頁" class="page-img"></div>
-                <div class="page st_page"><img src="assets/book_pages/page11.jpg" alt="第11頁" class="page-img"></div>
-                <div class="page st_page"><img src="assets/book_pages/page12.jpg" alt="第12頁" class="page-img"></div>
-                <div class="page st_page"><img src="assets/book_pages/page13.jpg" alt="第13頁" class="page-img"></div>
-                <div class="page st_page"><img src="assets/book_pages/page14.jpg" alt="第14頁" class="page-img"></div>
-                <div class="page st_page"><img src="assets/book_pages/page15.jpg" alt="第15頁" class="page-img"></div>
-                <div class="page st_page"><img src="assets/book_pages/page16.jpg" alt="第16頁" class="page-img"></div>
-                <div class="page st_page"><img src="assets/book_pages/page17.jpg" alt="第17頁" class="page-img"></div>
-                <div class="page st_page"><img src="assets/book_pages/page18.jpg" alt="第18頁" class="page-img"></div>
-                <div class="page st_page"><img src="assets/book_pages/page19.jpg" alt="第19頁" class="page-img"></div>
-                <div class="page st_page"><img src="assets/book_pages/page20.jpg" alt="第20頁" class="page-img"></div>
-                <div class="page st_page"><img src="assets/book_pages/page21.jpg" alt="第21頁" class="page-img"></div>
-                <div class="page st_page"><img src="assets/book_pages/page22.jpg" alt="第22頁" class="page-img"></div>
-                <div class="page st_page"><img src="assets/book_pages/page23.jpg" alt="第23頁" class="page-img"></div>
-                <div class="page st_page"><img src="assets/book_pages/page24.jpg" alt="第24頁" class="page-img"></div>
-                <div class="page st_page"><img src="assets/book_pages/page25.jpg" alt="第25頁" class="page-img"></div>
-                <div class="page st_page"><img src="assets/book_pages/page26.jpg" alt="第26頁" class="page-img"></div>
-                <div class="page st_page"><img src="assets/book_pages/page27.jpg" alt="第27頁" class="page-img"></div>
-                <div class="page st_page"><img src="assets/book_pages/page28.jpg" alt="第28頁" class="page-img"></div>
-                <div class="page st_page"><img src="assets/book_pages/page29.jpg" alt="第29頁" class="page-img"></div>
-                <div class="page st_page"><img src="assets/book_pages/page30.jpg" alt="第30頁" class="page-img"></div>
-                <div class="page st_page"><img src="assets/book_pages/page31.jpg" alt="第31頁" class="page-img"></div>
-                <div class="page st_page"><img src="assets/book_pages/page32.jpg" alt="第32頁" class="page-img"></div>
-                <div class="page st_page"><img src="assets/book_pages/page33.jpg" alt="第33頁" class="page-img"></div>
-                <div class="page st_page"><img src="assets/book_pages/page34.jpg" alt="第34頁" class="page-img"></div>
-                <div class="page st_page"><img src="assets/book_pages/page35.jpg" alt="第35頁" class="page-img"></div>
-                <div class="page st_page"><img src="assets/book_pages/page36.jpg" alt="封底" class="page-img"></div>
+                <h3 class="zh-title ebook-zh">電子書排版</h3>
+                <div class="ebook-meta">
+                    <p>完成時間：2024年4月</p>
+                    <p>使用軟體：InDesign</p>
+                </div>
+
+                <p class="ebook-desc">
+                    我大學製作畢業專題時，負責的其中一樣工作是編排企劃書，雖然以前高中時就有編排電子書的經驗，不過那時候並沒有這麼多頁，內容也沒有這麼完整。這次也是我第一次將自己排版的書本印製出來，拿到實體的時候也讓我非常的有成就感。
+                </p>
+                <div class="ebook-controls">
+                    <button id="ebook-prev-btn" class="ebook-btn" type="button">上一頁</button>
+                    <button id="ebook-next-btn" class="ebook-btn" type="button">下一頁</button>
+                </div>
+            </div>
+            <div class="ebook-viewer-col">
+                <div class="ebook-stage">
+                    <div id="ebook-flipbook" class="flip-book">
+                        <div class="page page-cover" data-density="hard">
+                            <img src="assets/book_pages/page1.jpg" alt="願神社 企劃書封面">
+                        </div>
+                        <div class="page"><img src="assets/book_pages/page2.jpg" alt="第2頁"></div>
+                        <div class="page"><img src="assets/book_pages/page3.jpg" alt="第3頁"></div>
+                        <div class="page"><img src="assets/book_pages/page4.jpg" alt="第4頁"></div>
+                        <div class="page"><img src="assets/book_pages/page5.jpg" alt="第5頁"></div>
+                        <div class="page"><img src="assets/book_pages/page6.jpg" alt="第6頁"></div>
+                        <div class="page"><img src="assets/book_pages/page7.jpg" alt="第7頁"></div>
+                        <div class="page"><img src="assets/book_pages/page8.jpg" alt="第8頁"></div>
+                        <div class="page"><img src="assets/book_pages/page9.jpg" alt="第9頁"></div>
+                        <div class="page"><img src="assets/book_pages/page10.jpg" alt="第10頁"></div>
+                        <div class="page"><img src="assets/book_pages/page11.jpg" alt="第11頁"></div>
+                        <div class="page"><img src="assets/book_pages/page12.jpg" alt="第12頁"></div>
+                        <div class="page"><img src="assets/book_pages/page13.jpg" alt="第13頁"></div>
+                        <div class="page"><img src="assets/book_pages/page14.jpg" alt="第14頁"></div>
+                        <div class="page"><img src="assets/book_pages/page15.jpg" alt="第15頁"></div>
+                        <div class="page"><img src="assets/book_pages/page16.jpg" alt="第16頁"></div>
+                        <div class="page"><img src="assets/book_pages/page17.jpg" alt="第17頁"></div>
+                        <div class="page"><img src="assets/book_pages/page18.jpg" alt="第18頁"></div>
+                        <div class="page"><img src="assets/book_pages/page19.jpg" alt="第19頁"></div>
+                        <div class="page"><img src="assets/book_pages/page20.jpg" alt="第20頁"></div>
+                        <div class="page"><img src="assets/book_pages/page21.jpg" alt="第21頁"></div>
+                        <div class="page"><img src="assets/book_pages/page22.jpg" alt="第22頁"></div>
+                        <div class="page"><img src="assets/book_pages/page23.jpg" alt="第23頁"></div>
+                        <div class="page"><img src="assets/book_pages/page24.jpg" alt="第24頁"></div>
+                        <div class="page"><img src="assets/book_pages/page25.jpg" alt="第25頁"></div>
+                        <div class="page"><img src="assets/book_pages/page26.jpg" alt="第26頁"></div>
+                        <div class="page"><img src="assets/book_pages/page27.jpg" alt="第27頁"></div>
+                        <div class="page"><img src="assets/book_pages/page28.jpg" alt="第28頁"></div>
+                        <div class="page"><img src="assets/book_pages/page29.jpg" alt="第29頁"></div>
+                        <div class="page"><img src="assets/book_pages/page30.jpg" alt="第30頁"></div>
+                        <div class="page"><img src="assets/book_pages/page31.jpg" alt="第31頁"></div>
+                        <div class="page"><img src="assets/book_pages/page32.jpg" alt="第32頁"></div>
+                        <div class="page"><img src="assets/book_pages/page33.jpg" alt="第33頁"></div>
+                        <div class="page"><img src="assets/book_pages/page34.jpg" alt="第34頁"></div>
+                        <div class="page"><img src="assets/book_pages/page35.jpg" alt="第35頁"></div>
+                        <div class="page page-cover" data-density="hard"><img src="assets/book_pages/page36.jpg" alt="企劃書封底"></div>
+                    </div>
+                </div>
             </div>
         </div>
-        <div class="book-nav">
-            <button id="prevBtn" class="nav-btn">上一頁</button>
-            <button id="nextBtn" class="nav-btn">下一頁</button>
+        <div class="tapered-divider">
+            <svg viewBox="0 0 1000 6" preserveAspectRatio="none">
+                <path d="M 0,3 Q 500,0 1000,3 Q 500,6 0,3 Z" fill="url(#line-grad)" />
+            </svg>
         </div>
-    </div>
-    <section class="web-design-section">
-        <div class="display-container">
-            <div class="scenery-bg"></div>
-            <img src="assets/portfolio/GD/UI.png" class="ui-mockup">
+    </section>
+    <section id="web-design" class="webdesign-section">
+        <div class="webdesign-visual-area">
+            <div class="web-bg-blur"></div>
+            <div class="web-bg-fade"></div>
+            <img src="assets/portfolio/GD/UI.png" alt="網頁設計UI展示" class="web-ui-png">
         </div>
-        <div class="description-container">
-            <div class="text-wrapper">
-                <h2 class="title-with-line_ui">網頁設計</h2>
-                <div class="meta-info">
+        <div class="section-container webdesign-wrapper">
+            <div class="webdesign-info-col">
+                <div class="webdesign-header">
+                    <h2 class="en-title">Web Design</h2>
+                    <div class="header-tapered-line webdesign-line">
+                        <svg viewBox="0 0 600 6" preserveAspectRatio="none">
+                            <path d="M 0,3 Q 300,0 600,3 Q 300,6 0,3 Z" fill="url(#line-grad)" />
+                        </svg>
+                    </div>
+                </div>
+                <h3 class="zh-title webdesign-zh">網頁設計</h3>
+
+                <div class="webdesign-meta">
                     <p>完成時間：2024年10月</p>
                 </div>
-                <div class="content-body">
-                    <p class="beginning_title">
+
+                <p class="webdesign-desc">
                     這是我之前所設計的個人作品集網頁排版，是我第一次從頭到尾自行設計與製作出完整含RWD的網頁，也是在製作過程中發現很多好看的動態特效都需要使用JS來製作，也讓我對JS越來越有興趣。
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section class="matte-painting-section">
-        <div class="matte-img-container top-clip clothing-img-container" onclick="openLightbox('img1')">
-            <img src="assets/portfolio/GD/Matte Painting_1.jpg" alt="Matte Painting Top">
-            <div class="hover-overlay"><span>放大查看</span></div>
-        </div>
-        <div class="matte-info-container">
-            <h2 class="title-with-line">Matte Painting</h2>
-            <div class="meta-data">
-                <p>完成時間：2020年11月</p>
-                <p class="software-info">使用軟體：<img src="assets/software/Photoshop.png" title="Photoshop" class="software-icon">Photoshop</p>
-            </div>
-            <div class="description">
-                <p class="beginning_title">
-                    大一時老師教到了繪景，是我第一次認識到這個技術。也讓我對PS的運用更上了一層樓， 看著自己想像中的場景就這麼一點點的做出來，真的很有成就感也覺得很有趣。 以前也總是很好奇電影裡那些奇幻的場景到底是怎麼來的，因為這堂課讓我了解到這些奇幻的場景也是可以自己製作出來的。
                 </p>
             </div>
         </div>
-        <div class="matte-img-container bottom-clip clothing-img-container" onclick="openLightbox('img2')">
-            <img src="assets/portfolio/GD/Matte Painting_2.jpg" alt="Matte Painting Bottom">
-            <div class="hover-overlay"><span>放大查看</span></div>
+        <div class="tapered-divider">
+            <svg viewBox="0 0 1000 6" preserveAspectRatio="none">
+                <path d="M 0,3 Q 500,0 1000,3 Q 500,6 0,3 Z" fill="url(#line-grad)" />
+            </svg>
         </div>
     </section>
-    <div id="matteLightbox" class="modal">
-        <span class="close" onclick="closeLightbox()">&times;</span>
-        <div class="modal-content">
-            <div id="standardLightboxContent" class="lightbox-flex-container">
-                <div class="media-box">
-                    <h4>作品原圖</h4>
-                    <div class="image-wrapper">
-                        <img id="fullImage" src="" alt="Full Artwork">
+    <section id="matte-painting" class="matte-section">
+        <div class="matte-visual-area">
+            <img src="assets/BG_3.jpg" alt="MATTE PAINTING 場景繪景" class="matte-bg-img">
+        </div>
+        <div class="section-container matte-wrapper">
+            <div class="matte-info-col">
+                <div class="matte-header">
+                    <h2 class="en-title">MATTE PAINTING</h2>
+                    <div class="header-tapered-line matte-line">
+                        <svg viewBox="0 0 600 6" preserveAspectRatio="none">
+                            <path d="M 0,3 Q 300,0 600,3 Q 300,6 0,3 Z" fill="url(#line-grad)" />
+                        </svg>
                     </div>
                 </div>
-                <div id="videoBox" class="media-box">
-                    <h4>製作過程</h4>
-                    <div class="video-wrapper">
-                        <video id="fullVideo" autoplay loop controls preload="metadata">
-                            您的瀏覽器不支援影片播放。
-                        </video>
-                    </div>
+                <h3 class="zh-title matte-zh">場景繪景</h3>
+                <div class="matte-meta">
+                    <p>完成時間：2020年11月</p>
+                    <p>使用軟體：Photoshop</p>
                 </div>
-            </div>
-            <div id="multiMediaContent" class="multi-media-container" style="display: none;">
+                <p class="matte-desc">
+                    大一時老師教到了繪景，是我第一次認識這個技術。也讓我對PS的運用更上了一層樓，看著自己想像中的場景就這麼一點點的做出來，真的很有成就感也覺得很有趣。以前也總是很好奇電影裡那些奇幻的場景到底是怎麼來的，因為這堂課讓我了解到這些奇幻的場景也是可以自己製作出來的。
+                </p>
+                <div class="matte-btn-wrap">
+                    <a href="#matte-detail" class="capsule-more-btn">
+                        <span>查看更多</span>
+                        <span class="btn-arrow">→</span>
+                    </a>
+                </div>
             </div>
         </div>
-    </div>
-    <section class="portrait-retouching-section">
-        <div class="retouching-header">
-            <div class="title-wrapper">
-                <h2 class="title-en">Portrait retouching</h2>
-                <h2 class="title-zh">人像修圖</h2>
-            </div>
-            <div class="retouching-text">
-                <p class="software-info">使用軟體：<img src="assets/software/Photoshop.png" title="Photoshop" class="software-icon">Photoshop</p>
-                <!-- <p style="font-weight: bold;">對比圖：<a href="https://drive.google.com/drive/folders/1TZt1g3gIpOsA63tcZys-Nf874GbgEZNJ?usp=sharing" target="_blank" class="cloud-link">雲端連結</a></p> -->
-                <p class="desc" style="text-indent: 2em;">
+        <div class="tapered-divider">
+            <svg viewBox="0 0 1000 6" preserveAspectRatio="none">
+                <path d="M 0,3 Q 500,0 1000,3 Q 500,6 0,3 Z" fill="url(#line-grad)" />
+            </svg>
+        </div>
+    </section>
+    <section id="portrait-retouching" class="portrait-section">
+        <div class="section-container portrait-wrapper">      
+            <div class="portrait-info-col">
+                <h2 class="en-title">PORTRAIT RETOUCHING</h2>
+                <h3 class="zh-title portrait-zh">人像修圖</h3>
+                <div class="portrait-meta">
+                    <p>使用軟體：Photoshop</p>
+                </div>
+                <p class="portrait-desc">
                     這是朋友的去外拍時所拍攝的照片，並非我所拍攝，我只負責修圖。但這也是我第一次精修照片，期間也學會了很多以前沒使用過的PS功能。
                 </p>
+                <div class="portrait-btn-wrap">
+                    <a href="#portrait-detail" class="capsule-more-btn">
+                        <span>查看更多</span>
+                        <span class="btn-arrow">→</span>
+                    </a>
+                </div>
+            </div>
+            <div class="portrait-gallery-col">
+                <div class="portrait-slice">
+                    <img src="assets/portfolio/GD/Portrait Retouch_1.jpg" alt="人像修圖作品 1" style="object-position: 55% center;">
+                </div>
+                <div class="portrait-slice">
+                    <img src="assets/portfolio/GD/Portrait Retouch_2.jpg" alt="人像修圖作品 2" style="object-position: 52% 25%;">
+                </div>
+                <div class="portrait-slice">
+                    <img src="assets/portfolio/GD/Portrait Retouch_3.jpg" alt="人像修圖作品 3" style="object-position: 45% 25%;">
+                </div>
+                <div class="portrait-slice">
+                    <img src="assets/portfolio/GD/Portrait Retouch_4.jpg" alt="人像修圖作品 4" style="object-position: 48% 30%;">
+                </div>
             </div>
         </div>
-        <div class="retouching-gallery">
-            <div class="skew-item clothing-img-container" onclick="openLightbox('portrait1')">
-                <img src="assets/portfolio/GD/Portrait Retouch_1.jpg" alt="人像修圖 1">
-                <div class="hover-overlay"><span>點擊查看AB圖</span></div>
-            </div>
-            <div class="skew-item clothing-img-container" onclick="openLightbox('portrait2')">
-                <img src="assets/portfolio/GD/Portrait Retouch_2.jpg" alt="人像修圖 2">
-                <div class="hover-overlay"><span>點擊查看AB圖</span></div>
-            </div>
-            <div class="skew-item clothing-img-container" onclick="openLightbox('portrait3')">
-                <img src="assets/portfolio/GD/Portrait Retouch_3.jpg" alt="人像修圖 3">
-                <div class="hover-overlay"><span>點擊查看AB圖</span></div>
-            </div>
-            <div class="skew-item clothing-img-container" onclick="openLightbox('portrait4')">
-                <img src="assets/portfolio/GD/Portrait Retouch_4.jpg" alt="人像修圖 4">
-                <div class="hover-overlay"><span>點擊查看AB圖</span></div>
-            </div>
-            <div class="skew-item clothing-img-container" onclick="openLightbox('portrait5')">
-                <img src="assets/portfolio/GD/Portrait Retouch_5.jpg" alt="人像修圖 5">
-                <div class="hover-overlay"><span>點擊查看AB圖</span></div>
-            </div>
+        <div class="tapered-divider">
+            <svg viewBox="0 0 1000 6" preserveAspectRatio="none">
+                <path d="M 0,3 Q 500,0 1000,3 Q 500,6 0,3 Z" fill="url(#line-grad)" />
+            </svg>
         </div>
-        <div class="Connection"></div>
     </section>
     <footer class="site-footer">
-        <div class="Connection_top"></div>
-        <div class="footer-wrapper">
-            <div class="footer-links">
-                <ul>
-                    <li><a href="index.html#about-and-skills">關於我</a></li>
+        <img src="assets/tt.png" alt="" class="footer-bg-img">
+        <div class="section-container footer-container">
+            <div class="footer-main-row">
+                <ul class="footer-nav">
+                    <li><a href="index.html#home">首頁</a></li>
+                    <li><a href="index.html#about">關於我</a></li>
+                    <li><a href="index.html#skills">技能</a></li>
                     <li><a href="index.html#experience">經歷</a></li>
-                    <li><a href="index.html#certifications">證照</a></li>
                     <li><a href="index.html#portfolio">作品</a></li>
                 </ul>
-            </div>
-            <div class="footer-info">
-                <p>Name : 郭乃瑜</p>
-                <div class="contact-section">
-                    <button class="copy-btn" onclick="handleCopy('email', this)">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-envelope" viewBox="0 0 16 16">
-                            <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z"/>
+                <div class="footer-slash"></div>
+                <div class="footer-contact">
+                    <a href="mailto:0614nancy@gmail.com" class="contact-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                            <polyline points="22,6 12,13 2,6"></polyline>
                         </svg>
-                        <span class="btn-text" style="text-indent: 0.5em;">複製Email</span>
-                    </button>
-                </div>
-                <div class="contact-section">
-                    <button class="copy-btn" onclick="handleCopy('phone', this)">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-telephone" viewBox="0 0 16 16">
-                            <path d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.6 17.6 0 0 0 4.168 6.608 17.6 17.6 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.68.68 0 0 0-.58-.122l-2.19.547a1.75 1.75 0 0 1-1.657-.459L5.482 8.062a1.75 1.75 0 0 1-.46-1.657l.548-2.19a.68.68 0 0 0-.122-.58zM1.884.511a1.745 1.745 0 0 1 2.612.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z"/>
+                        <span>0614nancy@gmail.com</span>
+                    </a>
+                    <a href="tel:0934042566" class="contact-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
                         </svg>
-                        <span class="btn-text" style="text-indent: 0.5em;">複製手機號碼</span>
-                    </button>
+                        <span>0934042566</span>
+                    </a>
                 </div>
-            </div>
-            <div class="footer-character">
-                <img id="footer-gif" data-src="assets/240.gif" alt="Character" class="seated-gif" decoding="async">
             </div>
         </div>
+        <div class="footer-character-wrap">
+            <img src="assets/240-poster.png" data-gif-src="assets/240.gif" alt="Nai Yu Character" id="secret-gif-trigger" class="footer-character-gif">
+        </div>
     </footer>
-    <script src="js/page-flip.browser.js"></script> 
     <script src="js/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/page-flip@2.0.7/dist/js/page-flip.browser.min.js"></script>
 </body>
 </html>

@@ -1,537 +1,1092 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="zh-TW">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Nai Yu_Portfolio</title>
-        <link href="assets/fish_icon_1.png" rel="icon">
+    <link href="assets/fish_icon_1.png" rel="icon">
+    <title>Nai Yu_Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Sans+TC:wght@400;500&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet">
+    <script>document.documentElement.classList.add("is-loading");</script>
     <link rel="stylesheet" href="css/style.css">
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-4LPD5GLNXB"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'G-4LPD5GLNXB');
-    </script>
+    <noscript><style>#site-loader{display:none!important}</style></noscript>
 </head>
 <body>
-    <div id="loading-screen">
-        <div class="loader"></div>
-        <p class="loading-text">Loading...</p>
+    <div id="site-loader" class="site-loader" role="status" aria-live="polite" aria-label="頁面載入中">
+        <div class="site-loader__content">
+            <span class="site-loader__spinner" aria-hidden="true"></span>
+            <span class="site-loader__caption">LOADING</span>
+        </div>
     </div>
-    <header class="portfolio-3D">
-        <div class="vertical-line"></div>
-        <nav class="top-nav">
-            <input type="checkbox" id="menu-toggle" class="menu-toggle">
-            <label for="menu-toggle" class="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
-            </label>
+
+    <header class="navbar">
+        <nav>
             <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="index.html#about-and-skills">關於我</a></li>
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#about">關於我</a></li>
+                <li><a href="index.html#skills">技能</a></li>
                 <li><a href="index.html#experience">經歷</a></li>
-                <li><a href="index.html#certifications">證照</a></li>
                 <li class="dropdown">
-                    <a href="index.html#portfolio" class="dropbtn">作品 ▼</a>
-                    <div class="dropdown-content">
-                        <a href="Graphic_Designer.html">影像/平面設計</a>
-                        <a href="Editor.html">剪輯</a>
-                        <a href="animation.html">2D動畫</a>
-                        <a href="3D-modeling.html">3D作品</a>
-                        <a href="Game.html">遊戲特效/製作</a>
-                    </div>
+                    <a href="index.html#portfolio" class="dropdown-toggle">作品 <span class="arrow">▼</span></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="Graphic_Designer.html">平面設計</a></li>
+                        <li><a href="Editor.html">剪輯</a></li>
+                        <li><a href="animation.html">2D動畫</a></li>
+                        <li><a href="3D-modeling.html">3D作品</a></li>
+                        <li><a href="Game.html">遊戲特效/製作</a></li>
+                    </ul>
                 </li>
             </ul>
         </nav>
-        <div class="main-content">
-            <div class="avatar-group">
-            </div>
-        </div>
-        <div class="Connection"></div>
     </header>
-    <section class="UE_shrine" id="shrine">
-        <div class="Connection_top"></div>
-        <div class="houdini-container">
-            <div class="houdini-item">
-                <h3 class="houdini-sub-title" style="margin-top: 5%;">日式神社 - 場景建模</h3>
-                <div class="houdini-item">
-                    <div class="houdini-content">
-                        <div class="houdini-text">
-                            <p class="houdini-time">完成時間：2026年8月</p>
-                            <p class="software-info">使用軟體：
-                                <img src="assets/software/unreal.png" title="Unreal" class="software-icon">Unreal、
-                                <img src="assets/software/blender.png" title="Blender" class="software-icon">Blender、
-                                <img src="assets/software/Painter.png" title="Substance 3D Painter" class="software-icon">Substance 3D Painter
-                            </p>
-                            <p class="houdini-desc beginning_title">這個作品是使用Blender進行神社建模，到SP進行材質與舊化處理，最後匯入Unreal中建構自然環境以及渲染燈光。</p>
-                            <p class="houdini-desc" style="margin-top: 5%;">透過擬真的舊化細節為建築注入了獨特的故事感與真實感，也讓我在材質製作的邏輯與美學上獲得了更深層的啟發與突破。</p>
-                        </div>
-                        <div class="houdini-media clothing-img-container" onclick="openLightbox('shrine')">
-                            <img src="assets/portfolio/3D/shrine_Mat.jpg" alt="日式神社" class="media-element">
-                            <div class="hover-overlay"><span>點擊查看全部</span></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="vr-game-media">
-                <div class="vr-media-wrapper">
-                    <video src="assets/portfolio/3D/shrine_day.mp4" loop muted playsinline controls preload="auto"></video>
-                </div>
-                <div class="vr-media-wrapper">
-                    <video src="assets/portfolio/3D/shrine_night.mp4" loop muted playsinline controls preload="auto"></video>
-                </div>
-            </div>
+    <main id="home" class="hero-section">
+        <div class="hero-bg-3D"></div>
+        <div class="hero-gradient-overlay"></div>
+        <div class="hero-content">
+            <h1 class="name-zh">3D Modeling</h1>
+            <p class="subtitle">3D作品</p>
+            <!-- <p class="sub-code">000</p> -->
         </div>
-        <div class="houdini-container">
-            <div class="houdini-item">
-                <h3 class="houdini-sub-title" style="margin-top: 10%;">PBR × NPR</h3>
-                <div class="houdini-item">
-                    <div class="houdini-content">
-                        <div class="houdini-text">
-                            <p class="software-info">使用軟體：
-                                <img src="assets/software/blender.png" title="Blender" class="software-icon">Blender、
-                                <img src="assets/software/Painter.png" title="Substance 3D Painter" class="software-icon">Substance 3D Painter
-                            </p>
-                            <p class="houdini-desc beginning_title">我在原有的寫實舊化材質上，調整了陰影、散射、自發光 等，讓整體畫面呈現更偏向動畫二次元風格，但又保留了些許木頭、石磚紋理，讓材質不會過於平面，增加畫面豐富度。</p>
-                        </div>
-                        <div class="houdini-media clothing-img-container" onclick="openLightbox('shrine_NPR')">
-                            <video src="assets/portfolio/3D/shrine_NPR.mp4" autoplay loop muted playsinline controls preload="auto"></video>
-                            <div class="hover-overlay"><span>點擊查看全部</span></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+        <div class="tapered-divider">
+            <svg viewBox="0 0 1000 6" preserveAspectRatio="none">
+                <path d="M 0,3 Q 500,0 1000,3 Q 500,6 0,3 Z" fill="url(#line-grad)" />
+                <defs>
+                    <linearGradient id="line-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="#8cb8de" stop-opacity="0.15" />
+                        <stop offset="50%" stop-color="#95d1e5" stop-opacity="0.9" />
+                        <stop offset="100%" stop-color="#8cb8de" stop-opacity="0.15" />
+                    </linearGradient>
+                </defs>
+            </svg>
         </div>
-    </section>
-    <section class="houdini-section">
-        <div class="houdini-container">
-            <div class="houdini-header">
-                <h2 class="houdini-main-title">Houdini</h2>
-                <hr class="houdini-line">
-            </div>
-            <div class="houdini-item" id="houdini">
-                <h3 class="houdini-sub-title" style="margin-top: 15%;">程序化建築</h3>
-                <div class="houdini-content">
-                    <div class="houdini-text">
-                        <p class="houdini-time">Procedural Building Generator — WIP</p>
-                        <p class="houdini-time" style="font-weight: bolder;">目前工具仍在持續開發中，屋頂生成與更多建築生成規則與隨機材質等尚未完成，後續會再持續完善整套建築生成系統。</p>
-                        <p class="Procedural beginning_title">
-                            這個作品是我目前正在製作中的程序化建築工具，主要使用Houdini製作模組化建築的生成系統。製作時先將牆面、門窗等建築模組拆分並整理，再建立建築尺寸、樓層、牆體配置與門窗規則，讓不同的模組能依照設定條件自動排列與組合。
-                        </p>
-                        <p class="Procedural">
-                        目前系統已經可以依照不同的建築正面尺寸，隨機生成不同的建築組合，也逐步加入門窗位置、樓層配置以及不同建築模組之間的限制條件。這個作品讓我第一次比較完整地嘗試將「美術資產」與「程序化生成」結合在一起，也讓我開始更深入了解如何透過規則與工具減少重複性的製作工作。
-                        </p>
+    </main>
+    <section id="japanese-shrine" class="shrine-3d-section">
+        <div class="section-container">
+            <article class="shrine-row shrine-row-top">
+                <div class="shrine-info-col">
+                    <div class="shrine-header">
+                        <div class="shrine-title-row">
+                            <h2 class="shrine-main-title">日式神社 - 場景建模</h2>
+                            <div class="header-tapered-line shrine-line">
+                                <svg viewBox="0 0 600 6" preserveAspectRatio="none">
+                                    <path d="M 0,3 Q 300,0 600,3 Q 300,6 0,3 Z" fill="url(#line-grad)" />
+                                </svg>
+                            </div>
+                        </div>
+                        <h3 class="en-title shrine-sub-en">3D ENVIRONMENT</h3>
                     </div>
-                    <div class="houdini-media clothing-img-container" onclick="openLightbox('Modeling')">
-                        <img src="assets/portfolio/3D/Procedural_Modeling.jpg" alt="程序化建築" class="media-element">
-                        <div class="hover-overlay"><span>點擊查看更多</span></div>
+                    <div class="shrine-meta">
+                        <p>完成時間：2026年8月</p>
+                        <p>使用軟體：Unreal、Blender、Substance 3D Painter</p>
                     </div>
-                </div>
-            </div>
-            <div class="houdini-item" id="ParticleForest">
-                <h3 class="houdini-sub-title" style="margin-top: 15%;">粒子森林</h3>
-                <div class="houdini-content">
-                    <div class="houdini-text">
-                        <p class="houdini-time">完成時間：2026年8月</p>
-                        <p class="houdini-desc beginning_title">
-                            這個作品是目前所有作品中，耗時最久的作品，也是難度最高的作品，我是先在UE中建造整片森林，再進Houdini轉粒子，做鹿與粒子的互動，其中鹿經過時將其餘粒子推開，鹿經過後再還原的這個效果，我研究了非常久，也試錯了非常多次，看到最終完成時的效果，真的非常有成就感。
-                        </p>
+                    <div class="shrine-desc">
+                        <p class="first-indent">這個作品是使用Blender進行神社建模，到SP進行材質與舊化處理，最後匯入Unreal中建構自然環境以及渲染燈光。</p>
+                        <p>透過擬真的舊化細節為建築注入了獨特的故事感與真實感，也讓我在材質製作的邏輯與美學上獲得了更深層的啟發與突破。</p>
                     </div>
-                    <div class="vr-media-wrapper">
-                        <video src="assets/portfolio/3D/Particle Forest.mp4" autoplay loop muted playsinline controls preload="auto"></video>
+                    <div class="shrine-btn-wrap">
+                        <button type="button" class="capsule-more-btn" data-modal-target="modal-shrine-pbr">
+                            <span>查看更多</span>
+                            <span class="btn-arrow">→</span>
+                        </button>
                     </div>
                 </div>
-            </div>
-            <div class="houdini-item">
-                <h3 class="houdini-sub-title" style="margin-top: 10%;">樹木生長動畫</h3>
-                <div class="houdini-content flex-row">
-                    <div class="houdini-media" onclick="openLightbox('houdiniTree')">
-                        <video autoplay loop muted playsinline preload="auto" class="media-element">
-                            <source src="assets/portfolio/3D/leaves falling.mp4" type="video/mp4">
-                        </video>
+                <div class="shrine-media-col shrine-dual-grid">
+                    <div class="shrine-media-box clickable-media" data-modal-target="modal-shrine-pbr">
+                        <video data-src="assets/portfolio/3D/shrine_day.mp4" loop muted playsinline preload="none" data-autoplay="true" data-poster="assets/video-posters/shrine_day-73012593.jpg"></video>
                     </div>
-                    <div class="houdini-text">
-                        <p class="houdini-time">完成時間：2024年7月</p>
-                        <p class="houdini-desc beginning_title">使用過Houdini之後讓我知道了為什麼影視產業這麼多人在使用這款軟體，它的製作過程也與其他3D軟體有許多差異，但節點式的製作方法在修改上方便了很多。</p>
+                    <div class="shrine-media-box clickable-media" data-modal-target="modal-shrine-pbr">
+                        <video data-src="assets/portfolio/3D/shrine_night.mp4" loop muted playsinline preload="none" data-autoplay="true" data-poster="assets/video-posters/shrine_night-0dfdfd94.jpg"></video>
                     </div>
                 </div>
-            </div>
-            <div class="houdini-item">
-                <h3 class="houdini-sub-title" style="margin-top: 15%;">體積雲製作</h3>
-                <div class="houdini-content">
-                    <div class="houdini-text">
-                        <p class="houdini-time">完成時間：2026年1月</p>
-                        <p class="houdini-desc beginning_title">一開始使用blender製作雲海時，因為一直製作不出想要的效果，因此才想使用Houdini來製作，過程中也遇到了諸如檔案太大、雲朵材質不夠自然等等的問題，也是在這次製作中學到了如何節省檔案大小。</p>
+            </article>
+            <article class="shrine-row shrine-row-bottom">
+                <div class="shrine-info-col shrine-info-bottom">
+                    <div class="shrine-header">
+                        <div class="shrine-title-row">
+                            <h2 class="shrine-main-title">PBR × NPR</h2>
+                            <div class="header-tapered-line shrine-line">
+                                <svg viewBox="0 0 600 6" preserveAspectRatio="none">
+                                    <path d="M 0,3 Q 300,0 600,3 Q 300,6 0,3 Z" fill="url(#line-grad)" />
+                                </svg>
+                            </div>
+                        </div>
+                        <h3 class="en-title shrine-sub-en">3D ENVIRONMENT</h3>
                     </div>
-                    <div class="houdini-media" onclick="openLightbox('houdiniCloud')">
-                        <img src="assets/portfolio/3D/cloud.jpg" alt="體積雲製作" class="media-element">
+                    <div class="shrine-meta shrine-meta-bottom">
+                        <p>使用軟體：Blender、Substance 3D Painter</p>
+                    </div>
+                    <div class="shrine-desc">
+                        <p class="first-indent">我在原有的寫實舊化材質上，調整了陰影、散射、自發光 等，讓整體畫面呈現更偏向動畫二次元風格，但又保留了些許木頭、石磚紋理，讓材質不會過於平面，增加畫面豐富度。</p>
+                    </div>
+                    <div class="shrine-btn-wrap">
+                        <button type="button" class="capsule-more-btn" data-modal-target="modal-shrine-npr">
+                            <span>查看更多</span>
+                            <span class="btn-arrow">→</span>
+                        </button>
                     </div>
                 </div>
-            </div>
+                <div class="shrine-media-col shrine-single-wrap">
+                    <div class="shrine-media-box shrine-single-box clickable-media" data-modal-target="modal-shrine-npr">
+                        <video data-src="assets/portfolio/3D/shrine_NPR.mp4" loop muted playsinline preload="none" data-autoplay="true" data-poster="assets/video-posters/shrine_npr-252a596c.jpg"></video>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <div class="tapered-divider">
+            <svg viewBox="0 0 1000 6" preserveAspectRatio="none">
+                <path d="M 0,3 Q 500,0 1000,3 Q 500,6 0,3 Z" fill="url(#line-grad)" />
+            </svg>
         </div>
     </section>
-    <section class="unreal_matte-painting-section">
-        <div class="houdini-header houdini-container">
-            <h2 class="houdini-main-title">Unreal Engine 5</h2>
-            <hr class="houdini-line">
-        </div>        
-        <div class="matte-img-container top-clip clothing-img-container" onclick="openLightbox('unreal_light_1')">
-            <img src="assets/BG_3.jpg" alt="unreal_1 Top">
-            <div class="hover-overlay"><span>放大查看</span></div>
-        </div>
-        <div class="unreal_matte-info-container">
-            <h2 class="unreal_title-with-line">燈光製作</h2>
-            <div class="meta-data">
-                <p>完成時間：2025年3月</p>
-                <p>使用素材：Open World Demo Collection Norway Maple、Unhyeongung Palace、Metal Lantern、Stone Lantern</p>
-            </div>
-            <div class="description">
-                <p class="beginning_title">
-                    以前玩過很多使用unreal做出來的遊戲，當時裡面的特效和燈光效果就很有氛圍，也是因此讓我想試著做自己想像中的畫面。經過這次的練習，我也了解到這些東西的製作過程是如何，以及過程可能會遇到什麼樣的問題。
+    <section id="procedural-building" class="proc-building-section">
+        <div class="section-container proc-wrapper">
+            <div class="proc-info-col">
+                <div class="proc-header">
+                    <div class="proc-title-row">
+                        <h2 class="shrine-main-title">程序化建築</h2>
+                        <div class="header-tapered-line proc-line">
+                            <svg viewBox="0 0 600 6" preserveAspectRatio="none">
+                                <path d="M 0,3 Q 300,0 600,3 Q 300,6 0,3 Z" fill="url(#line-grad)" />
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="en-title shrine-sub-en">PROCEDURAL BUILDING GENERATOR — WIP</h3>
+                </div>
+                <div class="proc-meta">
+                    <p>使用軟體：Houdini</p>
+                </div>
+                <p class="proc-wip-notice">
+                    目前工具仍在持續開發中，屋頂生成與更多建築生成規則與隨機材質等尚未完成，後續會再持續完善整套建築生成系統。
                 </p>
-            </div>
-        </div>
-        <div class="matte-img-container bottom-clip clothing-img-container" onclick="openLightbox('unreal_light_2')">
-            <img src="assets/BG_4.jpg" alt="unreal_2 Bottom">
-            <div class="hover-overlay"><span>放大查看</span></div>
-        </div>
-        <div class="houdini-item houdini-container">
-            <h3 class="houdini-sub-title" style="margin-top: 15%;">水粒子</h3>
-            <div class="houdini-content">
-                <div class="houdini-text">
-                    <p class="houdini-time">完成時間：2025年3月</p>
-                    <p class="houdini-time">使用素材：Open World Demo Collection</p>
-                    <p class="houdini-desc beginning_title">
-                        製作粒子的過程中學到了很多東西，也讓我對unreal的認識更上了一層樓，其中最讓我印象深刻的就是粒子碰撞，這是我以前用其他軟體做特效時沒有接觸過的東西，使用過後也讓我覺得方便了不少，可以做出更寫實的效果。
-                    </p>
+                <div class="proc-desc">
+                    <p class="first-indent">這個作品是我目前正在製作中的程序化建築工具，主要使用Houdini製作模組化建築的生成系統。製作時先將牆面、門窗等建築模組拆分並整理，再建立建築尺寸、樓層、牆體配置與門窗規則，讓不同的模組能依照設定條件自動排列與組合。</p>
+                    <p>目前系統已經可以依照不同的建築正面尺寸，隨機生成不同的建築組合，也逐步加入門窗位置、樓層配置以及不同建築模組之間的限制條件。這個作品讓我第一次比較完整地嘗試將「美術資產」與「程序化生成」結合在一起，也讓我開始更深入了解如何透過規則與工具減少重複性的製作工作。</p>
                 </div>
-                <div class="houdini-media" onclick="openLightbox('unreal_water')">
-                    <video autoplay loop muted playsinline preload="auto" class="media-element">
-                        <source src="assets/portfolio/3D/3D_4.mp4" type="video/mp4">
-                    </video>
+                <div class="shrine-btn-wrap">
+                    <button type="button" class="capsule-more-btn" data-modal-target="modal-procedural-building">
+                        <span>查看更多</span>
+                        <span class="btn-arrow">→</span>
+                    </button>
+                </div>
+            </div>
+            <div class="proc-media-col">
+                <div class="shrine-media-box proc-main-box clickable-media" data-modal-target="modal-procedural-building">
+                    <img src="assets/portfolio/3D/Procedural_Modeling.jpg">
                 </div>
             </div>
         </div>
     </section>
-    <div id="matteLightbox" class="modal">
-        <span class="close" onclick="closeLightbox()">&times;</span>
-        <div class="modal-content">
-            <div id="standardLightboxContent" class="lightbox-flex-container">
-                <div class="media-box">
-                    <h4></h4>
-                    <div class="image-wrapper_Houdini">
-                        <img id="fullImage" src="" alt="Full Artwork">
+    <section id="particle-forest" class="particle-forest-section">
+        <div class="section-container forest-wrapper">
+            <div class="forest-media-col">
+                <div class="shrine-media-box forest-main-box direct-fullscreen-media">
+                    <video data-src="assets/portfolio/3D/Particle Forest.mp4" loop muted playsinline preload="none" data-autoplay="true" data-poster="assets/video-posters/particle-forest-d27afc11.jpg"></video>
+                </div>
+            </div>
+            <div class="forest-info-col">
+                <div class="forest-header">
+                    <div class="forest-title-row">
+                        <h2 class="shrine-main-title">粒子森林</h2>
+                        <div class="header-tapered-line forest-line">
+                            <svg viewBox="0 0 600 6" preserveAspectRatio="none">
+                                <path d="M 0,3 Q 300,0 600,3 Q 300,6 0,3 Z" fill="url(#line-grad)" />
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="en-title shrine-sub-en">VFX / 3D ANIMATION</h3>
+                </div>
+                <div class="forest-meta">
+                    <p>完成時間：2026年8月</p>
+                    <p>使用軟體：Houdini</p>
+                </div>
+                <div class="forest-desc">
+                    <p class="first-indent">這個作品是目前所有作品中，耗時最久的作品，也是難度最高的作品，我是先在UE中建造整片森林，再進Houdini轉粒子，做鹿與粒子的互動，其中鹿經過時將其餘粒子推開，鹿經過後再還原的這個效果，我研究了非常久，也試錯了非常多次，看到最終完成時的效果，真的非常有成就感。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="tree-growth" class="tree-growth-section">
+        <div class="section-container tree-wrapper">
+            <div class="tree-info-col">
+                <div class="tree-header">
+                    <div class="tree-title-row">
+                        <h2 class="shrine-main-title">樹木生長動畫</h2>
+                        <div class="header-tapered-line tree-line">
+                            <svg viewBox="0 0 600 6" preserveAspectRatio="none">
+                                <path d="M 0,3 Q 300,0 600,3 Q 300,6 0,3 Z" fill="url(#line-grad)" />
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="en-title shrine-sub-en">3D ANIMATION</h3>
+                </div>
+                <div class="tree-meta">
+                    <p>完成時間：2024年7月</p>
+                    <p>使用軟體：Houdini</p>
+                </div>
+                <div class="tree-desc">
+                    <p class="first-indent">使用過Houdini之後讓我知道了為什麼影視產業這麼多人在使用這款軟體，它的製作過程也與其他3D軟體有許多差異，但節點式的製作方法在修改上方便了很多。</p>
+                </div>
+            </div>
+            <div class="tree-media-col">
+                <div class="shrine-media-box tree-main-box direct-fullscreen-media">
+                    <video data-src="assets/portfolio/3D/leaves falling.mp4" loop muted playsinline preload="none" data-autoplay="true" data-poster="assets/video-posters/leaves-falling-68a724ef.jpg"></video>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="vdb-cloud-animation" class="cloud-anim-section">
+        <div class="section-container cloud-wrapper">
+            <div class="cloud-media-col">
+                <div class="shrine-media-box cloud-main-box clickable-media" data-modal-target="modal-cloud-animation">
+                    <video data-src="assets/portfolio/3D/Sea of Clouds.mp4" loop muted playsinline preload="none" data-autoplay="true" data-poster="assets/video-posters/sea-of-clouds-44f0d1fd.jpg"></video>
+                </div>
+            </div>
+            <div class="cloud-info-col">
+                <div class="cloud-header">
+                    <div class="cloud-title-row">
+                        <h2 class="shrine-main-title">3D動畫</h2>
+                        <div class="header-tapered-line cloud-line">
+                            <svg viewBox="0 0 600 6" preserveAspectRatio="none">
+                                <path d="M 0,3 Q 300,0 600,3 Q 300,6 0,3 Z" fill="url(#line-grad)" />
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="en-title shrine-sub-en">VFX / 3D ANIMATION</h3>
+                </div>
+                <div class="cloud-meta">
+                    <p>完成時間：2026年3月</p>
+                    <p>使用軟體：Houdini、Blender</p>
+                </div>
+                <div class="cloud-desc">
+                    <p class="first-indent">這個場景的雲海是使用Houdini進行VDB體積雲製作，再於Blender中新增材質，利用Cycles引擎營造雲層通透感。這個動畫也是我第一次製作3D動畫，雖然只是短短幾秒，但也學到了很多以前沒接觸過的技術，如布料模擬、頭髮飄移、鏡頭動畫等等的。</p>
+                </div>
+                <div class="shrine-btn-wrap">
+                    <button type="button" class="capsule-more-btn" data-modal-target="modal-cloud-animation">
+                        <span>查看更多</span>
+                        <span class="btn-arrow">→</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="shader-nodes" class="shader-nodes-section">
+        <div class="section-container shader-wrapper">
+            <div class="shader-info-col">
+                <div class="shader-header">
+                    <div class="shader-title-row">
+                        <h2 class="shrine-main-title">星空節點渲染</h2>
+                        <div class="header-tapered-line shader-line">
+                            <svg viewBox="0 0 600 6" preserveAspectRatio="none">
+                                <path d="M 0,3 Q 300,0 600,3 Q 300,6 0,3 Z" fill="url(#line-grad)" />
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="en-title shrine-sub-en">SHADER NODES</h3>
+                </div>
+                <div class="shader-meta">
+                    <p>完成時間：2026年3月</p>
+                    <p>使用軟體：Blender</p>
+                </div>
+                <div class="shader-desc">
+                    <p class="first-indent">使我一直都蠻喜歡星空的，所以從一開始在練習場景建模時，「星空」一直都在我想建的清單中。而這個星空我選擇使用程序化節點來建造，而非傳統的貼圖。對我來說節點帶來的自由度更高，透過節點控制星星的分佈與密度，比起單純的貼圖，更能精準地模擬銀河的亮度與層變化，且藉由時間參數調整，也可設置隨機閃爍動畫，這讓整個場景具備了單張圖檔無法達成的氛圍，所有的數值（如星光強度、銀河色彩等等）皆為參數化設置，可隨時根據場景需求進行調整。</p>
+                </div>
+                <div class="shrine-btn-wrap">
+                    <button type="button" class="capsule-more-btn" data-modal-target="modal-shader-nodes">
+                        <span>查看更多</span>
+                        <span class="btn-arrow">→</span>
+                    </button>
+                </div>
+            </div>
+            <div class="shader-media-col">
+                <div class="shrine-media-box shader-main-box clickable-media" data-modal-target="modal-shader-nodes">
+                    <img src="assets/BG_8.jpg">
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="lighting-production" class="lighting-section">
+        <div class="lighting-slope-box lighting-slope-top clickable-media" data-modal-target="modal-lighting-production">
+        </div>
+        <div class="section-container lighting-wrapper">
+            <div class="lighting-content-box">
+                <div class="lighting-header">
+                    <div class="lighting-title-row">
+                        <h2 class="shrine-main-title">燈光製作</h2>
+                        <div class="header-tapered-line lighting-line">
+                            <svg viewBox="0 0 600 6" preserveAspectRatio="none">
+                                <path d="M 0,3 Q 300,0 600,3 Q 300,6 0,3 Z" fill="url(#line-grad)" />
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="en-title shrine-sub-en">VFX / 3D ANIMATION</h3>
+                </div>
+                <div class="lighting-meta">
+                    <p>完成時間：2025年3月</p>
+                    <p>使用軟體：Unreal</p>
+                    <p>使用素材：Open World Demo Collection Norway Maple、Unhyeongung Palace、Metal Lantern、Stone Lantern</p>
+                </div>
+                <div class="lighting-desc">
+                    <p class="first-indent">以前玩過很多使用unreal做出來的遊戲，當時裡面的特效和燈光效果就很有氛圍，也因此讓我想試著做自己心目中的畫面，經過這次的練習，我也了解了這些東西的製作過程是如何，以及過程可能會遇到什麼樣的問題。</p>
+                </div>
+                <div class="shrine-btn-wrap lighting-btn-wrap">
+                    <button type="button" class="capsule-more-btn" data-modal-target="modal-lighting-production">
+                        <span>查看更多</span>
+                        <span class="btn-arrow">→</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="lighting-slope-box lighting-slope-bottom clickable-media" data-modal-target="modal-lighting-production">
+        </div>
+    </section>
+    <section id="water-particles" class="tree-growth-section">
+        <div class="section-container tree-wrapper">
+            <div class="tree-info-col">
+                <div class="tree-header">
+                    <div class="tree-title-row">
+                        <h2 class="shrine-main-title">水粒子</h2>
+                        <div class="header-tapered-line tree-line">
+                            <svg viewBox="0 0 600 6" preserveAspectRatio="none">
+                                <path d="M 0,3 Q 300,0 600,3 Q 300,6 0,3 Z" fill="url(#line-grad)" />
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="en-title shrine-sub-en">VFX</h3>
+                </div>
+                <div class="tree-meta">
+                    <p>完成時間：2025年3月</p>
+                    <p>使用軟體：Unreal</p>
+                    <p>使用素材：Open World Demo Collection</p>
+                </div>
+                <div class="tree-desc">
+                    <p class="first-indent">製作粒子的過程中學到了很多東西，也讓我對unreal的認識更上了一層樓，其中最讓我印象深刻的就是粒子碰撞，這是我以前用其他軟體做特效時沒有接觸過的東西，使用過後也讓我覺得方便了不少，可以做出更寫實的效果。</p>
+                </div>
+            </div>
+            <div class="tree-media-col">
+                <div class="shrine-media-box tree-main-box direct-fullscreen-media">
+                    <video data-src="assets/portfolio/3D/3D_4.mp4" loop muted playsinline preload="none" data-autoplay="true" data-poster="assets/video-posters/3d_4-d9986327.jpg"></video>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- 3D分頁：場景建模區塊 (3D Environment) -->
+    <section id="environment-modeling" class="env-section">
+        <div class="section-container env-container">
+            <div class="env-section-header">
+                <div class="env-title-row">
+                    <h2 class="shrine-main-title">場景建模</h2>
+                    <div class="header-tapered-line env-header-line">
+                        <svg viewBox="0 0 600 6" preserveAspectRatio="none">
+                            <path d="M 0,3 Q 300,0 600,3 Q 300,6 0,3 Z" fill="url(#line-grad)" />
+                        </svg>
                     </div>
                 </div>
-                <div id="videoBox" class="media-box">
-                    <div class="video-wrapper">
-                        <video id="fullVideo" autoplay loop controls preload="metadata">
-                            您的瀏覽器不支援影片播放。
-                        </video>
+                <h3 class="en-title shrine-sub-en">3D ENVIRONMENT</h3>
+            </div>
+            <div class="env-scene-grid">
+                <article class="env-scene-card">
+                    <div class="env-media-box direct-fullscreen-media">
+                        <img src="assets/portfolio/3D/Scene modeling_3.jpg" alt="寫實場景">
+                    </div>
+                    <div class="env-card-body">
+                        <h3 class="env-card-title">寫實場景</h3>
+                        <div class="env-card-meta">
+                            <p>完成時間：2026年3月</p>
+                            <p>使用軟體：Blender</p>
+                        </div>
+                        <div class="env-card-desc">
+                            <p class="first-indent">此場景採用較為寫實的風格，且利用兩個螢幕作為主要光源，產生柔和的藍紫色環境光，搭配紫色系的鍵盤、滑鼠、水杯。</p>
+                        </div>
+                    </div>
+                </article>
+                <article class="env-scene-card">
+                    <div class="env-media-box clickable-media" data-modal-target="modal-environment-process">
+                        <img src="assets/BG_2.jpg" alt="場景氛圍">
+                    </div>
+                    <div class="env-card-body">
+                        <div class="env-scene-title-row">
+                            <h3 class="env-card-title">場景氛圍</h3>
+                            <button type="button" class="capsule-more-btn env-more-btn" data-modal-target="modal-environment-process">
+                                <span>查看更多</span>
+                                <span class="btn-arrow">→</span>
+                            </button>
+                        </div>
+                        <div class="env-card-meta">
+                            <p>完成時間：2025年12月</p>
+                            <p>使用軟體：Blender</p>
+                        </div>
+                        <div class="env-card-desc">
+                            <p class="first-indent">這個作品聚焦於室內場景的氛圍營造與光影對比，特別著重於大理石材質的反射質感與窗外月光的漫射效果，透過調整體積光來增加場景整體的神祕感。</p>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+    <div id="modal-environment-process" class="work-lightbox-overlay" aria-hidden="true">
+        <div class="work-lightbox-panel lb-env-panel">
+            <button type="button" class="lightbox-close-btn" aria-label="關閉燈箱">&times;</button>
+            <div class="lb-env-header">
+                <div class="lb-env-title-row">
+                    <h3 class="shrine-main-title">場景建模</h3>
+                    <div class="header-tapered-line lb-env-top-line">
+                        <svg viewBox="0 0 600 6" preserveAspectRatio="none">
+                            <path d="M 0,3 Q 300,0 600,3 Q 300,6 0,3 Z" fill="url(#line-grad)" />
+                        </svg>
+                    </div>
+                </div>
+                <h4 class="en-title shrine-sub-en">3D ENVIRONMENT</h4>
+                <div class="lb-env-tags">
+                    <span class="env-tag-pill">Environment</span>
+                    <span class="env-tag-pill">Modeling</span>
+                    <span class="env-tag-pill">Lighting</span>
+                    <span class="env-tag-pill">Unreal</span>
+                    <span class="env-tag-pill">Blender</span>
+                </div>
+            </div>
+            <div class="lb-env-process-wrap">
+                <h5 class="lb-env-sub-heading">製作過程</h5>
+                <div class="lb-env-dual-grid">
+                    <div class="lb-env-box lb-media-box">
+                        <video data-src="assets/portfolio/3D/hall_ProductionProcess.mp4" loop muted playsinline preload="none" data-autoplay="true" data-poster="assets/video-posters/hall_productionprocess-5fe7719f.jpg"></video>
+                    </div>
+                    <div class="lb-env-box lb-media-box">
+                        <img src="assets/BG_2.jpg" alt="場景建模製作過程 2">
                     </div>
                 </div>
             </div>
-            <div id="multiMediaContent" class="multi-media-container" style="display: none;">
+            <div class="lb-h-divider lb-shader-footer-line">
+                <svg viewBox="0 0 1000 6" preserveAspectRatio="none">
+                    <path d="M 0,3 Q 500,0 1000,3 Q 500,6 0,3 Z" fill="url(#line-grad)" />
+                </svg>
             </div>
         </div>
     </div>
-    <section id="blender-section" class="portfolio-section">
-        <div class="section-header">
-            <h2>Blender</h2>
-            <hr class="header-line">
+    <section class="env-section">
+        <div class="section-container env-container">
+            <div class="env-section-header">
+                <div class="env-title-row">
+                    <h2 class="shrine-main-title">服裝建模</h2>
+                    <div class="header-tapered-line env-header-line">
+                        <svg viewBox="0 0 600 6" preserveAspectRatio="none">
+                            <path d="M 0,3 Q 300,0 600,3 Q 300,6 0,3 Z" fill="url(#line-grad)" />
+                        </svg>
+                    </div>
+                </div>
+                <h3 class="en-title shrine-sub-en">MODELING</h3>
+            </div>
+            <div class="clothing-cards-grid">
+                <article class="clothing-card">
+                    <div class="env-card-body env-card-body-left">
+                        <h3 class="env-card-title">魔女服</h3>
+                        <div class="env-card-meta">
+                            <p>完成時間：2026年2月</p>
+                            <p>使用軟體：Blender</p>
+                        </div>
+                        <div class="env-card-desc">
+                            <p class="first-indent">這套魔女服是我第一次嘗試完整的服裝建模，其中披風的部分有加入布料模擬，可隨著人物動作產生自然的瞬間與垂墜感。也是在這次製作中我深入研究了服裝的碰撞體設置過程，解決了布料在動態下產生的穿模問題。</p>
+                        </div>
+                        <div class="env-btn-row-left">
+                            <button type="button" class="capsule-more-btn env-more-btn" data-modal-target="modal-witch-outfit">
+                                <span>查看更多</span>
+                                <span class="btn-arrow">→</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="env-media-box clickable-media" data-modal-target="modal-witch-outfit">
+                        <img src="assets/portfolio/3D/clothing_1.jpg" alt="魔女服">
+                    </div>
+                </article>
+                <article class="clothing-card">
+                    <div class="env-card-body env-card-body-left">
+                        <h3 class="env-card-title">學生服</h3>
+                        <div class="env-card-meta">
+                            <p>完成時間：2026年2月</p>
+                            <p>使用軟體：Blender</p>
+                        </div>
+                        <div class="env-card-desc">
+                            <p class="first-indent">我很喜歡三遠二的風格，所以一開始製作角色就選擇這種風格，而會選擇這套學生服，是因為想要連在一各種場景中都可以使用，不會顯得太突兀的服裝。</p>
+                        </div>
+                        <div class="env-btn-row-left">
+                            <button type="button" class="capsule-more-btn env-more-btn" data-modal-target="modal-student-outfit">
+                                <span>查看更多</span>
+                                <span class="btn-arrow">→</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="env-media-box clickable-media" data-modal-target="modal-student-outfit">
+                        <img src="assets/portfolio/3D/clothing_2.jpg" alt="學生服">
+                    </div>
+                </article>
+            </div>
         </div>
-        <div class="portfolio-item">
-            <div class="item-text text-left">
-                <h3>3D動畫</h3>
-                <div class="meta_blender">
-                    <p>完成時間：2026年3月</p>
-                    <p class="software-info">使用軟體：
-                        <img src="assets/software/houdini.png" title="Houdini" class="software-icon">Houdini、
-                        <img src="assets/software/blender.png" title="Blender" class="software-icon">Blender
+    </section>
+    <!-- ================= 物件建模區塊 (Blender / Maya) ================= -->
+    <section id="object-modeling" class="obj-section">
+        <div class="section-container obj-container">
+            <div class="env-section-header">
+                <div class="env-title-row">
+                    <h2 class="shrine-main-title">物件建模</h2>
+                    <div class="header-tapered-line env-header-line">
+                        <svg viewBox="0 0 1000 6" preserveAspectRatio="none">
+                            <path d="M 0,3 Q 500,0 1000,3 Q 500,6 0,3 Z" fill="url(#line-grad)" />
+                        </svg>
+                    </div>
+                </div>
+                <h3 class="en-title shrine-sub-en">MODELING</h3>
+            </div>
+            <div class="obj-top-layout">
+                <div class="obj-info-col">
+                    <div class="obj-meta">
+                        <p>使用軟體：Blender</p>
+                    </div>
+                    <div class="obj-desc">
+                        <p class="first-indent">這個物件的燈籠帶以及裝飾部分是採用曲線網格的方式來製作，藤蔓花朵與葉子從上隨機生成，其中藤蔓的部分也是使用曲線網格的方式製作，但相比於藤蔓，提燈帶的部分較為複雜。</p>
+                    </div>
+                    <div class="obj-btn-wrap">
+                        <button type="button" class="capsule-more-btn env-more-btn" data-modal-target="modal-object-modeling">
+                            <span>查看更多</span>
+                            <span class="btn-arrow">→</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="obj-gallery-col clickable-media" data-modal-target="modal-object-modeling">
+                    <div class="obj-hero-box lb-media-box">
+                        <img src="assets/portfolio/3D/Obj_broom_1.jpg" alt="物件建模主圖">
+                    </div>
+                    <div class="obj-side-stack">
+                        <div class="obj-small-box lb-media-box">
+                            <img src="assets/portfolio/3D/Obj_broom_2.jpg" alt="物件建模細節 1">
+                        </div>
+                        <div class="obj-small-box lb-media-box">
+                            <img src="assets/portfolio/3D/Obj_broom_3.jpg" alt="物件建模細節 2">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- ================= 燈箱：物件建模專屬 2x2 四宮格排版 (對應圖二) ================= -->
+            <div id="modal-object-modeling" class="work-lightbox-overlay" aria-hidden="true">
+                <div class="work-lightbox-panel lb-env-panel">
+                    <button type="button" class="lightbox-close-btn" aria-label="關閉燈箱">&times;</button>
+                    
+                    <div class="lb-env-header">
+                        <div class="lb-env-title-row">
+                            <h3 class="shrine-main-title">物件建模</h3>
+                            <div class="header-tapered-line lb-env-top-line">
+                                <svg viewBox="0 0 600 6" preserveAspectRatio="none">
+                                    <path d="M 0,3 Q 300,0 600,3 Q 300,6 0,3 Z" fill="url(#line-grad)" />
+                                </svg>
+                            </div>
+                        </div>
+                        <h4 class="en-title shrine-sub-en">MODELING</h4>
+                        <div class="lb-env-tags">
+                            <span class="env-tag-pill">Environment</span>
+                            <span class="env-tag-pill">Modeling</span>
+                            <span class="env-tag-pill">Lighting</span>
+                            <span class="env-tag-pill">Unreal</span>
+                            <span class="env-tag-pill">Blender</span>
+                        </div>
+                    </div>
+                    <div class="lb-obj-grid-2x2">
+                        <div class="lb-env-box lb-media-box"><img src="assets/portfolio/3D/Obj_broom_1.jpg" alt="物件建模細節 1"></div>
+                        <div class="lb-env-box lb-media-box"><img src="assets/portfolio/3D/Geometric nodes.jpg" alt="物件建模細節 2"></div>
+                        <div class="lb-env-box lb-media-box"><img src="assets/portfolio/3D/Obj_broom_2.jpg" alt="物件建模細節 3"></div>
+                        <div class="lb-env-box lb-media-box"><img src="assets/portfolio/3D/Obj_broom_3.jpg" alt="物件建模細節 4"></div>
+                    </div>
+                    <div class="lb-h-divider">
+                        <svg viewBox="0 0 1000 6" preserveAspectRatio="none">
+                            <path d="M 0,3 Q 500,0 1000,3 Q 500,6 0,3 Z" fill="url(#line-grad)" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+            <svg class="obj-clip-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                <defs>
+                    <clipPath id="obj-rounded-parallelogram" clipPathUnits="objectBoundingBox">
+                        <path d="M 0.15,0 H 0.96 Q 1,0 0.99,0.05 L 0.87,0.95 Q 0.86,1 0.82,1 H 0.04 Q 0,1 0.01,0.95 L 0.13,0.05 Q 0.14,0 0.15,0 Z" />
+                    </clipPath>
+                </defs>
+            </svg>
+            <div class="obj-sub-category obj-sub-category--blender">
+                <div class="obj-sub-header-row">
+                    <h3 class="obj-sub-title">BLENDER</h3>
+                    <div class="header-tapered-line obj-sub-line">
+                        <svg viewBox="0 0 1000 6" preserveAspectRatio="none">
+                            <path d="M 0,3 Q 500,0 1000,3 Q 500,6 0,3 Z" fill="url(#line-grad)" />
+                        </svg>
+                    </div>
+                </div>
+                <div class="obj-slice-grid-3">
+                    <div class="obj-slice-card direct-fullscreen-media">
+                        <img src="assets/portfolio/3D/Obj_keyboard.jpg" alt="Blender 物件建模作品 1" loading="lazy">
+                    </div>
+                    <div class="obj-slice-card direct-fullscreen-media">
+                        <img src="assets/portfolio/3D/CuckooClock.jpg" alt="Blender 物件建模作品 2" loading="lazy">
+                    </div>
+                    <div class="obj-slice-card direct-fullscreen-media">
+                        <img src="assets/portfolio/3D/Obj_mouse.jpg" alt="Blender 物件建模作品 3" loading="lazy">
+                    </div>
+                </div>
+            </div>
+            <div class="obj-sub-category obj-sub-category--maya">
+                <div class="obj-sub-header-row">
+                    <h3 class="obj-sub-title">MAYA</h3>
+                    <div class="header-tapered-line obj-sub-line">
+                        <svg viewBox="0 0 1000 6" preserveAspectRatio="none">
+                            <path d="M 0,3 Q 500,0 1000,3 Q 500,6 0,3 Z" fill="url(#line-grad)" />
+                        </svg>
+                    </div>
+                </div>
+                <div class="obj-slice-grid-4">
+                    <div class="obj-slice-card direct-fullscreen-media">
+                        <img src="assets/portfolio/3D/modeling_3.jpg" alt="Maya 物件建模作品 1" loading="lazy">
+                    </div>
+                    <div class="obj-slice-card direct-fullscreen-media">
+                        <img src="assets/portfolio/3D/modeling_2.jpg" alt="Maya 物件建模作品 2" loading="lazy">
+                    </div>
+                    <div class="obj-slice-card direct-fullscreen-media">
+                        <img src="assets/portfolio/3D/modeling_4.jpg" alt="Maya 物件建模作品 3" loading="lazy">
+                    </div>
+                    <div class="obj-slice-card direct-fullscreen-media">
+                        <img src="assets/portfolio/3D/modeling_1.jpg" alt="Maya 物件建模作品 4" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ================= 燈箱 1：魔女服 ================= -->
+    <div id="modal-witch-outfit" class="work-lightbox-overlay" aria-hidden="true">
+        <div class="work-lightbox-panel lb-env-panel">
+            <button type="button" class="lightbox-close-btn" aria-label="關閉燈箱">&times;</button>
+            
+            <div class="lb-env-header">
+                <div class="lb-env-title-row">
+                    <h3 class="shrine-main-title">服裝建模 - 魔女服</h3>
+                    <div class="header-tapered-line lb-env-top-line">
+                        <svg viewBox="0 0 600 6" preserveAspectRatio="none">
+                            <path d="M 0,3 Q 300,0 600,3 Q 300,6 0,3 Z" fill="url(#line-grad)" />
+                        </svg>
+                    </div>
+                </div>
+                <h4 class="en-title shrine-sub-en">MODELING</h4>
+                <div class="lb-env-tags">
+                    <span class="env-tag-pill">Environment</span>
+                    <span class="env-tag-pill">Modeling</span>
+                    <span class="env-tag-pill">Lighting</span>
+                    <span class="env-tag-pill">Unreal</span>
+                    <span class="env-tag-pill">Blender</span>
+                </div>
+            </div>
+            <div class="lb-witch-grid">
+                <div class="lb-env-box lb-media-box"><img src="assets/portfolio/3D/clothing_1.jpg" alt="魔女服細節 1"></div>
+                <div class="lb-env-box lb-media-box"><img src="assets/portfolio/3D/clothing_1_1.jpg" alt="魔女服細節 2"></div>
+                <div class="lb-env-box lb-media-box"><img src="assets/portfolio/3D/clothing_1_2.jpg" alt="魔女服細節 3"></div>
+                <div class="lb-env-box lb-media-box"><img src="assets/portfolio/3D/clothing_1_3.jpg" alt="魔女服細節 4"></div>
+            </div>
+            <div class="lb-h-divider lb-shader-footer-line">
+                <svg viewBox="0 0 1000 6" preserveAspectRatio="none">
+                    <path d="M 0,3 Q 500,0 1000,3 Q 500,6 0,3 Z" fill="url(#line-grad)" />
+                </svg>
+            </div>
+        </div>
+    </div>
+    <!-- ================= 燈箱 2：學生服 ================= -->
+    <div id="modal-student-outfit" class="work-lightbox-overlay" aria-hidden="true">
+        <div class="work-lightbox-panel lb-env-panel">
+            <button type="button" class="lightbox-close-btn" aria-label="關閉燈箱">&times;</button>
+            
+            <div class="lb-env-header">
+                <div class="lb-env-title-row">
+                    <h3 class="shrine-main-title">服裝建模 - 學生服</h3>
+                    <div class="header-tapered-line lb-env-top-line">
+                        <svg viewBox="0 0 600 6" preserveAspectRatio="none">
+                            <path d="M 0,3 Q 300,0 600,3 Q 300,6 0,3 Z" fill="url(#line-grad)" />
+                        </svg>
+                    </div>
+                </div>
+                <h4 class="en-title shrine-sub-en">MODELING</h4>
+                <div class="lb-env-tags">
+                    <span class="env-tag-pill">Environment</span>
+                    <span class="env-tag-pill">Modeling</span>
+                    <span class="env-tag-pill">Lighting</span>
+                    <span class="env-tag-pill">Unreal</span>
+                    <span class="env-tag-pill">Blender</span>
+                </div>
+            </div>
+            <div class="lb-student-layout">
+                <div class="lb-student-left-col">
+                    <div class="lb-env-box lb-media-box lb-student-small-box"><img src="assets/portfolio/3D/clothing_2_1.jpg" alt="學生服細節 1"></div>
+                    <div class="lb-env-box lb-media-box lb-student-small-box"><img src="assets/portfolio/3D/T-pose_2.jpg" alt="學生服細節 2"></div>
+                </div>
+                <div class="lb-student-right-col">
+                    <div class="lb-env-box lb-media-box lb-student-hero-box"><img src="assets/portfolio/3D/clothing_2.jpg" alt="學生服主展示"></div>
+                </div>
+            </div>
+            <div class="lb-h-divider lb-shader-footer-line">
+                <svg viewBox="0 0 1000 6" preserveAspectRatio="none">
+                    <path d="M 0,3 Q 500,0 1000,3 Q 500,6 0,3 Z" fill="url(#line-grad)" />
+                </svg>
+            </div>
+        </div>
+    </div>
+    <!-- ================= 燈箱 1：日式神社 - PBR (圖一排版) ================= -->
+    <div id="modal-shrine-pbr" class="work-lightbox-overlay" aria-hidden="true">
+        <div class="work-lightbox-panel">
+            <button type="button" class="lightbox-close-btn" aria-label="關閉燈箱">&times;</button>
+            <div class="lb-header">
+                <div class="lb-title-row">
+                    <h2 class="lb-main-title">日式神社 - PBR</h2>
+                    <div class="header-tapered-line lb-line">
+                        <svg viewBox="0 0 1000 6" preserveAspectRatio="none">
+                            <path d="M 0,3 Q 500,0 1000,3 Q 500,6 0,3 Z" fill="url(#line-grad)" />
+                        </svg>
+                    </div>
+                </div>
+                <h3 class="en-title lb-sub-en">JAPANESE SHRINE</h3>
+                <div class="lb-tags">
+                    <span class="lb-tag">Environment</span>
+                    <span class="lb-tag">Modeling</span>
+                    <span class="lb-tag">Lighting</span>
+                    <span class="lb-tag">Unreal</span>
+                    <span class="lb-tag">Blender</span>
+                </div>
+            </div>
+            <div class="lb-pbr-top-grid">
+                <div class="lb-media-box">
+                    <video data-src="assets/portfolio/3D/shrine_day.mp4" loop muted playsinline preload="none" data-autoplay="true" data-poster="assets/video-posters/shrine_day-73012593.jpg"></video>
+                </div>
+                <div class="lb-media-box">
+                    <video data-src="assets/portfolio/3D/3D_4.mp4" loop muted playsinline preload="none" data-autoplay="true" data-poster="assets/video-posters/3d_4-d9986327.jpg"></video>
+                </div>
+            </div>
+            <div class="lb-h-divider">
+                <svg viewBox="0 0 1000 6" preserveAspectRatio="none">
+                    <path d="M 0,3 Q 500,0 1000,3 Q 500,6 0,3 Z" fill="url(#line-grad)" />
+                </svg>
+            </div>
+            <div class="lb-pbr-bottom-row">
+                <div class="lb-color-id-col">
+                    <h4 class="lb-sub-heading">模型分色</h4>
+                    <div class="lb-media-box lb-small-box">
+                        <img src="assets/portfolio/3D/shrine_Obj.jpg">
+                    </div>
+                </div>
+                <div class="lb-v-divider">
+                    <svg viewBox="0 0 6 300" preserveAspectRatio="none">
+                        <path d="M 3,0 Q 0,150 3,300 Q 6,150 3,0 Z" fill="url(#line-grad-v)" />
+                    </svg>
+                </div>
+                <div class="lb-details-col">
+                    <h4 class="lb-sub-heading">細節</h4>
+                    <div class="lb-details-grid-4">
+                        <div class="lb-media-box lb-small-box"><img src="assets/portfolio/3D/shrine_Mat.jpg"></div>
+                        <div class="lb-media-box lb-small-box"><img src="assets/portfolio/3D/shrine_1.jpg"></div>
+                        <div class="lb-media-box lb-small-box"><img src="assets/portfolio/3D/shrine_2.jpg"></div>
+                        <div class="lb-media-box lb-small-box"><img src="assets/portfolio/3D/shrine_3.jpg"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- ================= 燈箱 2：日式神社 - PBR × NPR (圖二排版) ================= -->
+    <div id="modal-shrine-npr" class="work-lightbox-overlay" aria-hidden="true">
+        <div class="work-lightbox-panel">
+            <button type="button" class="lightbox-close-btn" aria-label="關閉燈箱">&times;</button>
+            <div class="lb-header">
+                <div class="lb-title-row">
+                    <h2 class="lb-main-title">日式神社 - PBR × NPR</h2>
+                    <div class="header-tapered-line lb-line">
+                        <svg viewBox="0 0 1000 6" preserveAspectRatio="none">
+                            <path d="M 0,3 Q 500,0 1000,3 Q 500,6 0,3 Z" fill="url(#line-grad)" />
+                        </svg>
+                    </div>
+                </div>
+                <h3 class="en-title lb-sub-en">JAPANESE SHRINE</h3>
+                <div class="lb-tags">
+                    <span class="lb-tag">Environment</span>
+                    <span class="lb-tag">Modeling</span>
+                    <span class="lb-tag">Lighting</span>
+                    <span class="lb-tag">Unreal</span>
+                    <span class="lb-tag">Blender</span>
+                </div>
+            </div>
+            <div class="lb-npr-top-center">
+                <div class="lb-media-box lb-npr-main-box">
+                        <video data-src="assets/portfolio/3D/shrine_NPR.mp4" loop muted playsinline preload="none" data-autoplay="true" data-poster="assets/video-posters/shrine_npr-252a596c.jpg"></video>
+                </div>
+            </div>
+            <div class="lb-h-divider lb-shader-footer-line">
+                <svg viewBox="0 0 1000 6" preserveAspectRatio="none">
+                    <path d="M 0,3 Q 500,0 1000,3 Q 500,6 0,3 Z" fill="url(#line-grad)" />
+                </svg>
+            </div>
+            <div class="lb-npr-bottom-center">
+                <h4 class="lb-sub-heading">細節</h4>
+                <div class="lb-details-grid-4">
+                    <div class="lb-media-box lb-small-box"><img src="assets/portfolio/3D/shrine_NPR_1.jpg"></div>
+                    <div class="lb-media-box lb-small-box"><img src="assets/portfolio/3D/shrine_NPR_2.jpg"></div>
+                    <div class="lb-media-box lb-small-box"><img src="assets/portfolio/3D/shrine_NPR_3.jpg"></div>
+                    <div class="lb-media-box lb-small-box"><img src="assets/portfolio/3D/shrine_NPR_4.jpg"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- ================= 燈箱 3：程序化建築 ================= -->
+    <div id="modal-procedural-building" class="work-lightbox-overlay" aria-hidden="true">
+        <div class="work-lightbox-panel">
+            <button type="button" class="lightbox-close-btn" aria-label="關閉燈箱">&times;</button>
+            <div class="lb-header">
+                <div class="lb-title-row">
+                    <h2 class="lb-main-title">程序化建築</h2>
+                    <div class="header-tapered-line lb-line">
+                        <svg viewBox="0 0 1000 6" preserveAspectRatio="none">
+                            <path d="M 0,3 Q 500,0 1000,3 Q 500,6 0,3 Z" fill="url(#line-grad)" />
+                        </svg>
+                    </div>
+                </div>
+                <h3 class="en-title lb-sub-en">PROCEDURAL BUILDING GENERATOR — WIP</h3>
+                <div class="lb-tags">
+                    <span class="lb-tag">Environment</span>
+                    <span class="lb-tag">Modeling</span>
+                    <span class="lb-tag">Lighting</span>
+                    <span class="lb-tag">Unreal</span>
+                    <span class="lb-tag">Blender</span>
+                </div>
+            </div>
+            <div class="lb-proc-dual-grid">
+                <div class="lb-proc-col">
+                    <div class="lb-media-box lb-proc-box">
+                        <img src="assets/portfolio/3D/Module_assets.jpg">
+                    </div>
+                    <h4 class="en-title lb-proc-heading">模組資產</h4>
+                    <p class="lb-proc-desc">
+                        建立程序化建築所需的模組化資產，包含牆面、窗戶、門等建築元件。
                     </p>
-                </div>                
-                <p class="description beginning_title">
-                    這個場景的雲海是使用Houdini進行VDB體積雲製作，再於Blender中新增材質，利用Cycles引擎營造雲層通透感。這個動畫也是我第一次製作3D動畫。雖然只是短短幾秒，但也學到了很多以前沒接觸過的技術，如布料模擬、頭髮飄移、鏡頭動畫等等的。
-                </p>
-            </div>
-            <div class="item-media media-right clothing-img-container" onclick="openLightbox('blender_SeaOfClouds')">
-                <img src="assets/BG_1.jpg" alt="雲海動畫" class="lightbox-trigger">
-                <div class="hover-overlay"><span>點擊查看全部</span></div>
-            </div>
-        </div>
-    </section>
-    <section id="Star_sky" class="portfolio-section" style="margin-top: -5%;">
-        <div class="portfolio-item row-reverse">
-            <div class="item-media media-left clothing-img-container" onclick="openLightbox('blender_Starry')">
-                <img src="assets/h4.jpg" alt="星空節點渲染" class="lightbox-trigger">
-                <div class="hover-overlay"><span>點擊查看全部</span></div>
-            </div>
-            <div class="item-text text-right">
-                <h3>星空節點渲染</h3>
-                <p class="meta">完成時間：2026年3月</p>
-                <p class="description beginning_title">
-                    我一直都蠻喜歡星空的，所以從一開始在練習場景建模時，「星空」都一直在我想建的清單中。而這個星空我選擇使用程序化節點來建造，而非傳統的貼圖。對我來說節點帶來的自由度更高，透過節點控制星星的分布與密度，比起單純的貼圖，能更精準地模擬銀河的亮度與漸層變化，且藉由時間參數調整，也可設置隨機閃爍動畫，這讓整個場景具備了單張圖檔無法達成的氛圍，所有的數值（如星光強度、銀河色彩 等等）皆為參數化設置，可隨時根據場景需求進行調整。
-                </p>
-            </div>
-        </div>
-    </section>
-    <section class="portfolio-section" id="scene-section">
-        <div class="section-header">
-            <h2>場景建模</h2>
-            <hr class="header-line">
-        </div>
-        <div class="scene-text-container">
-            <h3 class="scene-title" id="scene-title">載入中...</h3>
-            <p class="meta" id="scene-date">完成時間：載入中...</p>
-            <p class="description beginning_title" id="scene-desc">載入中...</p>
-        </div>
-        <div class="scene-carousel">
-            <div class="scene-track" id="scene-track"></div>
-        </div>
-    </section>
-    <section class="portfolio-section_clothing" id="clothing-section">
-        <div class="section-header_clothing">
-            <h2 class="section-main-title">服裝建模</h2>
-            <hr class="header-line">
-        </div>
-        <div class="portfolio-item_clothing">
-            <div class="item-text_clothing text-left">
-                <h3>魔女服</h3>
-                <div class="meta_blender">
-                    <p>完成時間：2026年2月</p>
-                </div>                
-                <p class="description beginning_title">
-                    這套魔女服是我第一次嘗試完整的服裝建模，其中披風的部分有加入布料模擬，可隨著人物動作產生自然的轉向與垂墜感。也是在這次製作中我深入研究了服裝的碰撞體設置邏輯，解決了布料在動態下產生的穿模問題。
-                </p>
-            </div>
-            <div class="item-media media-right clothing-img-container" onclick="openClothingLightbox(0)">
-                <img src="assets/portfolio/3D/clothing_1.jpg" alt="魔女服" class="preview-img">
-                <div class="hover-overlay"><span>點擊查看全部</span></div>
-            </div>
-        </div>
-        <div class="portfolio-item_clothing row-reverse">
-            <div class="item-media media-left clothing-img-container" onclick="openClothingLightbox(1)">
-                <img src="assets/portfolio/3D/clothing_2.jpg" alt="學生服" class="preview-img">
-                <div class="hover-overlay"><span>點擊查看全部</span></div>
-            </div>
-            <div class="item-text_clothing_bottom text-right">
-                <h3>學生服</h3>
-                <p class="meta">完成時間：2026年2月</p>
-                <p class="description beginning_title">
-                    我蠻喜歡三渲二的風格，所以一開始製作角色就選擇這種風格，而會選擇建一套學生服，是因為想要建一套在各種場景中都可以使用，不會顯得太突兀的服裝。
-                </p>
-            </div>
-        </div>
-    </section>
-    <section class="portfolio-section" id="object-section">
-        <div class="section-header Object_modeling">
-            <h2>物件建模</h2>
-            <hr class="header-line">
-        </div>
-        <div class="object-top-container">
-            <div class="object-text">
-                <p class="description beginning_title">
-                    這個掃帚的掃帚柄以及藤蔓部分是採用幾何節點的方式來製作，再讓花朵與葉子從藤蔓上隨機生成。其中掃帚苗的部分雖然也是使用幾何節點的方式來製作，但相比於藤蔓，掃帚苗的部分較為複雜。
-                </p>
-            </div>
-            <div class="object-gallery">
-                <div class="object-img-wrapper main-img" onclick="openObjectGalleryLightbox()">
-                    <img src="assets/portfolio/3D/Obj_broom_1.jpg" alt="物件主圖">
-                    <div class="hover-overlay"><span>點擊查看全部</span></div>
                 </div>
-                <div class="object-img-wrapper sub-img" onclick="openObjectGalleryLightbox()">
-                    <img src="assets/portfolio/3D/Obj_broom_2.jpg" alt="物件細節1">
-                    <div class="hover-overlay"><span>點擊查看全部</span></div>
-                </div>
-                <div class="object-img-wrapper sub-img" onclick="openObjectGalleryLightbox()">
-                    <img src="assets/portfolio/3D/Obj_broom_3.jpg" alt="物件細節2">
-                    <div class="hover-overlay"><span>點擊查看全部</span></div>
+                <div class="lb-proc-col">
+                    <div class="lb-media-box lb-proc-box">
+                        <img src="assets/portfolio/3D/Node_graph_1.jpg">
+                    </div>
+                    <h4 class="en-title lb-proc-heading">部分節點圖</h4>
+                    <p class="lb-proc-desc first-indent">
+                        建築生成系統的核心規則流程，從建築尺寸與整體佈局開始，依序處理前後左右牆體生成、樓層配置、模組排列，以及門窗等條件規則，最終自動生成符合設定的建築結構。
+                    </p>
                 </div>
             </div>
-        </div>
-        <div class="object-marquee-wrapper">
-            <div class="object-marquee-track">
-                <div class="marquee-item" onclick="openLightbox('blender_obj_1')">
-                    <img src="assets/portfolio/3D/Obj_keyboard.jpg" alt="小物件1">
-                    <div class="hover-overlay"><span>放大查看</span></div>
-                </div>
-                <div class="marquee-item" onclick="openLightbox('blender_obj_2')">
-                    <video src="assets/portfolio/3D/CuckooClock.mp4"></video>
-                    <div class="hover-overlay"><span>放大查看</span></div>
-                </div>
-                <div class="marquee-item" onclick="openLightbox('blender_obj_3')">
-                    <img src="assets/portfolio/3D/Obj_mouse.jpg" alt="小物件3">
-                    <div class="hover-overlay"><span>放大查看</span></div>
-                </div>
-                <div class="marquee-item" onclick="openLightbox('blender_obj_1')">
-                    <img src="assets/portfolio/3D/Obj_keyboard.jpg" alt="小物件1">
-                    <div class="hover-overlay"><span>放大查看</span></div>
-                </div>
-                <div class="marquee-item" onclick="openLightbox('blender_obj_2')">
-                    <video src="assets/portfolio/3D/CuckooClock.mp4"></video>
-                    <div class="hover-overlay"><span>放大查看</span></div>
-                </div>
-                <div class="marquee-item" onclick="openLightbox('blender_obj_3')">
-                    <img src="assets/portfolio/3D/Obj_mouse.jpg" alt="小物件3">
-                    <div class="hover-overlay"><span>放大查看</span></div>
-                </div>
-                <div class="marquee-item" onclick="openLightbox('blender_obj_1')">
-                    <img src="assets/portfolio/3D/Obj_keyboard.jpg" alt="小物件1">
-                    <div class="hover-overlay"><span>放大查看</span></div>
-                </div>
-                <div class="marquee-item" onclick="openLightbox('blender_obj_2')">
-                    <video src="assets/portfolio/3D/CuckooClock.mp4"></video>
-                    <div class="hover-overlay"><span>放大查看</span></div>
-                </div>
-                <div class="marquee-item" onclick="openLightbox('blender_obj_3')">
-                    <img src="assets/portfolio/3D/Obj_mouse.jpg" alt="小物件3">
-                    <div class="hover-overlay"><span>放大查看</span></div>
-                </div>
-                <div class="marquee-item" onclick="openLightbox('blender_obj_1')">
-                    <img src="assets/portfolio/3D/Obj_keyboard.jpg" alt="小物件1">
-                    <div class="hover-overlay"><span>放大查看</span></div>
-                </div>
-                <div class="marquee-item" onclick="openLightbox('blender_obj_2')">
-                    <video src="assets/portfolio/3D/CuckooClock.mp4"></video>
-                    <div class="hover-overlay"><span>放大查看</span></div>
-                </div>
-                <div class="marquee-item" onclick="openLightbox('blender_obj_3')">
-                    <img src="assets/portfolio/3D/Obj_mouse.jpg" alt="小物件3">
-                    <div class="hover-overlay"><span>放大查看</span></div>
-                </div>
+            <div class="lb-h-divider lb-shader-footer-line">
+                <svg viewBox="0 0 1000 6" preserveAspectRatio="none">
+                    <path d="M 0,3 Q 500,0 1000,3 Q 500,6 0,3 Z" fill="url(#line-grad)" />
+                </svg>
             </div>
         </div>
-    </section>
-    <section class="portfolio-section_maya" id="object-section">
-        <div class="section-header Object_modeling">
-            <h2>Maya</h2>
-            <hr class="header-line">
-        </div>
-        <div class="object-top-container_maya">
-            <div class="object-text">
-                <div class="section-header_maya Object_modeling_maya">
-                    <h2>物件建模</h2>
+    </div>
+    <!-- ================= 燈箱 4：3D動畫 - VDB 雲海 ================= -->
+    <div id="modal-cloud-animation" class="work-lightbox-overlay" aria-hidden="true">
+        <div class="work-lightbox-panel">
+            <button type="button" class="lightbox-close-btn" aria-label="關閉燈箱">&times;</button>
+            <div class="lb-header lb-cloud-header">
+                <div class="lb-title-row">
+                    <h2 class="lb-main-title">3D動畫</h2>
+                    <div class="header-tapered-line lb-line">
+                        <svg viewBox="0 0 1000 6" preserveAspectRatio="none">
+                            <path d="M 0,3 Q 500,0 1000,3 Q 500,6 0,3 Z" fill="url(#line-grad)" />
+                        </svg>
+                    </div>
                 </div>
-                <p class="description beginning_title">
-                    Maya是我進入3D領域的第一款專業軟體，在學期間我透過它學習了關於UV拆解、貼圖材質等核心技術，並讓我慢慢建立起對3D空間與物件結構的理解，也讓我認識了3D建模。之所以這裡的作品風格與前面不同，是因為一開始的建模風格偏寫實，強調對真實世界材質與物件還原度。而我是在畢業後接觸了Blender，才開始認識了三渲二風格。
-                </p>
+                <h3 class="en-title lb-sub-en">VFX / 3D ANIMATION</h3>
             </div>
-        </div>
-        <div class="object-marquee-wrapper">
-            <div class="object-marquee-track">
-                <div class="marquee-item" onclick="openLightbox('maya_obj_1')">
-                    <img src="assets/portfolio/3D/modeling_1.jpg" alt="小物件1">
-                    <div class="hover-overlay"><span>放大查看</span></div>
+            <div class="lb-cloud-layout">
+                <div class="lb-cloud-left">
+                    <div class="lb-tags lb-cloud-tags">
+                        <span class="lb-tag">Environment</span>
+                        <span class="lb-tag">Modeling</span>
+                        <span class="lb-tag">Lighting</span>
+                        <span class="lb-tag">Unreal</span>
+                        <span class="lb-tag">Blender</span>
+                    </div>
+                    <div class="lb-cloud-subblock">
+                        <h4 class="lb-sub-heading">雲海渲染圖</h4>
+                        <div class="lb-media-box lb-cloud-side-box">
+                            <img src="assets/portfolio/3D/Sea of Clouds.jpg">
+                        </div>
+                    </div>
+                    <div class="lb-cloud-short-divider">
+                        <svg viewBox="0 0 400 6" preserveAspectRatio="none">
+                            <path d="M 0,3 Q 200,0 400,3 Q 200,6 0,3 Z" fill="url(#line-grad)" />
+                        </svg>
+                    </div>
+                    <div class="lb-cloud-subblock">
+                        <h4 class="lb-sub-heading">體積雲製作</h4>
+                        <div class="lb-media-box lb-cloud-side-box">
+                            <img src="assets/portfolio/3D/cloud.jpg">
+                        </div>
+                        <p class="lb-cloud-meta">使用軟體：Houdini</p>
+                        <p class="lb-cloud-note">
+                            一開始使用blender製作雲海時，因為一直製作不出想要的效果，因此才想使用Houdini來製作，過程中也遇到了諸如檔案太大、雲朵材質不夠自然等等的問題，也是在這次製作中學到了如何節省檔案大小。
+                        </p>
+                    </div>
                 </div>
-                <div class="marquee-item" onclick="openLightbox('maya_obj_2')">
-                    <img src="assets/portfolio/3D/modeling_2.jpg" alt="小物件2">
-                    <div class="hover-overlay"><span>放大查看</span></div>
-                </div>
-                <div class="marquee-item" onclick="openLightbox('maya_obj_3')">
-                    <img src="assets/portfolio/3D/modeling_3.jpg" alt="小物件3">
-                    <div class="hover-overlay"><span>放大查看</span></div>
-                </div>
-                <div class="marquee-item" onclick="openLightbox('maya_obj_4')">
-                    <img src="assets/portfolio/3D/modeling_4.jpg" alt="小物件4">
-                    <div class="hover-overlay"><span>放大查看</span></div>
-                </div>
-                <div class="marquee-item" onclick="openLightbox('maya_obj_1')">
-                    <img src="assets/portfolio/3D/modeling_1.jpg" alt="小物件1">
-                    <div class="hover-overlay"><span>放大查看</span></div>
-                </div>
-                <div class="marquee-item" onclick="openLightbox('maya_obj_2')">
-                    <img src="assets/portfolio/3D/modeling_2.jpg" alt="小物件2">
-                    <div class="hover-overlay"><span>放大查看</span></div>
-                </div>
-                <div class="marquee-item" onclick="openLightbox('maya_obj_3')">
-                    <img src="assets/portfolio/3D/modeling_3.jpg" alt="小物件3">
-                    <div class="hover-overlay"><span>放大查看</span></div>
-                </div>
-                <div class="marquee-item" onclick="openLightbox('maya_obj_4')">
-                    <img src="assets/portfolio/3D/modeling_4.jpg" alt="小物件4">
-                    <div class="hover-overlay"><span>放大查看</span></div>
-                </div>
-                <div class="marquee-item" onclick="openLightbox('maya_obj_1')">
-                    <img src="assets/portfolio/3D/modeling_1.jpg" alt="小物件1">
-                    <div class="hover-overlay"><span>放大查看</span></div>
-                </div>
-                <div class="marquee-item" onclick="openLightbox('maya_obj_2')">
-                    <img src="assets/portfolio/3D/modeling_2.jpg" alt="小物件2">
-                    <div class="hover-overlay"><span>放大查看</span></div>
-                </div>
-                <div class="marquee-item" onclick="openLightbox('maya_obj_3')">
-                    <img src="assets/portfolio/3D/modeling_3.jpg" alt="小物件3">
-                    <div class="hover-overlay"><span>放大查看</span></div>
-                </div>
-                <div class="marquee-item" onclick="openLightbox('maya_obj_4')">
-                    <img src="assets/portfolio/3D/modeling_4.jpg" alt="小物件4">
-                    <div class="hover-overlay"><span>放大查看</span></div>
-                </div>
-                <div class="marquee-item" onclick="openLightbox('maya_obj_1')">
-                    <img src="assets/portfolio/3D/modeling_1.jpg" alt="小物件1">
-                    <div class="hover-overlay"><span>放大查看</span></div>
-                </div>
-                <div class="marquee-item" onclick="openLightbox('maya_obj_2')">
-                    <img src="assets/portfolio/3D/modeling_2.jpg" alt="小物件2">
-                    <div class="hover-overlay"><span>放大查看</span></div>
-                </div>
-                <div class="marquee-item" onclick="openLightbox('maya_obj_3')">
-                    <img src="assets/portfolio/3D/modeling_3.jpg" alt="小物件3">
-                    <div class="hover-overlay"><span>放大查看</span></div>
-                </div>
-                <div class="marquee-item" onclick="openLightbox('maya_obj_4')">
-                    <img src="assets/portfolio/3D/modeling_4.jpg" alt="小物件4">
-                    <div class="hover-overlay"><span>放大查看</span></div>
+                <div class="lb-cloud-right">
+                    <div class="lb-media-box lb-cloud-hero-box">
+                        <video data-src="assets/portfolio/3D/Sea of Clouds.mp4" loop muted playsinline preload="none" data-autoplay="true" data-poster="assets/video-posters/sea-of-clouds-44f0d1fd.jpg"></video>
+                    </div>
+                    <div class="lb-cloud-bottom-grid">
+                        <div class="lb-cloud-bottom-item">
+                            <h4 class="lb-sub-heading">雲朵渲染</h4>
+                            <div class="lb-media-box lb-cloud-bottom-box">
+                                <video data-src="assets/portfolio/3D/Sea of Clouds_ProductionProcess.mp4" loop muted playsinline preload="none" data-autoplay="true" data-poster="assets/video-posters/sea-of-clouds_productionproc-497b673c.jpg"></video>
+                            </div>
+                        </div>
+                        <div class="lb-cloud-bottom-item">
+                            <h4 class="lb-sub-heading">Houdini節點</h4>
+                            <div class="lb-media-box lb-cloud-bottom-box">
+                                <video data-src="assets/portfolio/3D/houdini.mp4" loop muted playsinline preload="none" data-autoplay="true" data-poster="assets/video-posters/houdini-73710e2f.jpg"></video>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
+            <div class="lb-h-divider lb-shader-footer-line">
+                <svg viewBox="0 0 1000 6" preserveAspectRatio="none">
+                    <path d="M 0,3 Q 500,0 1000,3 Q 500,6 0,3 Z" fill="url(#line-grad)" />
+                </svg>
+            </div>
         </div>
-        <div class="Connection"></div>
-    </section>
+    </div>
+    <!-- ================= 燈箱 5：星空節點渲染 (對應圖二排版) ================= -->
+    <div id="modal-shader-nodes" class="work-lightbox-overlay" aria-hidden="true">
+        <div class="work-lightbox-panel">
+            <button type="button" class="lightbox-close-btn" aria-label="關閉燈箱">&times;</button>
+            <div class="lb-header lb-shader-header">
+                <div class="lb-title-row">
+                    <h2 class="lb-main-title">星空節點渲染</h2>
+                    <div class="header-tapered-line lb-line">
+                        <svg viewBox="0 0 1000 6" preserveAspectRatio="none">
+                            <path d="M 0,3 Q 500,0 1000,3 Q 500,6 0,3 Z" fill="url(#line-grad)" />
+                        </svg>
+                    </div>
+                </div>
+                <h3 class="en-title lb-sub-en">SHADER NODES</h3>
+                <div class="lb-tags">
+                    <span class="lb-tag">Environment</span>
+                    <span class="lb-tag">Modeling</span>
+                    <span class="lb-tag">Lighting</span>
+                    <span class="lb-tag">Unreal</span>
+                    <span class="lb-tag">Blender</span>
+                </div>
+            </div>
+            <div class="lb-shader-layout">
+                <div class="lb-shader-left">
+                    <div class="lb-shader-subblock">
+                        <h4 class="lb-sub-heading">製作過程</h4>
+                        <div class="lb-media-box lb-shader-side-box">
+                            <video data-src="assets/portfolio/3D/staryng.mp4" loop muted playsinline preload="none" data-autoplay="true" data-poster="assets/video-posters/staryng-165ccbf6.jpg"></video>
+                        </div>
+                    </div>
+                    <div class="lb-shader-subblock">
+                        <h4 class="lb-sub-heading">節點圖</h4>
+                        <div class="lb-media-box lb-shader-side-box">
+                            <img src="assets/portfolio/3D/staryng_node.jpg">
+                        </div>
+                    </div>
+                </div>
+                <div class="lb-shader-right">
+                    <div class="lb-media-box lb-shader-hero-box">
+                        <img src="assets/BG_8.jpg">
+                    </div>
+                </div>
+            </div>
+            <div class="lb-h-divider lb-shader-footer-line">
+                <svg viewBox="0 0 1000 6" preserveAspectRatio="none">
+                    <path d="M 0,3 Q 500,0 1000,3 Q 500,6 0,3 Z" fill="url(#line-grad)" />
+                </svg>
+            </div>
+        </div>
+    </div>
+<!-- ================= 燈箱：燈光製作 (對應雙大圖排版) ================= -->
+    <div id="modal-lighting-production" class="work-lightbox-overlay" aria-hidden="true">
+        <div class="work-lightbox-panel">
+            <button type="button" class="lightbox-close-btn" aria-label="關閉燈箱">&times;</button>
+            
+            <div class="lb-header lb-lighting-header">
+                <div class="lb-title-row">
+                    <h2 class="lb-main-title">燈光製作</h2>
+                    <div class="header-tapered-line lb-line">
+                        <svg viewBox="0 0 1000 6" preserveAspectRatio="none">
+                            <path d="M 0,3 Q 500,0 1000,3 Q 500,6 0,3 Z" fill="url(#line-grad)" />
+                        </svg>
+                    </div>
+                </div>
+                <h3 class="en-title lb-sub-en">VFX / 3D ANIMATION</h3>
+                <div class="lb-tags">
+                    <span class="lb-tag">Environment</span>
+                    <span class="lb-tag">Lighting</span>
+                    <span class="lb-tag">Unreal</span>
+                </div>
+            </div>
+            <div class="lb-lighting-dual-grid">
+                <div class="lb-lighting-box lb-media-box">
+                    <video data-src="assets/portfolio/3D/3D_2.mp4" loop muted playsinline preload="none" data-autoplay="true" data-poster="assets/video-posters/3d_2-fb56cd7f.jpg"></video>
+                </div>
+                <div class="lb-lighting-box lb-media-box">
+                    <video data-src="assets/portfolio/3D/3D_3.mp4" loop muted playsinline preload="none" data-autoplay="true" data-poster="assets/video-posters/3d_3-436f0b44.jpg"></video>
+                </div>
+            </div>
+            <div class="lb-h-divider lb-shader-footer-line">
+                <svg viewBox="0 0 1000 6" preserveAspectRatio="none">
+                    <path d="M 0,3 Q 500,0 1000,3 Q 500,6 0,3 Z" fill="url(#line-grad)" />
+                </svg>
+            </div>
+        </div>
+    </div>
+    <!-- ================= 全螢幕媒體檢視器 (點擊燈箱內圖片/影片時彈出) ================= -->
+    <div id="fullscreen-media-viewer" class="fs-viewer-overlay" aria-hidden="true">
+        <button type="button" class="fs-close-btn" aria-label="關閉全螢幕">&times;</button>
+        <div id="fs-media-container" class="fs-media-container"></div>
+    </div>
+    <svg width="0" height="0" style="position: absolute;">
+        <defs>
+            <linearGradient id="line-grad-v" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#8cb8de" stop-opacity="0.15" />
+                <stop offset="50%" stop-color="#95d1e5" stop-opacity="0.9" />
+                <stop offset="100%" stop-color="#8cb8de" stop-opacity="0.15" />
+            </linearGradient>
+        </defs>
+    </svg>
     <footer class="site-footer">
-        <div class="Connection_top"></div>
-        <div class="footer-wrapper">
-            <div class="footer-links">
-                <ul>
-                    <li><a href="index.html#about-and-skills">關於我</a></li>
+        <img src="assets/tt.png" alt="" class="footer-bg-img">
+        <div class="section-container footer-container">
+            <div class="footer-main-row">
+                <ul class="footer-nav">
+                    <li><a href="index.html#home">首頁</a></li>
+                    <li><a href="index.html#about">關於我</a></li>
+                    <li><a href="index.html#skills">技能</a></li>
                     <li><a href="index.html#experience">經歷</a></li>
-                    <li><a href="index.html#certifications">證照</a></li>
                     <li><a href="index.html#portfolio">作品</a></li>
                 </ul>
-            </div>
-            <div class="footer-info">
-                <p>Name : 郭乃瑜</p>
-                <div class="contact-section">
-                    <button class="copy-btn" onclick="handleCopy('email', this)">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-envelope" viewBox="0 0 16 16">
-                            <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z"/>
+                <div class="footer-slash"></div>
+                <div class="footer-contact">
+                    <a href="mailto:0614nancy@gmail.com" class="contact-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                            <polyline points="22,6 12,13 2,6"></polyline>
                         </svg>
-                        <span class="btn-text" style="text-indent: 0.5em;">複製Email</span>
-                    </button>
-                </div>
-                <div class="contact-section">
-                    <button class="copy-btn" onclick="handleCopy('phone', this)">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-telephone" viewBox="0 0 16 16">
-                            <path d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.6 17.6 0 0 0 4.168 6.608 17.6 17.6 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.68.68 0 0 0-.58-.122l-2.19.547a1.75 1.75 0 0 1-1.657-.459L5.482 8.062a1.75 1.75 0 0 1-.46-1.657l.548-2.19a.68.68 0 0 0-.122-.58zM1.884.511a1.745 1.745 0 0 1 2.612.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z"/>
+                        <span>0614nancy@gmail.com</span>
+                    </a>
+                    <a href="tel:0934042566" class="contact-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
                         </svg>
-                        <span class="btn-text" style="text-indent: 0.5em;">複製手機號碼</span>
-                    </button>
+                        <span>0934042566</span>
+                    </a>
                 </div>
             </div>
-            <div class="footer-character">
-                <img id="footer-gif" data-src="assets/240.gif" alt="Character" class="seated-gif" decoding="async">
-            </div>
+        </div>
+        <div class="footer-character-wrap">
+            <img src="assets/240-poster.png" data-gif-src="assets/240.gif" alt="Nai Yu Character" id="secret-gif-trigger" class="footer-character-gif">
         </div>
     </footer>
-    <div id="scene-lightbox" class="lightbox" onclick="closeSceneLightbox(event)">
-        <span class="close-btn" onclick="closeSceneLightbox(event)">&times;</span>
-        <div class="scene-lightbox-content" onclick="event.stopPropagation()">
-            <div id="scene-lightbox-main"></div>
-        </div>
-        <div class="scene-lightbox-thumbnails" id="scene-thumbnails-container" onclick="event.stopPropagation()"></div>
-    </div>
     <script src="js/script.js"></script>
 </body>
 </html>

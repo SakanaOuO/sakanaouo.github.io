@@ -1,174 +1,370 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="zh-TW">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Nai Yu_Portfolio</title>
-        <link href="assets/fish_icon_1.png" rel="icon">
+    <link href="assets/fish_icon_1.png" rel="icon">
+    <title>Nai Yu_Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Sans+TC:wght@400;500&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet">
+    <script>document.documentElement.classList.add("is-loading");</script>
     <link rel="stylesheet" href="css/style.css">
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-4LPD5GLNXB"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'G-4LPD5GLNXB');
-    </script>
+    <noscript><style>#site-loader{display:none!important}</style></noscript>
 </head>
 <body>
-    <div id="loading-screen">
-        <div class="loader"></div>
-        <p class="loading-text">Loading...</p>
+    <div id="site-loader" class="site-loader" role="status" aria-live="polite" aria-label="頁面載入中">
+        <div class="site-loader__content">
+            <span class="site-loader__spinner" aria-hidden="true"></span>
+            <span class="site-loader__caption">LOADING</span>
+        </div>
     </div>
-    <header>
-        <div class="vertical-line"></div>
-        <nav class="top-nav">
-            <input type="checkbox" id="menu-toggle" class="menu-toggle">
-            <label for="menu-toggle" class="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
-            </label>
+    <header class="navbar">
+        <nav>
             <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="index.html#about-and-skills">關於我</a></li>
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#about">關於我</a></li>
+                <li><a href="index.html#skills">技能</a></li>
                 <li><a href="index.html#experience">經歷</a></li>
-                <li><a href="index.html#certifications">證照</a></li>
                 <li class="dropdown">
-                    <a href="index.html#portfolio" class="dropbtn">作品 ▼</a>
-                    <div class="dropdown-content">
-                        <a href="Graphic_Designer.html">影像/平面設計</a>
-                        <a href="Editor.html">剪輯</a>
-                        <a href="animation.html">2D動畫</a>
-                        <a href="3D-modeling.html">3D作品</a>
-                        <a href="Game.html">遊戲特效/製作</a>
-                    </div>
+                    <a href="index.html#portfolio" class="dropdown-toggle">作品 <span class="arrow">▼</span></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="Graphic_Designer.html">平面設計</a></li>
+                        <li><a href="Editor.html">剪輯</a></li>
+                        <li><a href="animation.html">2D動畫</a></li>
+                        <li><a href="3D-modeling.html">3D作品</a></li>
+                        <li><a href="Game.html">遊戲特效/製作</a></li>
+                    </ul>
                 </li>
             </ul>
         </nav>
-        <div class="main-content">
-            <div class="avatar-group">
+    </header>
+    <main id="home" class="hero-section">
+        <div class="hero-bg"></div>
+        <div class="hero-gradient-overlay"></div>
+        <div class="hero-content">
+            <h1 class="name-zh">郭乃瑜</h1>
+            <h2 class="name-en">NAI YU</h2>
+            <p class="subtitle">3D Artist / Digital Creator</p>
+            <!-- <p class="sub-code">000</p> -->
+        </div>
+        <div class="tapered-divider">
+            <svg viewBox="0 0 1000 6" preserveAspectRatio="none">
+                <path d="M 0,3 Q 500,0 1000,3 Q 500,6 0,3 Z" fill="url(#line-grad)" />
+                <defs>
+                    <linearGradient id="line-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="#8cb8de" stop-opacity="0.15" />
+                        <stop offset="50%" stop-color="#95d1e5" stop-opacity="0.9" />
+                        <stop offset="100%" stop-color="#8cb8de" stop-opacity="0.15" />
+                    </linearGradient>
+                </defs>
+            </svg>
+        </div>
+    </main>
+    <section id="about" class="about-section">
+        <div class="section-container">
+            <div class="section-header">
+                <div class="title-group">
+                    <h2 class="en-title">ABOUT ME</h2>
+                    <h3 class="zh-title">關於我</h3>
+                </div>
+                <div class="header-line">
+                    <div class="header-tapered-line">
+                        <svg viewBox="0 0 1000 6" preserveAspectRatio="none">
+                            <path d="M 0,3 Q 300,0 1000,3 Q 300,6 0,3 Z" fill="url(#line-grad)" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+            <div class="about-content">
+                <p class="first-para">我是郭乃瑜，2024年畢業於嶺東科技大學數位媒體設計系。從高中開始接觸數位媒體設計以來，我便對影像製作、動畫與各類視覺創作充滿熱情，也對新技術和工具充滿好奇。</p>
+                
+                <p>我熟練操作 Adobe 系列軟體，包括 Photoshop、Illustrator、Premiere、After Effects、InDesign 等，並具備影像剪輯、動畫製作、平面設計與視覺排版的實務經驗。在大學期間，我也開始接觸更多元的工具與領域，例如 Unity、Maya、ZBrush、HTML、CSS，以及特效合成與後製技術，這些學習過程讓我發現自己對互動設計、3D 製作、網頁設計也充滿興趣。</p>
+                
+                <p>我曾在剪輯相關工作實習，負責影音後製、LOGO動畫設計、直播技術支援與桌遊拍攝，並與團隊一同完成桌遊開發專案。</p>
+                
+                <p>畢業後，我持續自學 Houdini、Spine、Unreal Engine、Blender 等新工具。我希望未來能進入動畫、剪輯、特效、遊戲製作、互動設計、網頁設計等相關產業，在專業技術上持續成長，並貢獻我的創造力與實作能力。</p>
             </div>
         </div>
-    </header>
-    <section class="hide_houdini-section" id="houdini">
-        <div class="Connection_top"></div>
-        <div class="houdini-container">
-            <div class="houdini-header">
-                <h2 class="houdini-main-title hide_title">面試用分頁</h2>
-                <hr class="houdini-line">
-            </div>
-            <div class="houdini-item">
-                <h3 class="houdini-sub-title hide_houdini_title" style="margin-top: 10%;">Houdini雲海<p>節點/製作過程</p></h3>
-                <div class="houdini-content hide_houdini">
-                    <div class="houdini-text">
-                        <p class="houdini-desc beginning_title">影片中是這個雲朵從無到有的製作過程。原本是要在blender製作雲海，但為了節省效能，最終是在houdini進行雲海製作，且也有進行面數調整，大幅縮短了渲染時長。</p>
+        <div class="tapered-divider">
+            <svg viewBox="0 0 1000 6" preserveAspectRatio="none">
+                <path d="M 0,3 Q 500,0 1000,3 Q 500,6 0,3 Z" fill="url(#line-grad)" />
+                <defs>
+                    <linearGradient id="line-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="#8cb8de" stop-opacity="0.15" />
+                        <stop offset="50%" stop-color="#95d1e5" stop-opacity="0.9" />
+                        <stop offset="100%" stop-color="#8cb8de" stop-opacity="0.15" />
+                    </linearGradient>
+                </defs>
+            </svg>
+        </div>
+    </section>
+    <section id="skills" class="skills-cert-section">
+        <div class="section-container skills-cert-wrapper">
+            <div class="skills-column">
+                <div class="col-header">
+                    <h2 class="en-title">SKILLS</h2>
+                    <h3 class="zh-title">技能</h3>
+                </div>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <h4 class="card-title">平面設計</h4>
+                        <div class="card-line"></div>
+                        <div class="icon-row">
+                            <img src="assets/software/Illustrator.png" alt="Illustrator" title="Illustrator">
+                            <img src="assets/software/indesign.png" alt="InDesign" title="InDesign">
+                            <img src="assets/software/Photoshop.png" alt="Photoshop" title="Photoshop">
+                        </div>
                     </div>
-                    <div class="video-wrapper_Editor">
-                        <video class="portfolio-video" preload="none" poster="assets/portfolio/interview/houdini.jpg" controls>
-                            <source src="assets/portfolio/interview/houdini.mp4" type="video/mp4">
-                        </video>
-                        <div class="video-overlay" onclick="toggleVideo(this)">
-                            <div class="play-btn"></div>
+                    <div class="skill-card">
+                        <h4 class="card-title">剪輯</h4>
+                        <div class="card-line"></div>
+                        <div class="icon-row">
+                            <img src="assets/software/After Effects.png" alt="After Effects" title="After Effects">
+                            <img src="assets/software/Premiere.png" alt="Premiere Pro" title="Premiere Pro">
+                            <img src="assets/software/DaVinci.png" alt="DaVinci Resolve" title="DaVinci Resolve">
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <h4 class="card-title">動畫</h4>
+                        <div class="card-line"></div>
+                        <div class="icon-row">
+                            <img src="assets/software/live2d cubism.png" alt="Live2D" title="Live2D">
+                            <img src="assets/software/spine.png" alt="Spine" title="Spine">
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <h4 class="card-title">3D</h4>
+                        <div class="card-line"></div>
+                        <div class="icon-row icon-row-compact">
+                            <img src="assets/software/blender.png" alt="Blender" title="Blender">
+                            <img src="assets/software/houdini.png" alt="Houdini" title="Houdini">
+                            <img src="assets/software/maya.png" alt="Maya" title="Maya">
+                            <img src="assets/software/Painter.png" alt="Substance 3D Painter" title="Substance 3D Painter">
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <h4 class="card-title">遊戲</h4>
+                        <div class="card-line"></div>
+                        <div class="icon-row">
+                            <img src="assets/software/unity.png" alt="Unity" title="Unity">
+                            <img src="assets/software/unreal.png" alt="Unreal Engine" title="Unreal Engine">
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <h4 class="card-title">網頁設計</h4>
+                        <div class="card-line"></div>
+                        <div class="web-skills-text">
+                            <p>HTML / CSS / RWD</p>
+                            <p>Git / GitHub</p>
                         </div>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
-    <section class="hide_houdini-section" id="houdini">
-        <div class="houdini-container">
-            <div class="houdini-item">
-                <h3 class="houdini-sub-title hide_houdini_title" style="margin-top: 0%;">服裝褶皺</h3>
-                <p class="software-info">
-                    使用軟體：<img src="assets/software/blender.png" title="Blender" class="software-icon"> Blender
-                </p>
-                <div class="houdini-content">
-                    <div class="houdini-text">
-                        <p class="hide_houdini-desc beginning_title">目前正在製作個人原創角色，由朋友協助設計。為了深度還原設計稿中的服裝與褶皺，我使用了雕刻的方式來製作。目前的色彩僅進行初步的分區配色，尚未完成最終的材質與色彩表現</p>
-                    </div>
+            <div class="vertical-divider"></div>
+            <div class="cert-column">
+                <div class="col-header">
+                    <h2 class="en-title">CERTIFICATION</h2>
+                    <h3 class="zh-title">證照</h3>
                 </div>
-                <div class="Clothing_pleats">
-                    <div class="skew-item_houdini clothing-img-container" onclick="openLightbox('modeling_3D_2')">
-                        <img src="assets/portfolio/interview/Wrinkled clothes.jpg" alt="角色建模_細節1">
-                        <div class="hover-overlay"><span>點擊放大</span></div>
-                    </div>
-                    <div class="skew-item_houdini clothing-img-container" onclick="openLightbox('modeling_3D_3')">
-                        <img src="assets/portfolio/interview/Wrinkled clothes_2_1.jpg" alt="角色建模_細節2">
-                        <div class="hover-overlay"><span>點擊放大</span></div>
-                    </div>
-                    <div class="skew-item_houdini clothing-img-container" onclick="openLightbox('modeling_3D_4')">
-                        <img src="assets/portfolio/interview/Wrinkled clothes_2_2.jpg" alt="角色建模_細節3">
-                        <div class="hover-overlay"><span>點擊放大</span></div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="Connection"></div>
-    </section>
-    <div id="matteLightbox" class="modal">
-        <span class="close" onclick="closeLightbox()">&times;</span>
-        <div class="modal-content">
-            <div id="standardLightboxContent" class="lightbox-flex-container">
-                <div class="media-box">
-                    <div class="image-wrapper">
-                        <img id="fullImage" src="" alt="Full Artwork">
-                    </div>
-                </div>
-                <div id="videoBox" class="media-box">
-                    <h4>製作過程</h4>
-                    <div class="video-wrapper">
-                        <video id="fullVideo" autoplay loop controls preload="metadata">
-                            您的瀏覽器不支援影片播放。
-                        </video>
-                    </div>
-                </div>
-            </div>
-            <div id="multiMediaContent" class="multi-media-container" style="display: none;">
-            </div>
-        </div>
-    </div>
-    <footer class="site-footer">
-        <div class="Connection_top"></div>
-        <div class="footer-wrapper">
-            <div class="footer-links">
-                <ul>
-                    <li><a href="index.html#about-and-skills">關於我</a></li>
-                    <li><a href="index.html#experience">經歷</a></li>
-                    <li><a href="index.html#certifications">證照</a></li>
-                    <li><a href="index.html#portfolio">作品</a></li>
+                <ul class="cert-list">
+                    <li>印前製程-圖文組版PC (丙級)</li>
+                    <li>網頁設計 (丙級)</li>
+                    <li>TQC_影像編輯製作</li>
+                    <li>TQC-OA 辦公軟體應用類</li>
+                    <li>Adobe ACP _ Photoshop</li>
+                    <li>Adobe ACP _ illustrator</li>
+                    <li>Adobe 視覺設計專家證書</li>
                 </ul>
             </div>
-            <div class="footer-info">
-                <p>Name : 郭乃瑜</p>
-                <div class="contact-section">
-                    <button class="copy-btn" onclick="handleCopy('email', this)">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-envelope" viewBox="0 0 16 16">
-                            <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z"/>
-                        </svg>
-                        <span class="btn-text" style="text-indent: 0.5em;">複製Email</span>
-                    </button>
+        </div>
+        <div class="tapered-divider">
+            <svg viewBox="0 0 1000 6" preserveAspectRatio="none">
+                <path d="M 0,3 Q 500,0 1000,3 Q 500,6 0,3 Z" fill="url(#line-grad)" />
+            </svg>
+        </div>
+    </section>
+    <section id="experience" class="experience-section">
+        <div class="exp-bg"></div>
+        <div class="exp-overlay"></div>
+        <div class="section-container exp-container">
+            <div class="col-header">
+                <h2 class="en-title">EXPERIENCE</h2>
+                <h3 class="zh-title">經歷</h3>
+            </div>
+            <div class="timeline-wrapper">
+                <div class="timeline-track"></div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2017 - 2020</div>
+                    <h4 class="timeline-title">大明高中 - 多媒體動畫科</h4>
+                    <p class="timeline-desc">我是在高中時才開始接觸設計，也是在這時為 adobe 系列的軟體打下了豐厚的基礎。</p>
                 </div>
-                <div class="contact-section">
-                    <button class="copy-btn" onclick="handleCopy('phone', this)">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-telephone" viewBox="0 0 16 16">
-                            <path d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.6 17.6 0 0 0 4.168 6.608 17.6 17.6 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.68.68 0 0 0-.58-.122l-2.19.547a1.75 1.75 0 0 1-1.657-.459L5.482 8.062a1.75 1.75 0 0 1-.46-1.657l.548-2.19a.68.68 0 0 0-.122-.58zM1.884.511a1.745 1.745 0 0 1 2.612.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z"/>
-                        </svg>
-                        <span class="btn-text" style="text-indent: 0.5em;">複製手機號碼</span>
-                    </button>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2023 - 7~8月</div>
+                    <h4 class="timeline-title">光言工作室 - 剪輯實習生</h4>
+                    <p class="timeline-desc">負責剪輯客戶的影片、製作片頭 LOGO、拍攝桌遊遊玩過程等。我也是在這次的實習中第一次接觸到AI繪圖，雖然只有兩個月的實習，但也學到了很多東西。</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2020 - 2024</div>
+                    <h4 class="timeline-title">嶺東科技大學 - 數位多媒體設計系</h4>
+                    <p class="timeline-desc">就讀大學的四年間，學到了許多我一直想學的專業技術，例如 3D 建模、渲染、前端程式等等，也是在這時候我發現我對於 3D 場景打光、後製、特效、動畫等方面很有興趣。</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2017 - 2020</div>
+                    <h4 class="timeline-title">大明高中 - 多媒體動畫科</h4>
+                    <p class="timeline-desc">我是在高中時才開始接觸設計，也是在這時為 adobe 系列的軟體打下了豐厚的基礎。</p>
                 </div>
             </div>
-            <div class="footer-character">
-                <img id="footer-gif" data-src="assets/240.gif" alt="Character" class="seated-gif" decoding="async">
+        </div>
+        <div class="tapered-divider">
+            <svg viewBox="0 0 1000 6" preserveAspectRatio="none">
+                <path d="M 0,3 Q 500,0 1000,3 Q 500,6 0,3 Z" fill="url(#line-grad)" />
+            </svg>
+        </div>
+    </section>
+    <section id="portfolio" class="works-section">
+        <div class="section-container">
+            <div class="col-header">
+                <h2 class="en-title">WORKS</h2>
+                <h3 class="zh-title">作品</h3>
             </div>
+            <div class="works-grid">
+                <a href="Graphic_Designer.html" class="work-card-outer">
+                    <div class="work-card-inner">
+                        <img src="assets/BG_3.jpg"  style="object-position: 35% center;" alt="平面設計 Graphic Designer" class="work-bg">
+                        <div class="work-info-bar">
+                            <div class="work-titles">
+                                <span class="work-zh">平面設計</span>
+                                <span class="work-en">Graphic Designer</span>
+                            </div>
+                            <div class="work-arrow-btn">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="13 6 19 12 13 18"></polyline>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+                <a href="Editor.html" class="work-card-outer">
+                    <div class="work-card-inner">
+                        <img src="assets/BG_4.jpg" alt="剪輯 Editor" class="work-bg">
+                        <div class="work-info-bar">
+                            <div class="work-titles">
+                                <span class="work-zh">剪輯</span>
+                                <span class="work-en">Editor</span>
+                            </div>
+                            <div class="work-arrow-btn">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="13 6 19 12 13 18"></polyline>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+                <a href="animation.html" class="work-card-outer">
+                    <div class="work-card-inner">
+                        <img src="assets/BG_5.jpg" alt="2D動畫 Animation" class="work-bg">
+                        <div class="work-info-bar">
+                            <div class="work-titles">
+                                <span class="work-zh">2D動畫</span>
+                                <span class="work-en">Animation</span>
+                            </div>
+                            <div class="work-arrow-btn">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="13 6 19 12 13 18"></polyline>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+                <a href="3D-modeling.html" class="work-card-outer">
+                    <div class="work-card-inner">
+                        <img src="assets/BG_6.jpg" style="object-position: 75% center;" alt="3D作品 3D Digital Creation" class="work-bg">
+                        <div class="work-info-bar">
+                            <div class="work-titles">
+                                <span class="work-zh">3D作品</span>
+                                <span class="work-en">3D Digital Creation</span>
+                            </div>
+                            <div class="work-arrow-btn">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="13 6 19 12 13 18"></polyline>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+                <a href="Game.html" class="work-card-outer">
+                    <div class="work-card-inner">
+                        <img src="assets/GAME.jpg" style="object-position: 65% center; transform: scale(1.3);" alt="遊戲 Game" class="work-bg">
+                        <div class="work-info-bar">
+                            <div class="work-titles">
+                                <span class="work-zh">遊戲</span>
+                                <span class="work-en">Game</span>
+                            </div>
+                            <div class="work-arrow-btn">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="13 6 19 12 13 18"></polyline>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+    <footer class="site-footer">
+        <img src="assets/tt.png" alt="" class="footer-bg-img">
+        <div class="section-container footer-container">
+            <div class="footer-main-row">
+                <ul class="footer-nav">
+                    <li><a href="index.html#home">首頁</a></li>
+                    <li><a href="index.html#about">關於我</a></li>
+                    <li><a href="index.html#skills">技能</a></li>
+                    <li><a href="index.html#experience">經歷</a></li>
+                    <li><a href="index.html#portfolio">作品</a></li>
+                </ul>
+                <div class="footer-slash"></div>
+                <div class="footer-contact">
+                    <a href="mailto:0614nancy@gmail.com" class="contact-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                            <polyline points="22,6 12,13 2,6"></polyline>
+                        </svg>
+                        <span>0614nancy@gmail.com</span>
+                    </a>
+                    <a href="tel:0934042566" class="contact-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                        </svg>
+                        <span>0934042566</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-character-wrap">
+            <img src="assets/240-poster.png" data-gif-src="assets/240.gif" alt="Nai Yu Character" id="secret-gif-trigger" class="footer-character-gif">
         </div>
     </footer>
-    <div id="scene-lightbox" class="lightbox" onclick="closeSceneLightbox(event)">
-        <span class="close-btn" onclick="closeSceneLightbox(event)">&times;</span>
-        <div class="scene-lightbox-content" onclick="event.stopPropagation()">
-            <div id="scene-lightbox-main"></div>
+    <div id="secret-modal" class="secret-modal-overlay">
+        <div class="secret-modal-box">
+            <button id="close-modal-btn" class="modal-close" aria-label="關閉">&times;</button>
+            <h3 class="modal-title">開發日誌與未公開手稿</h3>
+            <p class="modal-desc">此區域收錄 Houdini 節點實驗與角色建模開發紀錄，請輸入通行密碼。</p>
+            <div class="modal-input-group">
+                <input type="password" id="secret-password-input" placeholder="請輸入密碼..." autocomplete="off">
+                <button id="submit-password-btn">進入</button>
+            </div>
+            <p id="password-error-msg" class="error-msg">密碼不正確，請再試一次。</p>
         </div>
-        <div class="scene-lightbox-thumbnails" id="scene-thumbnails-container" onclick="event.stopPropagation()"></div>
     </div>
     <script src="js/script.js"></script>
 </body>

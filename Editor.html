@@ -1,230 +1,260 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="zh-TW">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Nai Yu_Portfolio</title>
-        <link href="assets/fish_icon_1.png" rel="icon">
+    <link href="assets/fish_icon_1.png" rel="icon">
+    <title>Nai Yu_Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Sans+TC:wght@400;500&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet">
+    <script>document.documentElement.classList.add("is-loading");</script>
     <link rel="stylesheet" href="css/style.css">
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-4LPD5GLNXB"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'G-4LPD5GLNXB');
-    </script>    
+    <noscript><style>#site-loader{display:none!important}</style></noscript>
 </head>
 <body>
-    <div id="loading-screen">
-        <div class="loader"></div>
-        <p class="loading-text">Loading...</p>
+    <div id="site-loader" class="site-loader" role="status" aria-live="polite" aria-label="頁面載入中">
+        <div class="site-loader__content">
+            <span class="site-loader__spinner" aria-hidden="true"></span>
+            <span class="site-loader__caption">LOADING</span>
+        </div>
     </div>
-    <header class="portfolio-Editor">
-        <div class="vertical-line"></div>
-        <nav class="top-nav">
-            <input type="checkbox" id="menu-toggle" class="menu-toggle">
-            <label for="menu-toggle" class="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
-            </label>
+    <header class="navbar">
+        <nav>
             <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="index.html#about-and-skills">關於我</a></li>
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#about">關於我</a></li>
+                <li><a href="index.html#skills">技能</a></li>
                 <li><a href="index.html#experience">經歷</a></li>
-                <li><a href="index.html#certifications">證照</a></li>
                 <li class="dropdown">
-                    <a href="index.html#portfolio" class="dropbtn">作品 ▼</a>
-                    <div class="dropdown-content">
-                        <a href="Graphic_Designer.html">影像/平面設計</a>
-                        <a href="Editor.html">剪輯</a>
-                        <a href="animation.html">2D動畫</a>
-                        <a href="3D-modeling.html">3D作品</a>
-                        <a href="Game.html">遊戲特效/製作</a>
-                    </div>
+                    <a href="index.html#portfolio" class="dropdown-toggle">作品 <span class="arrow">▼</span></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="Graphic_Designer.html">平面設計</a></li>
+                        <li><a href="Editor.html">剪輯</a></li>
+                        <li><a href="animation.html">2D動畫</a></li>
+                        <li><a href="3D-modeling.html">3D作品</a></li>
+                        <li><a href="Game.html">遊戲特效/製作</a></li>
+                    </ul>
                 </li>
             </ul>
         </nav>
-        <div class="main-content">
-            <div class="avatar-group">
-            </div>
-        </div>
-        <div class="Connection"></div>
     </header>
-    <section class="video-timeline-section">
-        <div class="Connection_top"></div>
-        <div class="sticky-bg">
-            <div class="bg-overlay"></div> </div>
-        <div class="scroll-content">
-            <div class="timeline-container">             
-                <div class="timeline-line"></div>
-                <div class="timeline-item">
-                    <div class="timeline-dot_Editor"></div>
-                    <div class="item-content">
-                        <div class="video-wrapper_Editor">
-                            <video class="portfolio-video" preload="none" poster="assets/portfolio/Editor/Transition Editing.jpg" controls>
-                                <source src="assets/portfolio/Editor/Transition Editing.mp4" type="video/mp4">
-                            </video>
-                            <div class="video-overlay" onclick="toggleVideo(this)">
-                                <div class="play-btn"></div>
+    <main id="home" class="hero-section">
+        <div class="hero-bg-Editor"></div>
+        <div class="hero-gradient-overlay"></div>
+        <div class="hero-content">
+            <h1 class="name-zh">Editing</h1>
+            <p class="subtitle">剪輯</p>
+            <!-- <p class="sub-code">000</p> -->
+        </div>
+        <div class="tapered-divider">
+            <svg viewBox="0 0 1000 6" preserveAspectRatio="none">
+                <path d="M 0,3 Q 500,0 1000,3 Q 500,6 0,3 Z" fill="url(#line-grad)" />
+                <defs>
+                    <linearGradient id="line-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="#8cb8de" stop-opacity="0.15" />
+                        <stop offset="50%" stop-color="#95d1e5" stop-opacity="0.9" />
+                        <stop offset="100%" stop-color="#8cb8de" stop-opacity="0.15" />
+                    </linearGradient>
+                </defs>
+            </svg>
+        </div>
+    </main>
+    <svg width="0" height="0" style="position: absolute;">
+        <defs>
+            <linearGradient id="line-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#8cb8de" stop-opacity="0.15" />
+                <stop offset="50%" stop-color="#95d1e5" stop-opacity="0.9" />
+                <stop offset="100%" stop-color="#8cb8de" stop-opacity="0.15" />
+            </linearGradient>
+        </defs>
+    </svg>
+    <div class="fixed-page-bg"></div>
+    <div class="fixed-page-overlay"></div>
+    <main class="editor-timeline-section">
+        <div class="section-container">
+            <div class="v-timeline-wrapper">
+                <div class="v-timeline-line"></div>
+                <!-- ================= 專案 1：轉場特效 ================= -->
+                <article class="v-timeline-item">
+                    <div class="v-timeline-dot"></div>
+                    <div class="v-item-content">
+                        <div class="v-media-col">
+                            <div class="v-media-box">
+                                <video class="portfolio-video" data-poster="assets/portfolio/Editor/Transition Editing.jpg" controls="" preload="none">
+                                        <source data-src="assets/portfolio/Editor/Transition Editing.mp4" type="video/mp4">
+                                </video>
                             </div>
                         </div>
-                        <div class="text-content">
-                            <div class="item-header">
-                                <h3 class="title">轉場特效</h3>
-                                <div class="line"></div>
+                        <div class="v-info-col">
+                            <div class="v-item-header">
+                                <h2 class="v-item-title">轉場特效</h2>
+                                <div class="header-tapered-line v-item-line">
+                                    <svg viewBox="0 0 600 6" preserveAspectRatio="none">
+                                        <path d="M 0,3 Q 300,0 600,3 Q 300,6 0,3 Z" fill="url(#line-grad)" />
+                                    </svg>
+                                </div>
                             </div>
-                            <p class="meta">完成時間：2020年12月</p>
-                            <p class="Using_software" style="margin-bottom: 15px;">使用軟體：<img src="assets/software/After Effects.png" title="After Effects" class="software-icon">After Effects</p>
-                            <p class="meta">若影片載入過久也可至雲端觀看：<a href="https://drive.google.com/file/d/15D7rdJd3PmtlTFBdcnuKsrOYrbe9_hWJ/view?usp=sharing">雲端連結</a></p>
-                            <p class="short_film_con">
-                                將畫面配合BGM加入各種轉場特效，是我平常沒事時蠻喜歡做的事情，不只可以練習轉場的製作，看到成品也會很有成就感！
+                            <div class="v-item-meta">
+                                <p>完成時間：2020年12月</p>
+                                <p>使用軟體：After Effects</p>
+                                <p>若有片源入鏡大多皆是這兩個：<a href="#" target="_blank" class="v-link">點我連結</a></p>
+                            </div>
+                            <p class="v-item-desc">
+                                主要是搭配BGM加入各種轉場特效，也是從這時才學會做流動的筆觸，不只可以用在轉場特效的製作，在製作片頭時也非常有質感。
                             </p>
                         </div>
                     </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-dot_Editor"></div>
-                    <div class="item-content">
-                        <div class="video-wrapper_Editor">
-                            <video class="portfolio-video" preload="none" poster="assets/portfolio/Editor/PV.jpg" controls>
-                                <source src="assets/portfolio/Editor/PV.mp4" type="video/mp4">
-                            </video>
-                            <div class="video-overlay" onclick="toggleVideo(this)">
-                                <div class="play-btn"></div>
+                </article>
+                <!-- ================= 專案 2：文字PV ================= -->
+                <article class="v-timeline-item">
+                    <div class="v-timeline-dot"></div>
+                    <div class="v-item-content">
+                        <div class="v-media-col">
+                            <div class="v-media-box">
+                                <video class="portfolio-video" data-poster="assets/portfolio/Editor/PV.jpg" controls="" preload="none">
+                                        <source data-src="assets/portfolio/Editor/PV.mp4" type="video/mp4">
+                                </video>
                             </div>
                         </div>
-                        <div class="text-content">
-                            <div class="item-header">
-                                <h3 class="title">文字PV</h3>
-                                <div class="line"></div>
+                        <div class="v-info-col">
+                            <div class="v-item-header">
+                                <h2 class="v-item-title">文字PV</h2>
+                                <div class="header-tapered-line v-item-line">
+                                    <svg viewBox="0 0 600 6" preserveAspectRatio="none">
+                                        <path d="M 0,3 Q 300,0 600,3 Q 300,6 0,3 Z" fill="url(#line-grad)" />
+                                    </svg>
+                                </div>
                             </div>
-                            <p class="meta">完成時間：2025年8月</p>
-                            <p class="Using_software" style="margin-bottom: 15px;">使用軟體：<img src="assets/software/After Effects.png" title="After Effects" class="software-icon">After Effects</p>
-                            <p class="meta">完整影片請至雲端觀看：<a href="https://drive.google.com/file/d/1A0f1eZ78J1txBRfnpWWEwKxHp-u1-6PA/view?usp=sharing">雲端連結</a></p>
-                            <p class="short_film_con">
-                                這是我第一次製作PV字幕，也接觸到了很多以前沒發現的插件，以及許多沒製作過的文字特效。
+                            <div class="v-item-meta">
+                                <p>完成時間：2023年6月</p>
+                                <p>使用軟體：After Effects</p>
+                                <p>完整影片請至這裡觀看：<a href="#" target="_blank" class="v-link">點我連結</a></p>
+                            </div>
+                            <p class="v-item-desc">
+                                這是我第一次做的PV字體，也是用到了很多AE的3D空間操作，以及許多製作動態文字特效。
                             </p>
                         </div>
                     </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-dot_Editor"></div>
-                    <div class="item-content">
-                        <div class="video-wrapper_Editor">
-                            <video class="portfolio-video" preload="none" poster="assets/portfolio/Editor/montage_1.jpg" controls>
-                                <source src="assets/portfolio/Editor/montage_1.mp4" type="video/mp4">
-                            </video>
-                            <div class="video-overlay" onclick="toggleVideo(this)">
-                                <div class="play-btn"></div>
+                </article>
+                <!-- ================= 專案 3：剪輯實習 (含下方3張小圖框) ================= -->
+                <article class="v-timeline-item">
+                    <div class="v-timeline-dot v-dot-internship"></div>                    
+                    <div class="v-item-content">
+                        <div class="v-media-col">
+                            <div class="v-media-box">
+                                <video class="portfolio-video" data-poster="assets/portfolio/Editor/montage_1.jpg" controls="" preload="none">
+                                        <source data-src="assets/portfolio/Editor/montage_1.mp4" type="video/mp4">
+                                </video>
+                            </div>
+                            <div class="v-sub-media-grid">
+                                <div class="v-sub-box">
+                                    <video class="portfolio-video" data-poster="assets/portfolio/Editor/montage_2.jpg" controls="" preload="none">
+                                        <source data-src="assets/portfolio/Editor/montage_2.mp4" type="video/mp4">
+                                    </video>
+                                </div>
+                                <div class="v-sub-box">
+                                    <video class="portfolio-video" data-poster="assets/portfolio/Editor/montage_3.jpg" controls="" preload="none">
+                                        <source data-src="assets/portfolio/Editor/montage_3.mp4" type="video/mp4">
+                                    </video>
+                                </div>
+                                <div class="v-sub-box">                                
+                                    <video class="portfolio-video" data-poster="assets/portfolio/Editor/montage_4.jpg" controls="" preload="none">
+                                        <source data-src="assets/portfolio/Editor/montage_4.mp4" type="video/mp4">
+                                    </video>
+                                </div>
                             </div>
                         </div>
-                        <div class="text-content">
-                            <div class="item-header">
-                                <h3 class="title">剪輯實習</h3>
-                                <div class="line"></div>
+                        <div class="v-info-col">
+                            <div class="v-item-header">
+                                <h2 class="v-item-title">剪輯實習</h2>
+                                <div class="header-tapered-line v-item-line">
+                                    <svg viewBox="0 0 600 6" preserveAspectRatio="none">
+                                        <path d="M 0,3 Q 300,0 600,3 Q 300,6 0,3 Z" fill="url(#line-grad)" />
+                                    </svg>
+                                </div>
                             </div>
-                            <p class="meta">完成時間：2023年7月</p>
-                            <p class="Using_software">使用軟體：<img src="assets/software/Premiere.png" title="Premiere" class="software-icon">Premiere</p>
-                            <p class="short_film_con">
-                                實習時接觸了很多拍攝，也是第一次按照客戶要求剪輯影片，雖然片長並沒有很長，但也算是一次非常特別的經驗，看著案子完成，也非常的有成就感！
+                            <div class="v-item-meta">
+                                <p>完成時間：2023年7月</p>
+                                <p>使用軟體：Premiere</p>
+                                <p>若有片源入鏡大多皆是這兩個：<a href="#" target="_blank" class="v-link">點我連結</a></p>
+                            </div>
+                            <p class="v-item-desc">
+                                在實習時學到了很多東西，也是第一次幫客戶製作剪輯影片，雖然不是什麼大案子，但也是第一次有客戶對我誇獎，覺得很不可思議，也非常的有成就感。
                             </p>
                         </div>
                     </div>
-                    <div class="montage">
-                        <div class="video-wrapper_Editor">
-                            <video class="portfolio-video" preload="none" poster="assets/portfolio/Editor/montage_2.jpg" controls>
-                                <source src="assets/portfolio/Editor/montage_2.mp4" type="video/mp4">
-                            </video>
-                            <div class="video-overlay" onclick="toggleVideo(this)">
-                                <div class="play-btn"></div>
+                </article>
+                <!-- ================= 專案 4：微電影剪輯 ================= -->
+                <article class="v-timeline-item">
+                    <div class="v-timeline-dot"></div>
+                    <div class="v-item-content">
+                        <div class="v-media-col">
+                            <div class="v-media-box">
+                                <video class="portfolio-video" data-poster="assets/portfolio/Editor/short film.jpg" controls="" preload="none">
+                                        <source data-src="assets/portfolio/Editor/short film.mp4" type="video/mp4">
+                                </video>
                             </div>
                         </div>
-                        <div class="video-wrapper_Editor">
-                            <video class="portfolio-video" preload="none" poster="assets/portfolio/Editor/montage_3.jpg" controls>
-                                <source src="assets/portfolio/Editor/montage_3.mp4" type="video/mp4">
-                            </video>
-                            <div class="video-overlay" onclick="toggleVideo(this)">
-                                <div class="play-btn"></div>
+                        <div class="v-info-col">
+                            <div class="v-item-header">
+                                <h2 class="v-item-title">微電影剪輯</h2>
+                                <div class="header-tapered-line v-item-line">
+                                    <svg viewBox="0 0 600 6" preserveAspectRatio="none">
+                                        <path d="M 0,3 Q 300,0 600,3 Q 300,6 0,3 Z" fill="url(#line-grad)" />
+                                    </svg>
+                                </div>
                             </div>
-                        </div>
-                        <div class="video-wrapper_Editor">
-                            <video class="portfolio-video" preload="none" poster="assets/portfolio/Editor/montage_4.jpg" controls>
-                                <source src="assets/portfolio/Editor/montage_4.mp4" type="video/mp4">
-                            </video>
-                            <div class="video-overlay" onclick="toggleVideo(this)">
-                                <div class="play-btn"></div>
+                            <div class="v-item-meta">
+                                <p>完成時間：2019年5月</p>
+                                <p>使用軟體：Premiere</p>
+                                <p>完整影片請至Youtube觀看：<a href="#" target="_blank" class="v-link">點我連結</a></p>
+                                <p class="meta-gap">主要負責：導演、剪輯</p>
+                                <p>獲獎：2019南投民族微電影年度 - 入圍獎、桃園電影節 競賽 - 優選</p>
                             </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-dot_Editor"></div>
-                    <div class="item-content">
-                        <div class="video-wrapper_Editor">
-                            <video class="portfolio-video" preload="none" poster="assets/portfolio/Editor/short film.jpg" controls>
-                                <source src="assets/portfolio/Editor/short film.mp4" type="video/mp4">
-                            </video>
-                            <div class="video-overlay" onclick="toggleVideo(this)">
-                                <div class="play-btn"></div>
-                            </div>
-                        </div>
-                        <div class="text-content">
-                            <div class="item-header">
-                                <h3 class="title">微電影剪輯</h3>
-                                <div class="line"></div>
-                            </div>
-                            <p class="meta">完成時間：2019年8月</p>
-                            <p class="Using_software">使用軟體：<img src="assets/software/Premiere.png" title="Premiere" class="software-icon">Premiere</p>
-                            <p class="meta">完整影片請至youtube觀看：<a href="https://youtu.be/nEIz5-i9Lmo?si=cGplBa5VLUmCrBnm">yt連結</a></p>
-                             <p class="meta_con">主要負責：導演、剪輯</p>
-                            <p class="meta_con">獲獎：2019台中女孩圓夢計畫 - 入圍獎 、 校內 數位影音類 - 優勝</p>
-                            <p class="short_film_con">
-                                這支微電影是高中的畢業專題，也是我第一次製作微電影，拍攝過程雖然很辛苦但也很有趣，認識了許多人，也明白了一支影片不論長短背後都付出了許多心血，也是在這次的拍攝中我第一次使用空拍無人機，是一次很特別也很有趣的經歷！
+                            <p class="v-item-desc">
+                                這支微電影對我而言意義非凡，是我人生第一支微電影，是跟幾位很好的同學一起合力完成，講述了許多人，但卻花了一支影片才賺取很多人的目光？我們很開心，也是在這部微電影中我第一次使用AE做真人特效，是一次很特別也很有趣的經驗！
                             </p>
                         </div>
                     </div>
-                </div>
+                </article>
             </div>
         </div>
-        <div class="Connection"></div>
-    </section>
+    </main>
     <footer class="site-footer">
-        <div class="Connection_top"></div>
-        <div class="footer-wrapper">
-            <div class="footer-links">
-                <ul>
-                    <li><a href="index.html#about-and-skills">關於我</a></li>
+        <img src="assets/tt.png" alt="" class="footer-bg-img">
+        <div class="section-container footer-container">
+            <div class="footer-main-row">
+                <ul class="footer-nav">
+                    <li><a href="index.html#home">首頁</a></li>
+                    <li><a href="index.html#about">關於我</a></li>
+                    <li><a href="index.html#skills">技能</a></li>
                     <li><a href="index.html#experience">經歷</a></li>
-                    <li><a href="index.html#certifications">證照</a></li>
                     <li><a href="index.html#portfolio">作品</a></li>
                 </ul>
-            </div>
-            <div class="footer-info">
-                <p>Name : 郭乃瑜</p>
-                <div class="contact-section">
-                    <button class="copy-btn" onclick="handleCopy('email', this)">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-envelope" viewBox="0 0 16 16">
-                            <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z"/>
+                <div class="footer-slash"></div>
+                <div class="footer-contact">
+                    <a href="mailto:0614nancy@gmail.com" class="contact-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                            <polyline points="22,6 12,13 2,6"></polyline>
                         </svg>
-                        <span class="btn-text" style="text-indent: 0.5em;">複製Email</span>
-                    </button>
-                </div>
-                <div class="contact-section">
-                    <button class="copy-btn" onclick="handleCopy('phone', this)">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-telephone" viewBox="0 0 16 16">
-                            <path d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.6 17.6 0 0 0 4.168 6.608 17.6 17.6 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.68.68 0 0 0-.58-.122l-2.19.547a1.75 1.75 0 0 1-1.657-.459L5.482 8.062a1.75 1.75 0 0 1-.46-1.657l.548-2.19a.68.68 0 0 0-.122-.58zM1.884.511a1.745 1.745 0 0 1 2.612.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z"/>
+                        <span>0614nancy@gmail.com</span>
+                    </a>
+                    <a href="tel:0934042566" class="contact-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
                         </svg>
-                        <span class="btn-text" style="text-indent: 0.5em;">複製手機號碼</span>
-                    </button>
+                        <span>0934042566</span>
+                    </a>
                 </div>
             </div>
-            <div class="footer-character">
-                <img id="footer-gif" data-src="assets/240.gif" alt="Character" class="seated-gif" decoding="async">
-            </div>
+        </div>
+        <div class="footer-character-wrap">
+            <img src="assets/240-poster.png" data-gif-src="assets/240.gif" alt="Nai Yu Character" id="secret-gif-trigger" class="footer-character-gif">
         </div>
     </footer>
     <script src="js/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/page-flip@2.0.7/dist/js/page-flip.browser.min.js"></script>
 </body>
 </html>

@@ -1,219 +1,306 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="zh-TW">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Nai Yu_Portfolio</title>
-        <link href="assets/fish_icon_1.png" rel="icon">
+    <link href="assets/fish_icon_1.png" rel="icon">
+    <title>Nai Yu_Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Sans+TC:wght@400;500&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet">
+    <script>document.documentElement.classList.add("is-loading");</script>
     <link rel="stylesheet" href="css/style.css">
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-4LPD5GLNXB"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'G-4LPD5GLNXB');
-    </script>
+    <noscript><style>#site-loader{display:none!important}</style></noscript>
 </head>
 <body>
-    <div id="loading-screen">
-        <div class="loader"></div>
-        <p class="loading-text">Loading...</p>
+    <div id="site-loader" class="site-loader" role="status" aria-live="polite" aria-label="頁面載入中">
+        <div class="site-loader__content">
+            <span class="site-loader__spinner" aria-hidden="true"></span>
+            <span class="site-loader__caption">LOADING</span>
+        </div>
     </div>
-    <header class="portfolio-game">
-        <div class="vertical-line"></div>
-        <nav class="top-nav">
-            <input type="checkbox" id="menu-toggle" class="menu-toggle">
-            <label for="menu-toggle" class="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
-            </label>
+    <header class="navbar">
+        <nav>
             <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="index.html#about-and-skills">關於我</a></li>
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#about">關於我</a></li>
+                <li><a href="index.html#skills">技能</a></li>
                 <li><a href="index.html#experience">經歷</a></li>
-                <li><a href="index.html#certifications">證照</a></li>
                 <li class="dropdown">
-                    <a href="index.html#portfolio" class="dropbtn">作品 ▼</a>
-                    <div class="dropdown-content">
-                        <a href="Graphic_Designer.html">影像/平面設計</a>
-                        <a href="Editor.html">剪輯</a>
-                        <a href="animation.html">2D動畫</a>
-                        <a href="3D-modeling.html">3D作品</a>
-                        <a href="Game.html">遊戲特效/製作</a>
-                    </div>
+                    <a href="index.html#portfolio" class="dropdown-toggle">作品 <span class="arrow">▼</span></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="Graphic_Designer.html">平面設計</a></li>
+                        <li><a href="Editor.html">剪輯</a></li>
+                        <li><a href="animation.html">2D動畫</a></li>
+                        <li><a href="3D-modeling.html">3D作品</a></li>
+                        <li><a href="Game.html">遊戲特效/製作</a></li>
+                    </ul>
                 </li>
             </ul>
         </nav>
-        <div class="main-content">
-            <div class="avatar-group"></div>
-        </div>
-        <div class="Connection"></div>
     </header>
-    <section class="houdini-section" id="GameVFX">
-        <div class="Connection_top"></div>
-        <div class="houdini-container">
-            <div class="houdini-header">
-                <h2 class="houdini-main-title">遊戲特效</h2>
-                <hr class="houdini-line">
-                <h3 class="VFX">使用軟體：Unreal 5.8</h3>
-                <div class="vr-game-meta">
-                    <p>完成時間：2026年7月</p>
+    <main id="home" class="hero-section">
+        <div class="hero-bg-game"></div>
+        <div class="hero-gradient-overlay"></div>
+        <div class="hero-content">
+            <h1 class="name-zh">GAME</h1>
+            <p class="subtitle">遊戲設計 / 技能特效</p>
+            <!-- <p class="sub-code">000</p> -->
+        </div>
+        <div class="tapered-divider">
+            <svg viewBox="0 0 1000 6" preserveAspectRatio="none">
+                <path d="M 0,3 Q 500,0 1000,3 Q 500,6 0,3 Z" fill="url(#line-grad)" />
+                <defs>
+                    <linearGradient id="line-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="#8cb8de" stop-opacity="0.15" />
+                        <stop offset="50%" stop-color="#95d1e5" stop-opacity="0.9" />
+                        <stop offset="100%" stop-color="#8cb8de" stop-opacity="0.15" />
+                    </linearGradient>
+                </defs>
+            </svg>
+        </div>
+    </main>
+<!-- ================= 1. 技能特效 (SKILL EFFECTS) ================= -->
+    <section id="skill-effects" class="game-sec skill-vfx-section">
+        <div class="section-container game-container">
+            <div class="game-vfx-top-row">
+                <div class="game-vfx-info-col">
+                    <div class="game-sec-header">
+                        <div class="game-title-row">
+                            <h2 class="game-main-title">技能特效</h2>
+                            <div class="header-tapered-line game-header-line">
+                                <svg viewBox="0 0 600 6" preserveAspectRatio="none">
+                                    <path d="M 0,3 Q 300,0 600,3 Q 300,6 0,3 Z" fill="url(#line-grad)" />
+                                </svg>
+                            </div>
+                        </div>
+                        <h3 class="en-title game-sub-en">SKILL EFFECTS</h3>
+                    </div>
+
+                    <div class="game-meta">
+                        <p>完成時間：2026年8月</p>
+                        <p>使用軟體：Unreal、Blender</p>
+                    </div>
+
+                    <div class="game-desc">
+                        <p class="first-indent">使用Unreal製作的Niagara技能特效，利用Blender製作網格與模型並匯入Unreal進行特效製作。</p>
+                        <p class="first-indent">利用Unreal製作的Niagara技能特效，透過角色動畫觸發與藍圖控制，讓特效能隨著角色動作與滑鼠輸入即時播放與互動。</p>
+                    </div>
+
+                    <div class="game-btn-wrap">
+                        <button type="button" class="capsule-more-btn" data-modal-target="modal-skill-effects">
+                            <span>查看更多</span>
+                            <span class="btn-arrow">→</span>
+                        </button>
+                    </div>
                 </div>
-            </div>
-            <div class="houdini-item">
-                <h3 class="houdini-sub-title" style="margin-top: 10%;">拖尾</h3>
-                <div class="houdini-content flex-row">
-                    <div class="houdini-media" onclick="openLightbox('Motion_Trail_1')">
-                        <video autoplay loop muted playsinline preload="auto" class="media-element">
-                            <source src="assets/portfolio/game/Motion_Trail_1.mp4" type="video/mp4">
-                        </video>
+                <div class="game-vfx-media-col">
+                    <div class="game-vfx-hero-box clickable-media" data-modal-target="modal-skill-effects">
+                        <video data-src="assets/portfolio/game/VFX_1.mp4" loop muted playsinline preload="none" data-autoplay="true" data-poster="assets/video-posters/vfx_1-1be53c2d.jpg"></video>
+                    </div>
+                    <div class="game-vfx-side-stack">
+                        <div class="game-vfx-small-box clickable-media" data-modal-target="modal-skill-effects">
+                            <video data-src="assets/portfolio/game/VFX_2.mp4" loop muted playsinline preload="none" data-autoplay="true" data-poster="assets/video-posters/vfx_2-904c5927.jpg"></video>
+                        </div>
+                        <div class="game-vfx-small-box clickable-media" data-modal-target="modal-skill-effects">
+                            <video data-src="assets/portfolio/game/Motion_Trail_1.mp4" loop muted playsinline preload="none" data-autoplay="true" data-poster="assets/video-posters/motion_trail_1-91a34724.jpg"></video>
+                        </div>
                     </div>
                 </div>
             </div>
-            <div class="houdini-item">
-                <h3 class="houdini-sub-title" style="margin-top: 10%;">技能特效</h3>
-                <div class="houdini-content flex-row">
-                    <div class="houdini-media" onclick="openLightbox('VFX_1')">
-                        <video autoplay loop muted playsinline preload="auto" class="media-element">
-                            <source src="assets/portfolio/game/VFX_1.mp4" type="video/mp4">
-                        </video>
+        </div>
+        <div class="tapered-divider">
+            <svg viewBox="0 0 1000 6" preserveAspectRatio="none">
+                <path d="M 0,3 Q 500,0 1000,3 Q 500,6 0,3 Z" fill="url(#line-grad)" />
+            </svg>
+        </div>
+    </section>
+    <!-- ================= 2. 可探索式 3D 場景 (WIP) (EXPLORATORY SCENE) ================= -->
+    <section id="exploratory-scene" class="game-sec game-split-section">
+        <div class="section-container game-container">
+            <div class="game-sec-header">
+                <div class="game-title-row">
+                    <h2 class="game-main-title">可探索式3D場景 (WIP)</h2>
+                    <div class="header-tapered-line game-header-line">
+                        <svg viewBox="0 0 600 6" preserveAspectRatio="none">
+                            <path d="M 0,3 Q 300,0 600,3 Q 300,6 0,3 Z" fill="url(#line-grad)" />
+                        </svg>
                     </div>
-                    <div class="houdini-media" onclick="openLightbox('VFX_2')">
-                        <video autoplay loop muted playsinline preload="auto" class="media-element">
-                            <source src="assets/portfolio/game/VFX_2.mp4" type="video/mp4">
-                        </video>
+                </div>
+                <h3 class="en-title game-sub-en">EXPLORATORY SCENE</h3>
+            </div>
+            <div class="game-split-row">
+                <div class="game-split-info">
+                    <div class="game-desc">
+                        <p class="first-indent">以Unreal製作的可探索式3D場景，結合環境氛圍與光影，讓玩家能在場景中自由移動與探索。目前仍在持續開發環境細節、互動機制與特效表現，後續會再逐步完善整體體驗。</p>
+                    </div>
+                </div>
+                <div class="game-split-media">
+                    <div class="game-media-box direct-fullscreen-media">
+                        <video data-src="assets/portfolio/game/Environment _1.mp4" loop muted playsinline preload="none" data-autoplay="true" data-poster="assets/video-posters/environment-_1-7eea42a1.jpg"></video>
                     </div>
                 </div>
             </div>
         </div>
     </section>
-    <section id="3DEnvironment" class="houdini-section">
-        <div class="houdini-container">
-            <div class="houdini-header">
-                <h2 class="houdini-main-title">可探索式3D場景（WIP）</h2>
-                <hr class="houdini-line">
-            </div>
-            <div class="houdini-item">
-                <div class="houdini-content flex-row">
-                    <div class="houdini-media" onclick="openLightbox('Motion_Trail_1')">
-                        <video autoplay loop muted playsinline controls preload="auto" class="media-element">
-                            <source src="assets/portfolio/game/Environment _1.mp4" type="video/mp4">
-                        </video>
-                    </div>
-                    <div class="houdini-text">
-                        <p class="houdini-desc beginning_title">以Unreal建置的可探索式3D場景，目前持續進行場景製作。
-                        現階段已實作場景碰撞及樓梯行走等功能，測試角色在三維環境中的移動表現與空間動線。透過即時操作，驗證場景的可探索性與基本互動，並持續完善整體場景。</p>
+    <!-- ================= 3. 遊戲 (GAME PROJECTS) — 大魚吃小魚 ================= -->
+    <section id="game-projects" class="game-sec game-split-section">
+        <div class="section-container game-container">
+            <div class="game-sec-header">
+                <div class="game-title-row">
+                    <h2 class="game-main-title">遊戲</h2>
+                    <div class="header-tapered-line game-header-line">
+                        <svg viewBox="0 0 600 6" preserveAspectRatio="none">
+                            <path d="M 0,3 Q 300,0 600,3 Q 300,6 0,3 Z" fill="url(#line-grad)" />
+                        </svg>
                     </div>
                 </div>
+                <h3 class="en-title game-sub-en">GAME PROJECTS</h3>
             </div>
-        </div>
-    </section>
-    <section class="houdini-section" id="houdini">
-        <div class="houdini-container">
-            <div class="houdini-header">
-                <h2 class="houdini-main-title">Unity</h2>
-                <hr class="houdini-line">
-            </div>
-            <div class="houdini-item">
-                <h3 class="houdini-sub-title" style="margin-top: 10%;">大魚吃小魚</h3>
-                <div class="houdini-content">
-                    <div class="houdini-text">
-                        <p class="houdini-time">完成時間：2021年6月</p>
-                        <p class="houdini-desc beginning_title">
-                            我是大學時才接觸到了遊戲設計，發現遊戲設計比我想的有趣很多，看到別人在遊玩自己做出來的遊戲，儘管只是小遊戲也會讓人感到非常開心。我最喜歡的過程是和別人一起合作的時候，看著大家一起努力做出一樣東西真的會讓人感覺很充實。
-                        </p>
+            <div class="game-split-row game-split-row-aligned">
+                <div class="game-split-info">
+                    <h3 class="game-project-title">大魚吃小魚</h3>
+                    <div class="game-meta">
+                        <p>完成時間：2024年3月</p>
+                        <p>使用軟體：Unity</p>
                     </div>
-                    <div class="houdini-media" onclick="openLightbox('game_1')">
-                        <video autoplay loop muted playsinline class="media-element">
-                            <source src="assets/portfolio/game/game_1.mp4" alt="大魚吃小魚" type="video/mp4">
-                        </video>
+                    <div class="game-desc">
+                        <p class="first-indent">在大學時期接觸到的Unity作品，透過簡單的操作與吞噬成長機制，體驗從小魚逐步成長為大魚的過程。過程中學習了物件移動、碰撞偵測、生成邏輯與基礎UI介面，也是我第一次完整做出可遊玩的遊戲作品。</p>
+                    </div>
+                </div>
+                <div class="game-split-media">
+                    <div class="game-media-box direct-fullscreen-media">
+                        <video data-src="assets/portfolio/game/game_1.mp4" loop muted playsinline preload="none" data-autoplay="true" data-poster="assets/video-posters/game_1-0c80f728.jpg"></video>
                     </div>
                 </div>
             </div>
         </div>
     </section>
-    <div class="vr-game-section">
-        <div class="vr-game_size">
-            <div class="vr-game-info">
-                <h3>VR遊戲</h3>
-                <div class="vr-game-meta">
-                    <p>完成時間：2023年4月</p>
+    <!-- ================= 4. VR 遊戲 ================= -->
+    <section id="vr-game" class="game-sec vr-game-section">
+        <div class="section-container game-container">
+            <div class="vr-game-top-info">
+                <h3 class="game-project-title">VR遊戲</h3>
+                <div class="game-meta">
+                    <p>完成時間：2023年3月</p>
+                    <p>使用軟體：Unity</p>
                 </div>
-                <div class="vr-game-desc">
-                    <p>玩法介紹：進入遊戲往前走會看到兩個告示牌，皆為選擇遊戲難度，選擇完進入後會看到一個大的方塊，上面是英文字母，需照著左邊顯示的中文拼出對應英文單字。</p>
-                </div>
-                <div class="vr-game-Contents beginning_title">
-                    <p>這款遊戲是在課堂上我與組員一起設計出來的，當時我是負責程式的部分，這也是我第一次製作VR遊戲。不過最後並沒有完成，因為課程結束後我沒有VR設備，無法繼續完成這款遊戲，不過在過程中也算是累積了不少的經驗，也發現我還有許多需要進步的地方！</p>
+                <div class="game-desc">
+                    <p class="first-indent">在大學時期使用Unity製作的VR體驗作品，透過頭戴式裝置與控制器互動，讓使用者能沉浸在虛擬空間中進行觀察與操作，也藉此了解了VR空間感、視角舒適度與互動邏輯的設計重點。</p>
+                    <p class="first-indent">這是我第一次嘗試VR開發，從場景配置、互動觸發到測試調整都花了不少時間摸索，但也讓我對沉浸式媒體與互動設計有了更實際的認識，是大學階段相當難忘的一次創作經驗。</p>
                 </div>
             </div>
-            <div class="vr-game-media">
-                <div class="vr-media-wrapper">
-                    <img src="assets/portfolio/game/VR_2.jpg" alt="VR遊戲畫面">
+            <div class="vr-game-dual-grid">
+                <div class="game-media-box direct-fullscreen-media">
+                    <video data-src="assets/portfolio/game/VR_1.mp4" loop muted playsinline preload="none" data-autoplay="true" data-poster="assets/video-posters/vr_1-a2957816.jpg"></video>
                 </div>
-                <div class="vr-media-wrapper">
-                    <video src="assets/portfolio/game/VR_1.mp4" controls preload="metadata"></video>
+                <div class="game-media-box direct-fullscreen-media">
+                    <img src="assets/portfolio/game/VR_2.jpg" alt="VR遊戲畫面 2">
                 </div>
             </div>
         </div>
-        <div class="Connection"></div>
+    </section>
+    <!-- ================= 燈箱：技能特效 (對應圖二：左二小框 + 右一大框) ================= -->
+    <div id="modal-skill-effects" class="work-lightbox-overlay" aria-hidden="true">
+        <div class="work-lightbox-panel lb-env-panel">
+            <button type="button" class="lightbox-close-btn" aria-label="關閉燈箱">&times;</button>
+
+            <div class="lb-env-header">
+                <div class="lb-env-title-row">
+                    <h3 class="shrine-main-title">技能特效</h3>
+                    <div class="header-tapered-line lb-env-top-line">
+                        <svg viewBox="0 0 600 6" preserveAspectRatio="none">
+                            <path d="M 0,3 Q 300,0 600,3 Q 300,6 0,3 Z" fill="url(#line-grad)" />
+                        </svg>
+                    </div>
+                </div>
+                <h4 class="en-title shrine-sub-en">MODELING</h4>
+                <div class="lb-env-tags">
+                    <span class="env-tag-pill">Environment</span>
+                    <span class="env-tag-pill">Modeling</span>
+                    <span class="env-tag-pill">Lighting</span>
+                    <span class="env-tag-pill">Unreal</span>
+                    <span class="env-tag-pill">Blender</span>
+                </div>
+            </div>
+            <div class="lb-vfx-asymmetric-layout">
+                <div class="lb-vfx-left-stack">
+                    <div class="lb-env-box lb-media-box lb-vfx-small-box">
+                        <video data-src="assets/portfolio/game/VFX_2.mp4" loop muted playsinline preload="none" data-autoplay="true" data-poster="assets/video-posters/vfx_2-904c5927.jpg"></video>
+                    </div>
+                    <div class="lb-env-box lb-media-box lb-vfx-small-box">
+                        <video data-src="assets/portfolio/game/Motion_Trail_1.mp4" loop muted playsinline preload="none" data-autoplay="true" data-poster="assets/video-posters/motion_trail_1-91a34724.jpg"></video>
+                    </div>
+                </div>
+                <div class="lb-vfx-right-hero">
+                    <div class="lb-env-box lb-media-box lb-vfx-hero-box">
+                        <video data-src="assets/portfolio/game/VFX_1.mp4" loop muted playsinline preload="none" data-autoplay="true" data-poster="assets/video-posters/vfx_1-1be53c2d.jpg"></video>
+                    </div>
+                </div>
+            </div>
+            <div class="lb-h-divider lb-shader-footer-line">
+                <svg viewBox="0 0 1000 6" preserveAspectRatio="none">
+                    <path d="M 0,3 Q 500,0 1000,3 Q 500,6 0,3 Z" fill="url(#line-grad)" />
+                </svg>
+            </div>
+        </div>
     </div>
+    <div id="fullscreen-media-viewer" class="fs-viewer-overlay" aria-hidden="true">
+        <button type="button" class="fs-close-btn" aria-label="關閉全螢幕">&times;</button>
+        <div id="fs-media-container" class="fs-media-container"></div>
+    </div>
+    <svg width="0" height="0" style="position: absolute;">
+        <defs>
+            <linearGradient id="line-grad-v" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#8cb8de" stop-opacity="0.15" />
+                <stop offset="50%" stop-color="#95d1e5" stop-opacity="0.9" />
+                <stop offset="100%" stop-color="#8cb8de" stop-opacity="0.15" />
+            </linearGradient>
+        </defs>
+    </svg>
     <footer class="site-footer">
-        <div class="Connection_top"></div>
-        <div class="footer-wrapper">
-            <div class="footer-links">
-                <ul>
-                    <li><a href="index.html#about-and-skills">關於我</a></li>
+        <img src="assets/tt.png" alt="" class="footer-bg-img">
+        <div class="section-container footer-container">
+            <div class="footer-main-row">
+                <ul class="footer-nav">
+                    <li><a href="index.html#home">首頁</a></li>
+                    <li><a href="index.html#about">關於我</a></li>
+                    <li><a href="index.html#skills">技能</a></li>
                     <li><a href="index.html#experience">經歷</a></li>
-                    <li><a href="index.html#certifications">證照</a></li>
                     <li><a href="index.html#portfolio">作品</a></li>
                 </ul>
-            </div>
-            <div class="footer-info">
-                <p>Name : 郭乃瑜</p>
-                <div class="contact-section">
-                    <button class="copy-btn" onclick="handleCopy('email', this)">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-envelope" viewBox="0 0 16 16">
-                            <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z"/>
+                <div class="footer-slash"></div>
+                <div class="footer-contact">
+                    <a href="mailto:0614nancy@gmail.com" class="contact-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                            <polyline points="22,6 12,13 2,6"></polyline>
                         </svg>
-                        <span class="btn-text" style="text-indent: 0.5em;">複製Email</span>
-                    </button>
-                </div>
-                <div class="contact-section">
-                    <button class="copy-btn" onclick="handleCopy('phone', this)">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-telephone" viewBox="0 0 16 16">
-                            <path d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.6 17.6 0 0 0 4.168 6.608 17.6 17.6 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.68.68 0 0 0-.58-.122l-2.19.547a1.75 1.75 0 0 1-1.657-.459L5.482 8.062a1.75 1.75 0 0 1-.46-1.657l.548-2.19a.68.68 0 0 0-.122-.58zM1.884.511a1.745 1.745 0 0 1 2.612.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z"/>
+                        <span>0614nancy@gmail.com</span>
+                    </a>
+                    <a href="tel:0934042566" class="contact-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
                         </svg>
-                        <span class="btn-text" style="text-indent: 0.5em;">複製手機號碼</span>
-                    </button>
+                        <span>0934042566</span>
+                    </a>
                 </div>
-            </div>
-            <div class="footer-character">
-                <img id="footer-gif" data-src="assets/240.gif" alt="Character" class="seated-gif" decoding="async">
             </div>
         </div>
+        <div class="footer-character-wrap">
+            <img src="assets/240-poster.png" data-gif-src="assets/240.gif" alt="Nai Yu Character" id="secret-gif-trigger" class="footer-character-gif">
+        </div>
     </footer>
-    <div id="matteLightbox" class="modal">
-        <span class="close" onclick="closeLightbox()">&times;</span>
-        <div class="modal-content">
-            <div id="standardLightboxContent" class="lightbox-flex-container">
-                <div class="media-box">
-                    <h4></h4>
-                    <div class="image-wrapper_Houdini">
-                        <img id="fullImage" src="" alt="Full Artwork">
-                    </div>
-                </div>
-                <div id="videoBox" class="media-box">
-                    <div class="video-wrapper">
-                        <video id="fullVideo" autoplay loop controls preload="metadata">
-                            您的瀏覽器不支援影片播放。
-                        </video>
-                    </div>
-                </div>
+    <div id="secret-modal" class="secret-modal-overlay">
+        <div class="secret-modal-box">
+            <button id="close-modal-btn" class="modal-close" aria-label="關閉">&times;</button>
+            <h3 class="modal-title">開發日誌與未公開手稿</h3>
+            <p class="modal-desc">此區域收錄 Houdini 節點實驗與角色建模開發紀錄，請輸入通行密碼。</p>
+            <div class="modal-input-group">
+                <input type="password" id="secret-password-input" placeholder="請輸入密碼..." autocomplete="off">
+                <button id="submit-password-btn">進入</button>
             </div>
-            <div id="multiMediaContent" class="multi-media-container" style="display: none;">
-            </div>
+            <p id="password-error-msg" class="error-msg">密碼不正確，請再試一次。</p>
         </div>
     </div>
     <script src="js/script.js"></script>

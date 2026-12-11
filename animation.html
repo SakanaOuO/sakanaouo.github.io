@@ -1,264 +1,256 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="zh-TW">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Nai Yu_Portfolio</title>
-        <link href="assets/fish_icon_1.png" rel="icon">
+    <link href="assets/fish_icon_1.png" rel="icon">
+    <title>Nai Yu_Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Sans+TC:wght@400;500&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet">
+    <script>document.documentElement.classList.add("is-loading");</script>
     <link rel="stylesheet" href="css/style.css">
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-4LPD5GLNXB"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'G-4LPD5GLNXB');
-    </script>
+    <noscript><style>#site-loader{display:none!important}</style></noscript>
 </head>
 <body>
-    <div id="loading-screen">
-        <div class="loader"></div>
-        <p class="loading-text">Loading...</p>
+    <div id="site-loader" class="site-loader" role="status" aria-live="polite" aria-label="頁面載入中">
+        <div class="site-loader__content">
+            <span class="site-loader__spinner" aria-hidden="true"></span>
+            <span class="site-loader__caption">LOADING</span>
+        </div>
     </div>
-    <header class="portfolio-ani">
-        <div class="vertical-line"></div>
-        <nav class="top-nav">
-            <input type="checkbox" id="menu-toggle" class="menu-toggle">
-            <label for="menu-toggle" class="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
-            </label>
+    <header class="navbar">
+        <nav>
             <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="index.html#about-and-skills">關於我</a></li>
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#about">關於我</a></li>
+                <li><a href="index.html#skills">技能</a></li>
                 <li><a href="index.html#experience">經歷</a></li>
-                <li><a href="index.html#certifications">證照</a></li>
                 <li class="dropdown">
-                    <a href="index.html#portfolio" class="dropbtn">作品 ▼</a>
-                    <div class="dropdown-content">
-                        <a href="Graphic_Designer.html">影像/平面設計</a>
-                        <a href="Editor.html">剪輯</a>
-                        <a href="animation.html">2D動畫</a>
-                        <a href="3D-modeling.html">3D作品</a>
-                        <a href="Game.html">遊戲特效/製作</a>
-                    </div>
+                    <a href="index.html#portfolio" class="dropdown-toggle">作品 <span class="arrow">▼</span></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="Graphic_Designer.html">平面設計</a></li>
+                        <li><a href="Editor.html">剪輯</a></li>
+                        <li><a href="animation.html">2D動畫</a></li>
+                        <li><a href="3D-modeling.html">3D作品</a></li>
+                        <li><a href="Game.html">遊戲特效/製作</a></li>
+                    </ul>
                 </li>
             </ul>
         </nav>
-        <div class="main-content">
-            <div class="avatar-group">
+    </header>
+    <main id="home" class="hero-section">
+        <div class="hero-bg-ani"></div>
+        <div class="hero-gradient-overlay"></div>
+        <div class="hero-content">
+            <h1 class="name-zh">2D Animation</h1>
+            <p class="subtitle">2D動畫</p>
+            <!-- <p class="sub-code">000</p> -->
+        </div>
+        <div class="tapered-divider">
+            <svg viewBox="0 0 1000 6" preserveAspectRatio="none">
+                <path d="M 0,3 Q 500,0 1000,3 Q 500,6 0,3 Z" fill="url(#line-grad)" />
+                <defs>
+                    <linearGradient id="line-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="#8cb8de" stop-opacity="0.15" />
+                        <stop offset="50%" stop-color="#95d1e5" stop-opacity="0.9" />
+                        <stop offset="100%" stop-color="#8cb8de" stop-opacity="0.15" />
+                    </linearGradient>
+                </defs>
+            </svg>
+        </div>
+    </main>
+    <section id="anime-character" class="character-anim-section">
+        <div class="char-bg"></div>
+        <div class="char-overlay"></div>
+        <div class="section-container char-container">
+            <div class="char-header">
+                <div class="char-title-row">
+                    <h2 class="char-zh-title">角色動畫</h2>
+                    <div class="header-tapered-line char-line">
+                        <svg viewBox="0 0 600 6" preserveAspectRatio="none">
+                            <path d="M 0,3 Q 300,0 600,3 Q 300,6 0,3 Z" fill="url(#line-grad)" />
+                        </svg>
+                    </div>
+                </div>
+                <h3 class="en-title char-en-title">ANIME CHARACTER</h3>
+            </div>
+            <div class="char-main-grid">
+                <div class="char-gif-col">
+                    <img src="assets/240-poster.png" data-gif-src="assets/240.gif" alt="Live2D 角色動畫 GIF" class="transparent-char-gif">
+                </div>
+                <div class="char-details-col">
+                    <div class="live2d-block">
+                        <div class="char-meta">
+                            <p>完成時間：2024年8月</p>
+                            <p>使用軟體：live2d cubism、After Effects</p>
+                        </div>
+                        <div class="char-desc">
+                            <p class="first-indent">這隻角色我是先用Live2D Cubism製作，再使用After Effects進行細節的調整以及加入一些水波紋之類的特效。</p>
+                            <p>由於是使用Live2D Cubism製作，因此這隻角色也能使用vtuber studio等面部捕捉軟體進行直播。缺點是Live2D Cubism這套軟體的動畫效果呈現沒有Spine好，因此可以看到頭髮的飄動不夠自然。</p>
+                        </div>
+                    </div>
+                    <div class="spine-sub-grid">
+                        <div class="spine-media-box">
+                            <video data-src="assets/portfolio/animation/Spine_1.mp4" loop muted playsinline preload="none" data-autoplay="true" data-poster="assets/video-posters/spine_1-2e2f21a6.jpg"></video>
+                        </div>
+                        <div class="spine-info">
+                            <div class="char-meta">
+                                <p>使用軟體：spine</p>
+                                <p>此作品為工具性能測試，旨在研究Spine與Live2D的動態差異</p>
+                            </div>
+                            <div class="char-desc">
+                                <p class="first-indent">我是使用Spine試用版，因此無法輸出也無法存檔，所以無法使用Spine把整隻角色做完讓我覺得蠻可惜的。</p>
+                                <p>使用Live2D Cubism這款軟體做出來的頭髮飄逸效果不夠自然，而Spine這款軟體卻可以在短時間內製作出更細膩的動畫，讓我對這款軟體產生了濃厚的興趣。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
-        <div class="Connection"></div>
-    </header>
-    <section class="anime-character-section">
-            <div class="Connection_top"></div>
-        <div class="bg-overlay"></div>
-        <div class="anime-container">
-            <div class="left-assets">
-                <div class="footer-character">
-                    <img src="assets/240.gif" alt="Character" class="main-char-video">
-                </div>
-            </div>
-            <div class="right-info">
-                <div class="title-group">
-                    <h2 class="main-title">角色動畫</h2>
-                    <span class="hollow-text">Anime character</span>
-                </div>
-                <div class="meta-data">
-                    <p>完成時間：2024年8月</p>
-                    <p class="Using_software" style="margin-bottom: 15px;">使用軟體：<img src="assets/software/live2d cubism.png" title="Live2d cubism" class="software-icon">live2d cubism、<img src="assets/software/After Effects.png" title="After Effects" class="software-icon">After Effects</p>
-                </div>
-                <div class="main-description">
-                    <p class="beginning_title">這隻角色我是先用Live2D Cubism製作，再使用After Effects進行細節的調整以及加入一些水波紋之類的特效。</p>
-                    <p style="margin-top: 5%;">由於是使用Live2D Cubism製作，因此這隻角色也能使用vtuber studio等面部捕捉軟體進行直播。缺點是Live2D Cubism這套軟體的動畫效果呈現沒有Spine好，因此可以看到頭髮的飄動不夠自然。</p>
-                </div>
-                <div class="spine-box">
-                    <div class="spine-video-container">
-                        <video autoplay loop muted playsinline controls>
-                            <source src="assets/portfolio/animation/Spine_1.mp4" type="video/mp4">
-                        </video>
-                    </div>
-                    <div class="spine-text">
-                        <p class="Using_software" style="margin-bottom: 15px;">使用軟體：<img src="assets/software/spine.png" title="spine" class="software-icon">spine</p>
-                        <p class="Using_software" style="margin-bottom: 15px;">此作品為工具性能測試，旨在研究Spine與Live2D的動態差異</p>
-                        <p class="beginning_title">我是使用Spine試用版，因此無法輸出也無法存檔，所以無法使用Spine把整隻角色做完讓我覺得蠻可惜的。</p>
-                        <p style="margin-top: 5%;">使用Live2D Cubism這款軟體做出來的頭髮飄逸效果不夠自然，而Spine這款軟體卻可以在短時間內製作出更細緻的動畫，讓我對這款軟體產生了濃厚的興趣。</p>
-                    </div>
-                </div>
-            </div>
+        <div class="tapered-divider">
+            <svg viewBox="0 0 1000 6" preserveAspectRatio="none">
+                <path d="M 0,3 Q 500,0 1000,3 Q 500,6 0,3 Z" fill="url(#line-grad)" />
+            </svg>
         </div>
     </section>
-    <section class="special-animation-section">
-        <div class="animation-grid">
-            <div class="animation-item main-project">
-                <div class="Special_Topic_vid video-wrapper_Editor">
-                    <video class="portfolio-video" preload="none" controls poster="assets/portfolio/animation/Special Topic.jpg">
-                        <source src="assets/portfolio/animation/Special Topic.mp4" type="video/mp4">
-                    </video>
-                    <div class="video-overlay" onclick="toggleVideo(this)">
-                        <div class="play-btn"></div>
-                    </div>
-                </div>
-                <div class="project-info">
-                    <h3>專題動畫 - 願の神社</h3>
-                    <div class="meta-flex">
-                        <div class="meta-left">
+    <section id="thesis-animation" class="thesis-anim-section">
+        <div class="section-container">
+            <!-- ================= 專案 1：專題動畫 - 願の神社 ================= -->
+            <article class="thesis-row">
+                <div class="thesis-info-col">
+                    <h2 class="en-title thesis-title">專題動畫 - 願の神社</h2>
+                    <div class="thesis-meta-grid">
+                        <div class="meta-col">
                             <p>完成時間：2024年3月</p>
-                            <p class="Video_Link_software">使用軟體：<img src="assets/software/After Effects.png" title="After Effects" class="software-icon">After Effects、<img src="assets/software/Premiere.png" title="Premiere" class="software-icon">Premiere</p>
-                            <p class="meta">完整影片請至youtube觀看：<a href="https://youtu.be/9FonS6KgH8Y?si=RJIBw7ZDRXNXWPiS">yt連結</a></p>
+                            <p>使用軟體：After Effects、Premiere</p>
+                            <p>完整影片請至youtube觀看：<a href="#" target="_blank" class="v-link">yt連結</a></p>
                         </div>
-                        <div class="meta-right">
+                        <div class="meta-col">
                             <p>主要負責：後製、技術</p>
                             <p>獲獎：2023元宇宙虛擬網紅 - 佳作</p>
-                            <p class="meta">角色IG：<a href="https://www.instagram.com/shinn_ki_0127?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==">@shinn_ki_0127</a></p>
+                            <p>角色IG：<a href="https://www.instagram.com/shinn_ki_0127/" target="_blank" class="v-link">@shinn_ki_0127</a></p>
                         </div>
                     </div>
-                    <p class="description_Special_Topic beginning_title">
-                        我們這組的專題主題是「Vtuber」，這是我們第一次創作屬於我們自己的Vtuber，在這過程中我學會了V皮的製作、動作捕捉服裝的使用、即時影像捕捉等等。過程中我還是學習到了很多新東西，也是第一次參與新一代這種大型展覽。
+                    <p class="thesis-desc">
+                        我們這組的專題主題是「Vtuber」，這是我們第一次製作屬於我們自己的Vtuber，在這過程中我學會了V皮的製作、動作捕捉服裝的使用、即時影像捕捉等等。過程中我還是學習到了很多新東西，也是第一次參與新一代這種大型展覽。
                     </p>
                 </div>
-            </div>
-            <div class="animation-item sub-project">
-                <div class="Special_Topic_vid video-wrapper_Editor">
-                    <video class="portfolio-video" preload="none" controls poster="assets/portfolio/animation/Prologue.jpg">
-                        <source src="assets/portfolio/animation/Prologue.mp4" type="video/mp4">
-                    </video>
-                    <div class="video-overlay" onclick="toggleVideo(this)">
-                        <div class="play-btn"></div>
+                <div class="thesis-media-col">
+                    <div class="thesis-media-box">
+                        <video class="portfolio-video" data-poster="assets/portfolio/animation/Special Topic.jpg" controls="" preload="none">
+                            <source data-src="assets/portfolio/animation/Special Topic.mp4" type="video/mp4">
+                        </video>
                     </div>
                 </div>
-                <div class="project-info">
-                    <h3>專題序章動畫</h3>
-                    <p class="Video_Link_software">使用軟體：<img src="assets/software/After Effects.png" title="After Effects" class="software-icon">After Effects</p>
-                    <p class="description_Special_Topic beginning_title">
+            </article>
+            <!-- ================= 專案 2：專題序章動畫 ================= -->
+            <article class="thesis-row">
+                <div class="thesis-info-col">
+                    <h2 class="en-title thesis-title">專題序章動畫</h2>
+                    <div class="thesis-meta-single">
+                        <p>使用軟體：After Effects</p>
+                    </div>
+                    <p class="thesis-desc">
                         這是我們大學畢業專題時我做的序章小動畫，畫面是在講述古時候因為戰爭、疾病、飢荒，導致許多人們許下願望，從這些願望中誕生出了我們的主角。
                     </p>
                 </div>
-            </div>
+                <div class="thesis-media-col">
+                    <div class="thesis-media-box">
+                        <video class="portfolio-video" data-poster="assets/portfolio/animation/Prologue.jpg" controls="" preload="none">
+                                <source data-src="assets/portfolio/animation/Prologue.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+            </article>
         </div>
-    </section> 
-    <section class="logo-animation-section">
-        <div class="logo-container">
-            <div class="logo-header">
-                <h2 class="section-title">LOGO動畫</h2>
-                <div class="logo-meta">
-                    <p>完成時間：2023年7月(左) / 2022年5月(右)</p>
-                    <p class="Video_Link_software">使用軟體：<img src="assets/software/After Effects.png" title="After Effects" class="software-icon">After Effects</p>
-                </div>
-                <div class="logo-description">
-                    <p>左邊的LOGO是實習時幫工作室製作的LOGO，是用於yt直播特定節目時的片頭。</p>
-                    <p>右邊是在大二時的小專題製作的團隊LOGO動畫，這時的小專題主題為動畫，此畫面是在片尾呈現。</p>
-                </div>
-            </div>
-            <div class="logo-video-grid">
-                <div class="logo-video-item">
-                    <video autoplay loop muted playsinline class="auto-video">
-                        <source src="assets/portfolio/animation/LOGO_1.mp4" type="video/mp4">
-                    </video>
-                </div>
-                <div class="logo-video-item">
-                    <video autoplay loop muted playsinline class="auto-video">
-                        <source src="assets/portfolio/animation/LOGO_2.mp4" type="video/mp4">
-                    </video>
-                </div>
-            </div>
+        <div class="tapered-divider">
+            <svg viewBox="0 0 1000 6" preserveAspectRatio="none">
+                <path d="M 0,3 Q 500,0 1000,3 Q 500,6 0,3 Z" fill="url(#line-grad)" />
+            </svg>
         </div>
     </section>
-    <section class="live2d-section">
-        <div class="live2d-container">
-            <div class="live2d-main">
-                <div class="main-video-wrapper">
-                    <video autoplay loop muted playsinline class="loop-video">
-                        <source src="assets/portfolio/animation/live3D_2.mp4" type="video/mp4">
-                    </video>
-                </div>
-                <div class="main-content-info">
-                    <h2 class="vtuber-title">Vtuber_Live 2D</h2>
-                    <div class="author-bar">
-                        <img src="assets/portfolio/animation/shinn_ki.jpg" alt="新輝しんき" class="avatar">
-                        <span class="author-name">新輝しんき</span>
+    <section id="logo-animation" class="logo-anim-section">
+        <div class="section-container">
+            <div class="logo-anim-header">
+                <div class="logo-title-row">
+                    <h2 class="logo-zh-title">LOGO動畫</h2>
+                    <div class="header-tapered-line logo-line">
+                        <svg viewBox="0 0 1000 6" preserveAspectRatio="none">
+                            <path d="M 0,3 Q 500,0 1000,3 Q 500,6 0,3 Z" fill="url(#line-grad)" />
+                        </svg>
                     </div>
-                    <div class="detail-meta">
-                        <p>完成時間：2023年12月</p>
-                        <p class="meta">直播效果：<a href="https://www.youtube.com/live/gsK19rH1JD0?si=t_FT4Xdmp5unURos">連結</a></p>
-                    </div>
-                    <p class="description_live2D beginning_title">
-                        這隻角色因為是3D的，所以他的製作與一般live2D不太一樣，雖然比較麻煩但製作完成後，不管是半身直播、動態捕捉、3D骨架動畫都可以使用到。且表情非常豐富，看起來也較自然，可動區域相比live2D也較廣。
-                    </p>
                 </div>
+                <h3 class="en-title logo-en-title">LOGO ANIMATION</h3>
             </div>
-            <div class="live2d-sidebar">
-                <div class="sidebar-item">
-                    <div class="side-video-box">
-                        <video autoplay loop muted playsinline class="loop-video">
-                            <source src="assets/portfolio/animation/live2D_4.mp4" type="video/mp4">
-                        </video>
+            <div class="logo-anim-grid">
+                <article class="logo-anim-card">
+                    <div class="logo-media-box">
+                        <video data-src="assets/portfolio/animation/LOGO_1.mp4" loop muted playsinline preload="none" data-autoplay="true" data-poster="assets/video-posters/logo_1-d2c18259.jpg"></video>
                     </div>
-                    <div class="side-text">
-                        <p class="side-meta">完成時間：2023年10月</p>
-                        <p class="Video_Link_software">使用軟體：<img src="assets/software/live2d cubism.png" title="Live2D Cubism" class="software-icon">Live2D Cubism</p>
-                        <p class="side-desc beginning_title">因為專題讓我有機會接觸V皮製作，也讓我發現原來V皮製作比我想像中的有趣。</p>
+                    <div class="logo-card-info">
+                        <div class="logo-meta">
+                            <p>完成時間：2023年7月</p>
+                            <p>使用軟體：After Effects</p>
+                        </div>
+                        <p class="logo-desc">
+                            實習時幫工作室製作的LOGO，是用於yt直播特定節目時的片頭。
+                        </p>
                     </div>
-                </div>
-                <div class="sidebar-item">
-                    <div class="side-video-box">
-                        <video autoplay loop muted playsinline class="loop-video">
-                            <source src="assets/portfolio/animation/live2D_3.mp4" type="video/mp4">
-                        </video>
+                </article>
+                <article class="logo-anim-card">
+                    <div class="logo-media-box">
+                        <video data-src="assets/portfolio/animation/LOGO_2.mp4" loop muted playsinline preload="none" data-autoplay="true" data-poster="assets/video-posters/logo_2-50a2c3aa.jpg"></video>
                     </div>
-                    <div class="side-text">
-                        <p class="side-desc beginning_title">看著自己製作出來的皮從原本的一張靜態圖，到可以隨著人臉表情動起來的樣子，甚至出現直播上，也讓我感到非常有成就感。</p>
+                    <div class="logo-card-info">
+                        <div class="logo-meta">
+                            <p>完成時間：2022年5月</p>
+                            <p>使用軟體：After Effects</p>
+                        </div>
+                        <p class="logo-desc">
+                            在大二時的小專題製作的團隊LOGO動畫，這時的小專題主題為動畫，此畫面是在片尾呈現。
+                        </p>
                     </div>
-                </div>
-                <div class="sidebar-item">
-                    <div class="side-video-box">
-                        <video autoplay loop muted playsinline class="loop-video">
-                            <source src="assets/portfolio/animation/live2D_2.0.mp4" type="video/mp4">
-                        </video>
-                    </div>
-                    <div class="side-text">
-                        <p class="side-desc beginning_title">針對Live2D的動態表現，頭部轉向是我覺得最難製作的部分。要如何在轉向時讓頭部形狀不要過度變形，確保角色在各種視角下都能保有原有的設計美感，是需要花費許多心思慢慢逐步調整的。</p>
-                    </div>
+                </article>
+            </div>
+        </div>
+        <div class="tapered-divider">
+            <svg viewBox="0 0 1000 6" preserveAspectRatio="none">
+                <path d="M 0,3 Q 500,0 1000,3 Q 500,6 0,3 Z" fill="url(#line-grad)" />
+            </svg>
+        </div>
+    </section>
+    <footer class="site-footer">
+        <img src="assets/tt.png" alt="" class="footer-bg-img">
+        <div class="section-container footer-container">
+            <div class="footer-main-row">
+                <ul class="footer-nav">
+                    <li><a href="index.html#home">首頁</a></li>
+                    <li><a href="index.html#about">關於我</a></li>
+                    <li><a href="index.html#skills">技能</a></li>
+                    <li><a href="index.html#experience">經歷</a></li>
+                    <li><a href="index.html#portfolio">作品</a></li>
+                </ul>
+                <div class="footer-slash"></div>
+                <div class="footer-contact">
+                    <a href="mailto:0614nancy@gmail.com" class="contact-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                            <polyline points="22,6 12,13 2,6"></polyline>
+                        </svg>
+                        <span>0614nancy@gmail.com</span>
+                    </a>
+                    <a href="tel:0934042566" class="contact-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                        </svg>
+                        <span>0934042566</span>
+                    </a>
                 </div>
             </div>
         </div>
-        <div class="Connection"></div>
-    </section>    
-    <footer class="site-footer">
-        <div class="Connection_top"></div>
-        <div class="footer-wrapper">
-            <div class="footer-links">
-                <ul>
-                    <li><a href="index.html#about-and-skills">關於我</a></li>
-                    <li><a href="index.html#experience">經歷</a></li>
-                    <li><a href="index.html#certifications">證照</a></li>
-                    <li><a href="index.html#portfolio">作品</a></li>
-                </ul>
-            </div>
-            <div class="footer-info">
-                <p>Name : 郭乃瑜</p>
-                <div class="contact-section">
-                    <button class="copy-btn" onclick="handleCopy('email', this)">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-envelope" viewBox="0 0 16 16">
-                            <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z"/>
-                        </svg>
-                        <span class="btn-text" style="text-indent: 0.5em;">複製Email</span>
-                    </button>
-                </div>
-                <div class="contact-section">
-                    <button class="copy-btn" onclick="handleCopy('phone', this)">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-telephone" viewBox="0 0 16 16">
-                            <path d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.6 17.6 0 0 0 4.168 6.608 17.6 17.6 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.68.68 0 0 0-.58-.122l-2.19.547a1.75 1.75 0 0 1-1.657-.459L5.482 8.062a1.75 1.75 0 0 1-.46-1.657l.548-2.19a.68.68 0 0 0-.122-.58zM1.884.511a1.745 1.745 0 0 1 2.612.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z"/>
-                        </svg>
-                        <span class="btn-text" style="text-indent: 0.5em;">複製手機號碼</span>
-                    </button>
-                </div>
-            </div>
-            <div class="footer-character">
-                <img id="footer-gif" data-src="assets/240.gif" alt="Character" class="seated-gif" decoding="async">
-            </div>
+        <div class="footer-character-wrap">
+            <img src="assets/240-poster.png" data-gif-src="assets/240.gif" alt="Nai Yu Character" id="secret-gif-trigger" class="footer-character-gif">
         </div>
     </footer>
     <script src="js/script.js"></script>
