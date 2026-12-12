@@ -74,7 +74,7 @@
                                 </svg>
                             </div>
                         </div>
-                        <h3 class="en-title game-sub-en">SKILL EFFECTS</h3>
+                        <h3 class="en-title game-sub-en">SKILL VFX</h3>
                     </div>
 
                     <div class="game-meta">
@@ -132,6 +132,10 @@
             <div class="game-split-row">
                 <div class="game-split-info">
                     <div class="game-desc">
+                        <div class="game-meta">
+                            <!-- <p>完成時間：2024年3月</p> -->
+                            <p>使用軟體：Unreal</p>
+                        </div>
                         <p class="first-indent">以Unreal製作的可探索式3D場景，結合環境氛圍與光影，讓玩家能在場景中自由移動與探索。目前仍在持續開發環境細節、互動機制與特效表現，後續會再逐步完善整體體驗。</p>
                     </div>
                 </div>
@@ -200,7 +204,7 @@
             </div>
         </div>
     </section>
-    <!-- ================= 燈箱：技能特效 (對應圖二：左二小框 + 右一大框) ================= -->
+    <!-- ================= 燈箱：技能特效 ================= -->
     <div id="modal-skill-effects" class="work-lightbox-overlay" aria-hidden="true">
         <div class="work-lightbox-panel lb-env-panel">
             <button type="button" class="lightbox-close-btn" aria-label="關閉燈箱">&times;</button>
@@ -214,13 +218,12 @@
                         </svg>
                     </div>
                 </div>
-                <h4 class="en-title shrine-sub-en">MODELING</h4>
+                <h4 class="en-title shrine-sub-en">SKILL VFX</h4>
                 <div class="lb-env-tags">
-                    <span class="env-tag-pill">Environment</span>
-                    <span class="env-tag-pill">Modeling</span>
-                    <span class="env-tag-pill">Lighting</span>
+                    <span class="env-tag-pill">Game VFX</span>
+                    <span class="env-tag-pill">Real-Time VFX</span>
+                    <span class="env-tag-pill">Niagara</span>
                     <span class="env-tag-pill">Unreal</span>
-                    <span class="env-tag-pill">Blender</span>
                 </div>
             </div>
             <div class="lb-vfx-asymmetric-layout">
@@ -291,18 +294,6 @@
             <img src="assets/240-poster.png" data-gif-src="assets/240.gif" alt="Nai Yu Character" id="secret-gif-trigger" class="footer-character-gif">
         </div>
     </footer>
-    <div id="secret-modal" class="secret-modal-overlay">
-        <div class="secret-modal-box">
-            <button id="close-modal-btn" class="modal-close" aria-label="關閉">&times;</button>
-            <h3 class="modal-title">開發日誌與未公開手稿</h3>
-            <p class="modal-desc">此區域收錄 Houdini 節點實驗與角色建模開發紀錄，請輸入通行密碼。</p>
-            <div class="modal-input-group">
-                <input type="password" id="secret-password-input" placeholder="請輸入密碼..." autocomplete="off">
-                <button id="submit-password-btn">進入</button>
-            </div>
-            <p id="password-error-msg" class="error-msg">密碼不正確，請再試一次。</p>
-        </div>
-    </div>
     <script src="js/script.js"></script>
 </body>
 </html>
