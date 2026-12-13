@@ -4716,6 +4716,20 @@ button.capsule-more-btn {
         flex: none;
         width: 100%;
     }
+    .work-lightbox-panel,.work-lightbox-panel_shrine,.work-lightbox-panel-vdb {
+        width: calc(100% - 24px);
+        height: auto;
+        max-height: calc(100vh - 24px);
+        max-height: calc(100dvh - 24px);
+        overflow-x: hidden;
+        overflow-y: auto;
+        -webkit-overflow-scrolling: touch;
+        overscroll-behavior-y: contain;
+    }
+    .work-lightbox-panel_shrine,.work-lightbox-panel-vdb {
+        display: flex;
+        justify-content: flex-start;
+    }
 }
 
 @media (max-width: 640px) {
