@@ -1749,7 +1749,7 @@ body {
 }
 
 .char-meta {
-    font-size: 0.9rem;
+    font-size: 16px;
     color: #e6eaf0;
     line-height: 2.05;
     letter-spacing: 0.04em;
@@ -1757,7 +1757,7 @@ body {
 }
 
 .char-desc p {
-    font-size: 0.88rem;
+    font-size: 16px;
     color: #dfe4ec;
     line-height: 1.88;
     letter-spacing: 0.04em;
@@ -1837,7 +1837,7 @@ body {
     grid-template-columns: 1.15fr 1fr;
     gap: 16px;
     margin-bottom: 32px;
-    font-size: 0.88rem;
+    font-size: 16px;
     color: #e6eaf0;
     line-height: 2.15;
     letter-spacing: 0.03em;
@@ -1845,14 +1845,14 @@ body {
 
 .thesis-meta-single {
     margin-bottom: 32px;
-    font-size: 0.88rem;
+    font-size: 16px;
     color: #e6eaf0;
     line-height: 2.15;
     letter-spacing: 0.03em;
 }
 
 .thesis-desc {
-    font-size: 0.9rem;
+    font-size: 16px;
     color: #dfe4ec;
     line-height: 1.9;
     letter-spacing: 0.04em;
@@ -1974,7 +1974,7 @@ body {
 }
 
 .logo-meta {
-    font-size: 0.9rem;
+    font-size: 16px;
     color: #e6eaf0;
     line-height: 2.1;
     letter-spacing: 0.04em;
@@ -1982,12 +1982,165 @@ body {
 }
 
 .logo-desc {
-    font-size: 0.9rem;
+    font-size: 16px;
     color: #dfe4ec;
     line-height: 1.88;
     letter-spacing: 0.04em;
     text-align: justify;
 }
+
+/* ==================================================
+   2D Animation - VTuber Live2D
+================================================== */
+
+.live2d-showcase-grid {
+    display: grid;
+    grid-template-columns:
+        minmax(0, 1.4fr)
+        minmax(0, 1fr)
+        minmax(80px, 0.4fr);
+
+    align-items: center;
+    gap: clamp(18px, 3vw, 42px);
+}
+
+.live2d-showcase-info {
+    min-width: 0;
+    align-self: start;
+}
+
+.live2d-showcase-character {
+    position: relative;
+    width: 100%;
+    min-width: 0;
+    flex: none;
+    padding-top: 0;
+}
+
+/* 角色模糊，保留原本的陰影效果 */
+.live2d-showcase-character-img {
+    filter: blur(4px) drop-shadow(0 16px 32px rgba(0, 0, 0, 0.65));
+}
+
+/* 製作中標示 */
+.live2d-showcase-status {
+    position: absolute;
+    top: 45%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+
+    padding: 8px 16px;
+    white-space: nowrap;
+
+    color: var(--accent-blue);
+    background: rgba(10, 11, 16, 0.45);
+    border: 1px solid rgba(140, 184, 222, 0.4);
+    border-radius: 5px;
+
+    z-index: 2;
+    pointer-events: none;
+}
+
+.live2d-showcase-status span {
+    font-size: 0.6rem;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+}
+
+.live2d-showcase-status strong {
+    font-size: 0.95rem;
+    letter-spacing: 0.12em;
+}
+
+/* 右側四部影片 */
+.live2d-showcase-videos {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    min-width: 0;
+    align-self: end;
+}
+
+.live2d-showcase-video {
+    width: 100%;
+    flex: none;
+    aspect-ratio: 4 / 3;
+    margin: 0;
+}
+
+.live2d-showcase-video video,
+.home3d-detail-video video {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+/* ==================================================
+   2D Animation - Home 3D
+================================================== */
+
+.home3d-showcase-grid {
+    display: grid;
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(0, 1.15fr);
+    gap: clamp(32px, 5vw, 72px);
+}
+
+.home3d-showcase-main {
+    min-width: 0;
+}
+
+/* 左側主影片 */
+.home3d-main-media {
+    margin-bottom: 20px;
+}
+
+/* 右側三組影片 */
+.home3d-showcase-list {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    min-width: 0;
+}
+
+.home3d-detail-row {
+    display: grid;
+    grid-template-columns:
+        minmax(0, 0.95fr)
+        minmax(0, 1fr);
+
+    align-items: center;
+    gap: 16px;
+    min-width: 0;
+}
+
+.home3d-detail-video {
+    width: 100%;
+    flex: none;
+    margin: 0;
+}
+
+.home3d-detail-info {
+    min-width: 0;
+}
+
+.live2D_a {
+    color: #B99AF1;
+    transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.live2D_a:hover {
+    color: #ffffff;
+    transform: translateX(4px);
+}
+
 
 /* ================= 3D分頁：日式神社區塊 (Japanese Shrine) ================= */
 .shrine-3d-section {
@@ -4410,6 +4563,36 @@ button.capsule-more-btn {
         height: auto;
         aspect-ratio: 16 / 10;
     }
+    .live2d-showcase-grid {
+        grid-template-columns:
+            minmax(0, 1.2fr)
+            minmax(0, 0.8fr);
+
+        grid-template-areas:
+            "info character"
+            "videos videos";
+
+        gap: 28px;
+    }
+
+    .live2d-showcase-info {
+        grid-area: info;
+    }
+
+    .live2d-showcase-character {
+        grid-area: character;
+    }
+
+    .live2d-showcase-videos {
+        grid-area: videos;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .home3d-showcase-grid {
+        grid-template-columns: 1fr;
+        gap: 42px;
+    }
+
 }
 
 @media (max-width: 960px) {
@@ -4730,6 +4913,42 @@ button.capsule-more-btn {
         display: flex;
         justify-content: flex-start;
     }
+    .live2d-showcase-grid {
+        grid-template-columns: 1fr;
+
+        grid-template-areas:
+            "info"
+            "character"
+            "videos";
+
+        gap: 24px;
+    }
+
+    .live2d-showcase-character {
+        width: 100%;
+        max-width: 300px;
+        margin: 0 auto;
+    }
+
+    .live2d-showcase-videos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+        align-self: stretch;
+    }
+
+    .home3d-showcase-grid {
+        grid-template-columns: 1fr;
+        gap: 36px;
+    }
+
+    .home3d-detail-row {
+        grid-template-columns:
+            minmax(0, 0.9fr)
+            minmax(0, 1fr);
+
+        gap: 14px;
+    }
+
 }
 
 @media (max-width: 640px) {
@@ -4793,7 +5012,6 @@ button.capsule-more-btn {
     }
 }
 
-
 @media (max-width: 540px) {
     .v-sub-media-grid {
         gap: 12px;
@@ -4843,6 +5061,14 @@ button.capsule-more-btn {
 @media (max-width: 480px) {
     .skills-grid {
         grid-template-columns: 1fr;
+    }
+    .live2d-showcase-videos {
+        gap: 10px;
+    }
+
+    .home3d-detail-row {
+        grid-template-columns: 1fr;
+        gap: 12px;
     }
 }
 
@@ -5017,8 +5243,6 @@ button.capsule-more-btn {
         gap: 18px;
     }
 }
-
-
 
 /* ================= 輕量載入畫面（固定覆蓋，不參與頁面排版） ================= */
 .site-loader {
