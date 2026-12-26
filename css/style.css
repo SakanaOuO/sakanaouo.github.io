@@ -829,6 +829,20 @@ body {
     gap: 20px;
 }
 
+.footer-contact .contact-item {
+    appearance: none;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    text-align: left;
+}
+
+.footer-contact .copy-feedback {
+    font-size: 12px;
+    color: #ffffff;
+    white-space: nowrap;
+}
+
 .contact-item {
     display: flex;
     align-items: center;

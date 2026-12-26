@@ -525,3 +525,75 @@ function initNavbarScrollBackground() {
         initNavbarScrollBackground();
     }
 })();
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    // 拆分聯絡資訊
+    const contacts = {
+        email: ["0614nancy", "gmail.com"].join("@"),
+        phone: ["0934", "042", "566"].join("")
+    };
+
+    // 顯示完整聯絡資訊
+    document.querySelectorAll(".contact-item").forEach(item => {
+
+        const type = item.dataset.contact;
+        const valueElement = item.querySelector(".contact-value");
+
+        if (contacts[type] && valueElement) {
+            valueElement.textContent = contacts[type];
+        }
+
+    });
+
+    // 複製功能
+    document.querySelectorAll(".contact-item").forEach(item => {
+
+        item.addEventListener("click", async function () {
+
+            const type = this.dataset.contact;
+            const content = contacts[type];
+            const feedback = this.querySelector(".copy-feedback");
+
+            if (!content) return;
+
+            try {
+
+                // 優先使用 Clipboard API
+                if (navigator.clipboard && window.isSecureContext) {
+                    await navigator.clipboard.writeText(content);
+                } else {
+                    // 相容性備用方案
+                    const textarea = document.createElement("textarea");
+                    textarea.value = content;
+                    textarea.style.position = "fixed";
+                    textarea.style.opacity = "0";
+
+                    document.body.appendChild(textarea);
+                    textarea.select();
+
+                    const success = document.execCommand("copy");
+                    textarea.remove();
+
+                    if (!success) {
+                        throw new Error("Copy failed");
+                    }
+                }
+
+                feedback.textContent = "已複製";
+
+                // 2 秒後恢復
+                setTimeout(() => {
+                    feedback.textContent = "";
+                }, 2000);
+
+            } catch (error) {
+                feedback.textContent = "複製失敗";
+                console.error("複製失敗：", error);
+            }
+
+        });
+
+    });
+
+});
