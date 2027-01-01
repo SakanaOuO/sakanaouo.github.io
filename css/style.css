@@ -3807,10 +3807,11 @@ button.capsule-more-btn {
 }
 
 .lb-env-process-wrap {
-    flex-grow: 1;
+    /* flex-grow: 1; */
     display: flex;
     flex-direction: column;
     justify-content: center;
+    align-items: center;
 }
 
 .lb-env-sub-heading {
@@ -3822,10 +3823,11 @@ button.capsule-more-btn {
 }
 
 .lb-env-dual-grid {
-    display: grid;
+    display: flex;
     grid-template-columns: repeat(2, 1fr);
-    gap: 44px;
+    /* gap: 44px; */
     align-items: center;
+    width: 65%;
 }
 
 .lb-env-box {
